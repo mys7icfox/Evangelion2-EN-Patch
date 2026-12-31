@@ -38,6 +38,9 @@ Welcome to the English fan translation project for *Neon Genesis Evangelion 2* (
 - **Not enough disk space:** the patcher makes a full copy of the game, so you need roughly the size of the ISO free.
 - **Anything else:** open an issue and include the full error message.
 
+## 🖥️ HD textures (optional)
+For 4K play in PCSX2, [`hd_textures`](hd_textures/README.md) has scripts that build a 2x texture pack from your own copy of the game.
+
 ## 🎯 Roadmap & What's Next
 1. Playtest every area and fix text overflow, line wrapping and awkward phrasing.
 2. Confirm word order in the generated story sentences, which are pieced together from fragments.
