@@ -2,7 +2,7 @@
 Welcome to the English fan translation project for *Neon Genesis Evangelion 2* (Shinseiki Evangelion 2: Evangelions, PS2, SLPS-25299)! This project aims to bring the full, immersive Evangelion simulation and story experience to English-speaking fans.
 
 ## 📊 Current Status
-**v1.0-beta is out.** All of the game's text has now been translated, and the patch is in the testing phase. The remaining work is in-game testing, fitting text to the boxes, and the text that is drawn into images.
+**v1.0-beta is out.** All of the game's text has now been translated, and the patch is in the testing phase. The text that is drawn into images is now translated as well. The remaining work is in-game testing and fitting text to the boxes.
 
 | Area | Translated | Tested in-game |
 |---|---|---|
@@ -13,7 +13,7 @@ Welcome to the English fan translation project for *Neon Genesis Evangelion 2* (
 | Leftover system text (scenario select, choice menus, minigame) | ✅ | 🚧 Testing |
 | Free-roam character chat (about 21,000 lines) | ✅ | 🚧 Testing |
 | Story-telling phrases (the "what happened today" sentences, all 16 speakers) | ✅ | 🚧 Testing |
-| Text baked into images (HUD, logos, title bars) | ❌ | ❌ Not started |
+| Text baked into images (HUD, title bars, title cards, signs) | ✅ | 🚧 Testing |
 | Native-speaker review and proofreading | ❌ | ❌ Not started |
 
 ## 🛠️ How to Install
@@ -30,7 +30,7 @@ Welcome to the English fan translation project for *Neon Genesis Evangelion 2* (
    - **Windows:** drag your Japanese `.iso` onto `Apply_Patch.bat`. You can also double-click it and paste the path to your ISO.
    - **Any system:** run `python apply_patch.py your_game.iso EVA2_EN_beta.patch`
 4. Wait for it to finish. It checks your ISO, copies it, applies the patch and verifies the result.
-5. A new file ending in `_EN.iso` appears next to your original. **Your original ISO is not modified.** Load the new file in your emulator.
+5. A new file ending in `_EN.iso` appears next to your original (`_EN2.iso` if you already have one). **Your original ISO is not modified.** Load the new file in your emulator.
 
 ### If something goes wrong
 - **"Wrong ISO" or a checksum error:** your dump isn't the one this patch was built for. You need an unmodified, uncompressed ISO of the Japanese game. Formats such as CHD, CSO or ISOs that another tool has already modified won't work.
@@ -41,12 +41,11 @@ Welcome to the English fan translation project for *Neon Genesis Evangelion 2* (
 ## 🎯 Roadmap & What's Next
 1. Playtest every area and fix text overflow, line wrapping and awkward phrasing.
 2. Confirm word order in the generated story sentences, which are pieced together from fragments.
-3. Edit the text that is drawn into images (HUD, logos, title bars).
-4. Review by Japanese-reading and native English proofreaders.
-5. A more polished full release.
+3. Review by Japanese-reading and native English proofreaders.
+4. A more polished full release.
 
 ## ⚠️ Beta Notes
-This is an early beta. Expect some text that overflows its box, is cut off, or reads awkwardly. Some image-based text is still in Japanese.
+This is an early beta. Expect some text that overflows its box, is cut off, or reads awkwardly. The original Japanese logo and the opening movie are left as they are on purpose. The few images that stay in Japanese are listed in [image_text/CHECKLIST.csv](image_text/CHECKLIST.csv), and [image_text/README.md](image_text/README.md) explains how the images are translated and built.
 
 ## 🤝 Contributing & Feedback
 I'm not taking direct translation PRs just yet. However, bug reports are welcome and very helpful, especially for text overflow, text cut off in boxes, typos, awkward phrasing and any Japanese text that remains. Screenshots help a lot. Please say where in the game you saw the problem.

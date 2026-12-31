@@ -1,0 +1,3291 @@
+[
+  {
+    "id": "A000_10",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "襲来",
+        "meaning": "attack / onslaught",
+        "en": "ATTACK",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A000_15",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "サキエル",
+        "meaning": "Sachiel",
+        "en": "Sachiel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A000_16",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第参使徒",
+        "meaning": "Third Angel",
+        "en": "Third Angel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A000_17",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第四使徒",
+        "meaning": "Fourth Angel",
+        "en": "Fourth Angel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A000_18",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第伍使徒",
+        "meaning": "Fifth Angel",
+        "en": "Fifth Angel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A000_19",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第六使徒",
+        "meaning": "Sixth Angel",
+        "en": "Sixth Angel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A000_20",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第七使徒",
+        "meaning": "Seventh Angel",
+        "en": "Seventh Angel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A000_21",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第八使徒",
+        "meaning": "Eighth Angel",
+        "en": "Eighth Angel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A000_22",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第九使徒",
+        "meaning": "Ninth Angel",
+        "en": "Ninth Angel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A000_23",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第拾使徒",
+        "meaning": "Tenth Angel",
+        "en": "Tenth Angel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A000_24",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第拾壱使徒",
+        "meaning": "Eleventh Angel",
+        "en": "Eleventh Angel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A000_25",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第拾弐使徒",
+        "meaning": "Twelfth Angel",
+        "en": "Twelfth Angel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A000_26",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第拾参使徒",
+        "meaning": "Thirteenth Angel",
+        "en": "Thirteenth Angel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A000_27",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第拾四使徒",
+        "meaning": "Fourteenth Angel",
+        "en": "Fourteenth Angel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A000_28",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第拾伍使徒",
+        "meaning": "Fifteenth Angel",
+        "en": "Fifteenth Angel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A000_29",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第拾六使徒",
+        "meaning": "Sixteenth Angel",
+        "en": "Sixteenth Angel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A000_30",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第拾七使徒",
+        "meaning": "Seventeenth Angel",
+        "en": "Seventeenth Angel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A001_11",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "シャムシェル",
+        "meaning": "Shamshel",
+        "en": "Shamshel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A002_13",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "１０時間後",
+        "meaning": "Ten Hours Later",
+        "en": "Ten Hours Later",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A002_14",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "ネルフ本部、作戦室",
+        "meaning": "NERV Headquarters Operations Room",
+        "en": "NERV Headquarters\nOperations Room",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A002_19",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "総司令公務室",
+        "meaning": "Commander's Office",
+        "en": "Commander's Office",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A002_22",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "ラミエル",
+        "meaning": "Ramiel",
+        "en": "Ramiel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A004_11",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "マトリエル",
+        "meaning": "Matarael",
+        "en": "Matarael",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A005_15",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "ゼルエル",
+        "meaning": "Zeruel",
+        "en": "Zeruel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A006_8",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "アルミサエル",
+        "meaning": "Armisael",
+        "en": "Armisael",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A007_11",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "タブリス",
+        "meaning": "Tabris",
+        "en": "Tabris",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A009_8",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "浅間山地震研究所からの報告により、",
+        "meaning": "The Mt. Asama Seismological Institute reports",
+        "en": "The Mt. Asama Seismological\nInstitute reports",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A009_9",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "火口内にて孵化前の使徒を発見。",
+        "meaning": "the discovery of an unhatched Angel inside the crater.",
+        "en": "the discovery of an unhatched\n*Angel* inside the crater.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A009_10",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "これに対し、ネルフはＡ－１７を発動。",
+        "meaning": "In response, NERV initiates Operation A-17.",
+        "en": "In response, NERV initiates\n*Operation A-17*.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A009_11",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "成功すれば",
+        "meaning": "If it succeeds,",
+        "en": "If it succeeds,",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A009_12",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "使徒の生きたサンプルを捕獲できるが、",
+        "meaning": "NERV can capture a live Angel specimen.",
+        "en": "NERV will have a live *Angel*\nspecimen.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A009_13",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "失敗すれば",
+        "meaning": "If it fails,",
+        "en": "If it fails,",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A009_14",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "サードインパクトを引き起こす",
+        "meaning": "it will trigger Third Impact.",
+        "en": "the result will be\n*Third Impact*.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A009_15",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "非常に危険な作戦である。",
+        "meaning": "The risk is extreme.",
+        "en": "The risk is extreme.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A010_13",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "サハクィエル",
+        "meaning": "Sahaquiel",
+        "en": "Sahaquiel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "A011_7",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "レリエル",
+        "meaning": "Leliel",
+        "en": "Leliel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "BS004_9",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "エヴァ初号機の暴走により、",
+        "meaning": "When Eva Unit-01 goes berserk,",
+        "en": "When Eva *Unit-01*\ngoes berserk,",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "BS004_10",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "ネルフは使徒殲滅に成功する",
+        "meaning": "NERV succeeds in destroying the Angel.",
+        "en": "NERV succeeds in\n*destroying the Angel*.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "BS004_11",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "だが、",
+        "meaning": "But...",
+        "en": "But...",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "BS004_12",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "初号機パイロット、碇シンジは、エヴァに取り込まれ、脱出不能に陥る",
+        "meaning": "Unit-01's pilot, Shinji Ikari, is absorbed into the Eva. He cannot escape.",
+        "en": "Unit-01's pilot, Shinji Ikari,\nis absorbed into the Eva.\n*He cannot escape.*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "BS004_13",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "この状況を打開するため、パイロットの救出作戦「サルベージ計画」を実行",
+        "meaning": "To recover the pilot, NERV puts the Salvage Plan into effect.",
+        "en": "NERV launches the\n*Salvage Plan* to recover\nthe pilot.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "BS004_14",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "苦戦の末、かろうじてパイロットの救出には成功するが、",
+        "meaning": "After a desperate struggle, the pilot is saved by the narrowest of margins.",
+        "en": "After a desperate struggle,\nthe pilot is rescued just\nin time.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "BS004_15",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "計画の成功によるものかどうかは、定かではない",
+        "meaning": "Whether the plan itself saved him remains unclear.",
+        "en": "Whether the plan saved him\nremains unclear.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E001_25",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "ターミナルドグマの白い巨人の前に",
+        "meaning": "Before the white giant in Terminal Dogma",
+        "en": "Before the *white giant*\nin Terminal Dogma",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E001_26",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "ついに使徒がたどり着いた",
+        "meaning": "an Angel stands at last.",
+        "en": "an *Angel* stands at last.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E001_27",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "そして…それが、始まった…",
+        "meaning": "And then... it began...",
+        "en": "And then...\n*it* began...",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E001_28",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "かえりましょう…",
+        "meaning": "Let's go home...",
+        "en": "Let's go home...",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E001_29",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "おやすみなさい…",
+        "meaning": "Good night...",
+        "en": "Good night...",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E001_30",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "それは、終わりの時",
+        "meaning": "It was the time of the end.",
+        "en": "It was the time of the end.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E001_31",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "あるいは、始まりの時",
+        "meaning": "Or perhaps the beginning.",
+        "en": "Or perhaps the beginning.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E001_32",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "すべてが一つになる時が・・・",
+        "meaning": "The time when all would become one...",
+        "en": "The time when all\nwould become one...",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E002_40",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "おかえりなさい…",
+        "meaning": "Welcome home...",
+        "en": "Welcome home...",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E002_41",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "ありがとう",
+        "meaning": "Thank you",
+        "en": "Thank you",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E003_5",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "父は選択した",
+        "meaning": "The father chose",
+        "en": "The father chose",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E003_6",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "息子と共に生きていく事を",
+        "meaning": "to go on living with his son.",
+        "en": "to go on living\nwith his *son*.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E003_7",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "息子は選択した",
+        "meaning": "The son chose",
+        "en": "The son chose",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E003_8",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "父と共に生きていく事を",
+        "meaning": "to go on living with his father.",
+        "en": "to go on living\nwith his *father*.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E004_42",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "そしてー、",
+        "meaning": "And so...",
+        "en": "And so...",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E004_43",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "人類の補完が始まった",
+        "meaning": "Human Instrumentality began.",
+        "en": "Human Instrumentality began.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E004_44",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "人々が抱える後悔と希望が、交錯する中へとー",
+        "meaning": "Where all our hopes and regrets intertwine...",
+        "en": "Where all our hopes\nand regrets intertwine...",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E004_45",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "心の空白を埋めるべく、",
+        "meaning": "to fill the void in each of our hearts,",
+        "en": "to fill the void\nin each of our hearts,",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "E004_46",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "心の補完は始まっていく・・・",
+        "meaning": "the Instrumentality of the heart begins...",
+        "en": "the Instrumentality\nof the heart begins...",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "F000_37",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第壱話 アスカ、来日",
+        "meaning": "Episode 1, Asuka arrives in Japan",
+        "en": "Episode 1\n*Asuka Strikes!*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "F000_38",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "アスカ、来日",
+        "meaning": "Asuka arrives in Japan",
+        "en": "*Asuka Strikes!*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "F000_39",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第壱話 最後のシ者",
+        "meaning": "Episode 1, the last messenger",
+        "en": "Episode 1\n*The Beginning and the End,*\nor *Knockin' on Heaven's Door*",
+        "note": "",
+        "short": "Episode 1\n*The Beginning and the End*"
+      }
+    ]
+  },
+  {
+    "id": "F006_3",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "ネルフ本部、分析室",
+        "meaning": "NERV Headquarters Analysis Room",
+        "en": "NERV Headquarters\nAnalysis Room",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "F007_17",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "松代 第２実験場",
+        "meaning": "Matsushiro Test Site No. 2",
+        "en": "Matsushiro\nTest Site No. 2",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "F007_18",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "地下仮設ケイジ",
+        "meaning": "Temporary Underground Cage",
+        "en": "Temporary Underground Cage",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "F007_26",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "バルディエル",
+        "meaning": "Bardiel",
+        "en": "Bardiel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "F011_13",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "イロウル",
+        "meaning": "Ireul",
+        "en": "Ireul",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "F012_5",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "使徒回収現場",
+        "meaning": "Angel Recovery Site",
+        "en": "Angel Recovery Site",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "F013_15",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第28放置区域（旧東京都心）",
+        "meaning": "Abandoned Sector 28 (Old Tokyo City Center)",
+        "en": "Abandoned Sector 28\n(Old Tokyo City Center)",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "F023_6",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "夕刻",
+        "meaning": "Evening",
+        "en": "Evening",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "F040_4",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "共同墓地",
+        "meaning": "Public Cemetery",
+        "en": "Public Cemetery",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "F086_3",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "誰の？",
+        "meaning": "Whose?",
+        "en": "Whose?",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "F086_4",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "だが、現実は？",
+        "meaning": "But what about reality?",
+        "en": "But what about reality?",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "F086_5",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "何故？",
+        "meaning": "Why?",
+        "en": "Why?",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "F086_6",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "本当に？",
+        "meaning": "Really?",
+        "en": "Really?",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "F086_7",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "望んだものは？",
+        "meaning": "What did you want?",
+        "en": "What did you want?",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "F089_6",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "われら人の声に目覚めるまで",
+        "meaning": "Till human voices wake us",
+        "en": "Till human voices wake us",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N000_12",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "戦闘結果報告",
+        "meaning": "After-Action Report",
+        "en": "After-Action Report",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N000_13",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第３新東京市に襲来",
+        "meaning": "Attack on Tokyo-3",
+        "en": "The target attacked Tokyo-3.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N000_14",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "同市街地にて交戦",
+        "meaning": "Engagement in the city",
+        "en": "We engaged it in the city.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N000_15",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "国連軍、これにＮ²地雷を使用",
+        "meaning": "UN forces deployed an N2 mine.",
+        "en": "UN forces deployed an N2 mine.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N000_16",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "使徒の自己修復機能、及び機能増幅能力を確認",
+        "meaning": "The Angel proved capable of repairing itself and enhancing its own abilities.",
+        "en": "The *Angel* proved capable\nof repairing itself and\nenhancing its own abilities.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N000_17",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "同時刻、エヴァンゲリオン起動",
+        "meaning": "At the same time, Evangelion was activated.",
+        "en": "At the same time,\n*Evangelion* was activated.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N000_18",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "パイロットの活躍により",
+        "meaning": "The pilot's skill proved decisive.",
+        "en": "The pilot's skill proved\ndecisive.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N000_19",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "使徒殲滅に成功",
+        "meaning": "The Angel was destroyed.",
+        "en": "*The Angel was destroyed.*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N000_20",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "使徒の強攻によりパイロット達は苦戦を強いられるが",
+        "meaning": "The Angel's onslaught put the pilots under severe pressure.",
+        "en": "The *Angel's* onslaught\nput the pilots under\nsevere pressure.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N000_21",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "かろうじて使徒殲滅に成功",
+        "meaning": "We only just managed to destroy the Angel.",
+        "en": "We only just managed to\n*destroy the Angel*.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N000_22",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "しかし、パイロットを失う致命的な損害を受ける",
+        "meaning": "We suffered a crippling loss, however. A pilot was killed.",
+        "en": "But we suffered a grave loss.\nOne pilot was killed.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N001_19",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "使徒が市街地に攻撃",
+        "meaning": "The Angel attacked the city.",
+        "en": "The *Angel* attacked the city.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N001_20",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "委員会から、エヴァ出撃要請を受け",
+        "meaning": "At the Committee's request for Eva deployment,",
+        "en": "The Committee requested\nEva deployment.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N001_21",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "エヴァンゲリオン起動",
+        "meaning": "Evangelion was activated.",
+        "en": "*Evangelion* was activated.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N001_22",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "エヴァンゲリオン、同市街地にて使徒と交戦",
+        "meaning": "Evangelion engaged the Angel in the city.",
+        "en": "*Evangelion* engaged\nthe *Angel* in the city.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N002_19",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "太平洋上にて国連艦隊より確認 その後、襲撃を受ける",
+        "meaning": "The UN fleet sighted the target in the Pacific and then came under attack.",
+        "en": "The UN fleet sighted the\ntarget in the Pacific and\nthen came under attack.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N002_20",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "国連艦隊の戦闘記録分析結果",
+        "meaning": "Analysis of the UN fleet's combat logs revealed",
+        "en": "The UN fleet's combat logs\nshowed that",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N002_21",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標は強力な加粒子砲とＡ．Ｔ．フィールドを使用",
+        "meaning": "the target used a powerful particle beam cannon and an A.T. Field.",
+        "en": "the target used a powerful\ncharged particle cannon\nand an A.T. Field.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N002_22",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "これによりポジトロンスナイパーライフルを使用した作戦を決行",
+        "meaning": "We therefore proceeded with an operation using the positron sniper rifle.",
+        "en": "We therefore deployed the\npositron sniper rifle.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N002_23",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標を第３新東京市にて迎撃",
+        "meaning": "We intercepted the target at Tokyo-3.",
+        "en": "We intercepted the target\nat Tokyo-3.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N002_24",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "使徒の強攻によりパイロットは苦戦を強いられるが",
+        "meaning": "The Angel's onslaught put the pilot under severe pressure.",
+        "en": "The *Angel's* onslaught\nput the pilot under\nsevere pressure.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N003_21",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "太平洋上伊勢湾沖に目標を確認",
+        "meaning": "Target sighted in the Pacific off Ise Bay.",
+        "en": "Target sighted in the Pacific\noff Ise Bay.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N003_22",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "同時荷重攻撃の作戦を立案",
+        "meaning": "We devised a plan for a synchronized attack.",
+        "en": "We devised a plan for\na synchronized attack.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N003_23",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標は第３新東京市に再侵攻",
+        "meaning": "The target launched a second assault on Tokyo-3.",
+        "en": "The target launched a second\nassault on Tokyo-3.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N003_24",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "作戦開始後、一体に融合",
+        "meaning": "Once the operation began, the two fused into one.",
+        "en": "As the operation began,\nthe target's two halves\nfused into one.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N003_25",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "パイロット達の同時荷重攻撃により",
+        "meaning": "The pilots carried out a synchronized attack.",
+        "en": "The pilots carried out\na synchronized attack.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N003_26",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "イスラフェル",
+        "meaning": "Israfel",
+        "en": "Israfel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N004_19",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標は、強力な溶解液を武器に市街地を侵攻",
+        "meaning": "The target advanced into the city, using a highly corrosive fluid as a weapon.",
+        "en": "The target advanced into\nthe city, using a highly\ncorrosive fluid as a weapon.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N005_20",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "防衛線にて迎撃システムにより交戦",
+        "meaning": "Our intercept systems engaged the target at the defense line.",
+        "en": "Our intercept systems\nengaged the target\nat the defense line.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N005_21",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "驚異的な攻撃力を持つ使徒に対し必死の応戦を行う",
+        "meaning": "We fought desperately against the Angel's overwhelming firepower.",
+        "en": "We fought desperately\nagainst the *Angel's*\noverwhelming firepower.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N006_16",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標のＡ．Ｔ．フィールド反応有 パターン、青からオレンジへ周期的に変化",
+        "meaning": "Target A.T. Field detected. Pattern alternated between blue and orange at regular intervals.",
+        "en": "Target A.T. Field detected.\nPattern alternated between\nblue and orange at regular\nintervals.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N006_17",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "ＭＡＧＩ回答不能を提示",
+        "meaning": "The MAGI reported no answer was possible.",
+        "en": "The MAGI could give\nno answer.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N006_18",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "膠着状態",
+        "meaning": "Stalemate",
+        "en": "Stalemate",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N006_19",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標形態変化能力保持",
+        "meaning": "The target could change shape.",
+        "en": "The target could change shape.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N006_20",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "敵データ不明のまま交戦、近接戦を回避",
+        "meaning": "With no data on the enemy, we engaged at a distance to avoid close combat.",
+        "en": "With no data on the enemy,\nwe engaged at a distance\nto avoid close combat.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N006_21",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "長期戦を強いられ、苦戦するが",
+        "meaning": "A long, hard battle ensued.",
+        "en": "A long, hard battle ensued.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N006_22",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "使徒、殲滅",
+        "meaning": "Angel destroyed",
+        "en": "*Angel destroyed*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N006_23",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "作戦完遂",
+        "meaning": "Mission accomplished",
+        "en": "*Mission accomplished*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N006_24",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標、エヴァの機体に融合を図る",
+        "meaning": "The target attempted to fuse with the Eva.",
+        "en": "The target attempted\nto fuse with the Eva.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N006_25",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "エヴァ及び、パイロット、目標と生体融合",
+        "meaning": "Both Eva and pilot fused with the target at the biological level.",
+        "en": "The Eva and its pilot fused\nwith the target at the\nbiological level.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N006_26",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "両者の分離不能",
+        "meaning": "Separation was impossible.",
+        "en": "Separation was impossible.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N006_27",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "使徒殲滅のため機体を放棄、自爆を決断",
+        "meaning": "To destroy the Angel, the decision was made to sacrifice the Eva by self-destructing.",
+        "en": "To destroy the *Angel*,\nwe decided to sacrifice\nthe Eva by activating its\nself-destruct system.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N006_28",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "パイロット 死亡確認",
+        "meaning": "Pilot confirmed dead",
+        "en": "Pilot confirmed dead",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N007_8",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "セントラルドグマに突如出現した使徒の正体は、",
+        "meaning": "The Angel that suddenly appeared in Central Dogma",
+        "en": "An *Angel* suddenly appeared\nin Central Dogma.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N007_9",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標はエヴァ弐号機を操り、ターミナルドグマを目指して侵攻",
+        "meaning": "The target seized control of Eva Unit-02 and advanced toward Terminal Dogma.",
+        "en": "The target seized control\nof *Eva Unit-02* and advanced\ntoward Terminal Dogma.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N007_10",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "初号機パイロット碇シンジが目標を追撃",
+        "meaning": "Unit-01 pilot Shinji Ikari pursued the target.",
+        "en": "Unit-01 pilot Shinji Ikari\npursued the target.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N007_11",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "接触に成功",
+        "meaning": "Contact established",
+        "en": "Contact established.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N007_12",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "結果、",
+        "meaning": "As a result,",
+        "en": "Outcome",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N007_13",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標の説得に成功",
+        "meaning": "the target was persuaded to stand down.",
+        "en": "We persuaded the target\nto stand down.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N007_14",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "以後、渚カヲルは従来通り",
+        "meaning": "Kaworu Nagisa has since resumed his duties",
+        "en": "Kaworu Nagisa continued",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N007_15",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標の説得に失敗し、",
+        "meaning": "efforts to reason with the target failed.",
+        "en": "We failed to persuade\nthe target to stand down.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N007_16",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "フィフス・チルドレン 渚カヲルであることが判明",
+        "meaning": "was identified as the Fifth Child, Kaworu Nagisa.",
+        "en": "The Angel was identified as\nthe Fifth Child,\nKaworu Nagisa.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N007_17",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "しかし、弐号機の攻撃により、初号機は戦闘不能",
+        "meaning": "However, an attack by Unit-02 put Unit-01 out of action.",
+        "en": "However, an attack by\nUnit-02 put Unit-01\nout of action.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N007_18",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標のターミナルドグマ侵入阻止に失敗する",
+        "meaning": "We failed to prevent the target from entering Terminal Dogma.",
+        "en": "We failed to prevent\nthe target from entering\nTerminal Dogma.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N007_19",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "初号機が目標を殲滅",
+        "meaning": "Unit-01 destroyed the target.",
+        "en": "Unit-01 destroyed the target.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N007_20",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "フィフス・チルドレンとしてエヴァパイロットを続行",
+        "meaning": "as the Fifth Child and continues to pilot an Eva.",
+        "en": "to pilot an Eva as\nthe Fifth Child.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N008_13",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標はエヴァ弐号機を輸送中の太平洋国連艦隊を襲撃",
+        "meaning": "The target attacked the UN Pacific Fleet as it was transporting Eva Unit-02.",
+        "en": "The target attacked the UN\nPacific Fleet as it was\ntransporting Eva Unit-02.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N008_14",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "これに対し、セカンド・チルドレン惣流・アスカ・ラングレーは、",
+        "meaning": "In response, the Second Child, Asuka Langley Soryu,",
+        "en": "In response, the Second Child,\nAsuka Langley Soryu,",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N008_15",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "エヴァ弐号機を起動し、応戦",
+        "meaning": "activated Eva Unit-02 and fought back.",
+        "en": "activated *Eva Unit-02*\nand fought back.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N008_16",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "しかし、Ｂ型装備による水中戦という、最悪の戦況を強いられる",
+        "meaning": "She had to fight underwater in Type B equipment, the worst possible conditions.",
+        "en": "She fought underwater in\nType B equipment under the\nworst possible conditions.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N008_17",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "残存戦艦二隻による零距離射撃作戦を決行",
+        "meaning": "Two surviving battleships carried out a point-blank attack.",
+        "en": "Two surviving battleships\ncarried out a point-blank\nattack.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N008_18",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "国連軍の協力を得てかろうじて使徒を撃破",
+        "meaning": "With help from UN forces, we narrowly defeated the Angel.",
+        "en": "With help from UN forces,\nwe narrowly defeated\nthe *Angel*.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N008_19",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "この危機的状況を打破するため残存戦艦二隻による零距離射撃作戦を決行",
+        "meaning": "To break the deadlock, two surviving battleships carried out a point-blank attack.",
+        "en": "To break the deadlock,\ntwo surviving battleships\ncarried out a point-blank\nattack.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N008_20",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "だが、作戦は失敗に終る",
+        "meaning": "The operation failed.",
+        "en": "The operation failed.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N008_21",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "エヴァ弐号機は戦闘不能 使徒殲滅に失敗",
+        "meaning": "Eva Unit-02 was disabled. We failed to destroy the Angel.",
+        "en": "Eva Unit-02 was disabled.\nWe failed to destroy\nthe *Angel*.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N008_22",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "その後、目標は第３新東京市に上陸、ゼロエリアへ侵攻",
+        "meaning": "The target then came ashore at Tokyo-3 and advanced into the Zero Area.",
+        "en": "The target then came ashore\nat Tokyo-3 and advanced\ninto the Zero Area.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N008_23",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "＝作戦要綱＝ 弐号機が目標の口を開口 全艦突入、艦首主砲塔の直接砲撃の後さらに自爆",
+        "meaning": "Operations Plan Unit-02 pries open the jaws. Both ships enter, fire their forward guns at point-blank range, then self-destruct.",
+        "en": "*Operations Plan*\nUnit-02 pries open the jaws.\nBoth ships enter, fire their\nforward guns at point-blank\nrange, then self-destruct.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N008_24",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "ガギエル",
+        "meaning": "Gaghiel",
+        "en": "Gaghiel",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N009_10",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "Ａ－１７、使徒捕獲作戦の結果報告",
+        "meaning": "Operation A-17 Angel Capture After-Action Report",
+        "en": "*Operation A-17*\nAngel Capture\nAfter-Action Report",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N009_11",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "浅間山火口内にて発見された使徒を捕獲するため",
+        "meaning": "To capture the Angel found in the crater of Mt. Asama,",
+        "en": "Our mission was to capture\nthe *Angel* found in the\ncrater of Mt. Asama.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N009_12",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "エヴァ弐号機Ｄ型装備で火口内に沈降、目標への接触を図る",
+        "meaning": "In Type D equipment, Eva Unit-02 descended into the crater to make contact with the target.",
+        "en": "In Type D equipment,\n*Eva Unit-02* descended into\nthe crater to make contact\nwith the target.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N009_13",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "深度１７８０ｍにて、目標を発見",
+        "meaning": "Target located at a depth of 1,780 meters.",
+        "en": "Target located at a depth\nof 1,780 meters.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N009_14",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "捕獲を試みるが、目標は孵化を開始",
+        "meaning": "During the capture attempt, the target began to hatch.",
+        "en": "During the capture attempt,\nthe target began to hatch.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N009_15",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "作戦を使徒殲滅に変更",
+        "meaning": "Revised objective: Destroy the Angel",
+        "en": "Revised objective:\n*Destroy the Angel*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N009_16",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "高温高圧という不利な状況下での戦闘に苦戦を強いられるが、",
+        "meaning": "Despite the extreme heat and pressure that hampered combat operations,",
+        "en": "Despite the extreme heat\nand pressure,",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N009_17",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "冷却液による熱膨張を利用した攻撃を敢行",
+        "meaning": "Unit-02 launched an attack using coolant to exploit thermal expansion.",
+        "en": "Unit-02 used coolant to\nattack the target, exploiting\nthermal expansion.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N009_18",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "Ａ－１７、使徒捕獲作戦",
+        "meaning": "Operation A-17 Angel Capture",
+        "en": "*Operation A-17*\nAngel Capture",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N009_19",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "高温高圧という不利な状況下での戦闘に苦戦を強いられ、",
+        "meaning": "The extreme heat and pressure put Unit-02 at a severe disadvantage.",
+        "en": "The extreme heat and pressure\nput Unit-02 at a severe\ndisadvantage.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N009_20",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "弐号機、大破 そのまま機体は消失する",
+        "meaning": "Unit-02 was wrecked and subsequently vanished.",
+        "en": "*Unit-02 was wrecked*\nand subsequently vanished.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N009_21",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標は、浅間山から第３新東京市へ侵攻",
+        "meaning": "The target advanced from Mt. Asama toward Tokyo-3.",
+        "en": "The target advanced from\nMt. Asama toward Tokyo-3.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N009_22",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "サンダルフォン",
+        "meaning": "Sandalphon",
+        "en": "Sandalphon",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N010_16",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "インド洋上空衛星軌道上に目標を発見",
+        "meaning": "Target detected in orbit over the Indian Ocean.",
+        "en": "Target detected in orbit\nover the Indian Ocean.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N010_17",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "Ｎ²航空爆雷を使用するが、通用せず",
+        "meaning": "N2 aerial depth charges proved ineffective.",
+        "en": "N2 aerial depth charges\nproved ineffective.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N010_18",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標は誤差修正しながら、組織の一部を落下させ攻撃",
+        "meaning": "The target dropped pieces of its own tissue, correcting its aim with each attack.",
+        "en": "The target dropped pieces\nof its own tissue, correcting\nits aim with each attack.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N010_19",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "ネルフ権限における特別宣言Ｄ－１７を発令 全市民の避難を行う",
+        "meaning": "NERV invoked its authority to issue Special Order D-17 and evacuated the entire city.",
+        "en": "NERV invoked its authority\nto issue Special Order *D-17*\nand evacuated the entire city.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N010_20",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標は第３新東京市を目掛け、降下",
+        "meaning": "The target began its descent toward Tokyo-3.",
+        "en": "The target began its descent\ntoward Tokyo-3.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N010_21",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "成層圏より飛来する目標に対し",
+        "meaning": "As the target descended from the stratosphere,",
+        "en": "As the target descended\nfrom the stratosphere,",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N010_22",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "エヴァによる直接要撃を試みる",
+        "meaning": "we deployed the Evas to intercept it directly.",
+        "en": "we deployed the *Evas*\nto intercept it directly.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N010_23",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "エヴァは見事使徒を受け止め",
+        "meaning": "The Evas caught the Angel in mid-descent.",
+        "en": "The *Evas* caught the *Angel*\nin mid-descent.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N010_24",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "エヴァは見事使徒を受け止め使徒殲滅に成功するが",
+        "meaning": "The Evas caught and destroyed the Angel, but at a cost.",
+        "en": "The *Evas* caught and destroyed\nthe *Angel*, but at a cost.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N010_25",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "パイロットを失うという致命的な損害を受ける",
+        "meaning": "We suffered the devastating loss of a pilot.",
+        "en": "We suffered the devastating\nloss of a pilot.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_13",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標は第３新東京市直上に突如出現",
+        "meaning": "The target suddenly appeared directly over Tokyo-3.",
+        "en": "The target suddenly appeared\ndirectly over Tokyo-3.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_14",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "エヴァ初号機による牽制攻撃を行う",
+        "meaning": "Eva Unit-01 launched a diversionary attack.",
+        "en": "*Eva Unit-01* launched\na diversionary attack.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_15",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標の本体",
+        "meaning": "The target's true form",
+        "en": "The target's true form",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_16",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "虚数空間 ディラックの海",
+        "meaning": "Imaginary space The Dirac Sea",
+        "en": "Imaginary space\nThe *Dirac Sea*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_17",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "初号機、消失",
+        "meaning": "Unit-01 vanished.",
+        "en": "Unit-01 vanished.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_18",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "エヴァ初号機救出のため、強制サルベージ作戦を実行",
+        "meaning": "We initiated a forced salvage operation to recover Eva Unit-01.",
+        "en": "We began preparations for\na forced salvage operation\nto recover Eva Unit-01.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_19",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "だが、サルベージ作戦開始直前、",
+        "meaning": "But just before the salvage operation was to begin,",
+        "en": "But just before the salvage\noperation was to begin,",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_20",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "エヴァ初号機は自ら目標を引き裂き、",
+        "meaning": "Eva Unit-01 tore the target apart from within",
+        "en": "Eva Unit-01 tore the target\napart from within",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_21",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "脱出",
+        "meaning": "and broke free.",
+        "en": "*and broke free.*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_22",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "何故、",
+        "meaning": "How",
+        "en": "*How*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_23",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "エヴァ初号機が脱出出来たのか？",
+        "meaning": "did Eva Unit-01 escape?",
+        "en": "did Eva Unit-01 escape?",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_24",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "詳細不明 現在調査中",
+        "meaning": "Details unknown Investigation in progress",
+        "en": "*Details unknown*\nInvestigation in progress",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_25",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "エヴァ初号機救出のため、強制サルベージ作戦を立案",
+        "meaning": "We drew up plans for a forced salvage operation to recover Eva Unit-01.",
+        "en": "We drew up plans for a forced\nsalvage operation to recover\nEva Unit-01.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_26",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "実行",
+        "meaning": "Operation launched",
+        "en": "*Operation launched*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_27",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "初号機のサルベージ成功",
+        "meaning": "Unit-01 recovered",
+        "en": "Unit-01 recovered",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_28",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "だが、",
+        "meaning": "However,",
+        "en": "However,",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_29",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "不完全な虚数空間への干渉により",
+        "meaning": "incomplete control over imaginary space",
+        "en": "our limited ability to\naffect imaginary space",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_30",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "他のパイロットを失う致命的な損害を受ける",
+        "meaning": "cost us another pilot, a devastating loss.",
+        "en": "cost us another pilot.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_31",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標の本体となる虚数空間ディラックの海に飲み込まれ",
+        "meaning": "Unit-01 was engulfed by the target's true body, a region of imaginary space known as the Dirac Sea.",
+        "en": "Unit-01 was engulfed by\nthe target's true body,\na region of imaginary space\nknown as the *Dirac Sea*.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_32",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "作戦を実行",
+        "meaning": "Operation launched",
+        "en": "Operation launched",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_33",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "だが、虚数空間への干渉に失敗し、",
+        "meaning": "However, our attempt to affect imaginary space failed.",
+        "en": "However, our attempt to\naffect imaginary space failed.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N011_34",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "エヴァ全機、消失する",
+        "meaning": "All Evas vanished.",
+        "en": "All Evas vanished.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N012_10",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標は衛星軌道上に突如出現",
+        "meaning": "The target suddenly appeared in orbit.",
+        "en": "The target suddenly appeared\nin orbit.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N012_11",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "超長距離射撃による対空迎撃",
+        "meaning": "We attempted to intercept it with extreme long-range fire.",
+        "en": "We attempted to intercept it\nwith extreme long-range fire.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N012_12",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "出力不足のため、Ａ．Ｔ．フィールドを突破出来ず",
+        "meaning": "Power output was insufficient to penetrate its A.T. Field.",
+        "en": "Power output was insufficient\nto penetrate its A.T. Field.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N012_13",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標は心理攻撃を展開",
+        "meaning": "The target launched a psychological attack.",
+        "en": "The target launched\na psychological attack.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N012_14",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "パイロットは、目標の心理攻撃に苦戦",
+        "meaning": "The pilot struggled to resist the psychological assault.",
+        "en": "The pilot struggled to resist\nthe psychological assault.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N012_15",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "この状況を打開するため、",
+        "meaning": "To break the stalemate,",
+        "en": "To break the stalemate,",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N012_16",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "ロンギヌスの槍、使用決断",
+        "meaning": "we authorized the use of the Lance of Longinus.",
+        "en": "we authorized the use of\nthe *Lance of Longinus*.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N012_17",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "ロンギヌスの槍により、使徒殲滅に成功",
+        "meaning": "The Lance of Longinus destroyed the Angel.",
+        "en": "The Lance of Longinus\ndestroyed the *Angel*.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N012_18",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "槍は第一宇宙速度を突破、月軌道に移行",
+        "meaning": "The Lance exceeded orbital velocity and entered lunar orbit.",
+        "en": "The *Lance* exceeded orbital\nvelocity and entered\nlunar orbit.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N012_19",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "槍は回収不能となる",
+        "meaning": "The Lance was beyond recovery.",
+        "en": "The *Lance* was beyond recovery.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N012_20",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "また、目標の心理攻撃により",
+        "meaning": "As a further consequence of the psychological attack,",
+        "en": "As a result of the target's\npsychological attack,",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N012_21",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "作戦終了後、パイロット死亡",
+        "meaning": "the pilot died after the operation.",
+        "en": "the *pilot died*\nafter the operation.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N012_22",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "アラエル",
+        "meaning": "Arael",
+        "en": "Arael",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N013_12",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "Ｊ．Ａ．暴走事件報告",
+        "meaning": "Jet Alone Runaway Incident Report",
+        "en": "Jet Alone\nRunaway Incident Report",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N013_13",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "制御棒、作動不能 炉心融解の危険 自動停止、確率０．００００２％",
+        "meaning": "Control rods inoperative. Risk of core meltdown. Probability of automatic shutdown: 0.00002%",
+        "en": "Control rods inoperative.\nRisk of core meltdown.\nProbability of automatic\nshutdown: 0.00002%",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N013_14",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "Ｊ．Ａ．を停止させるべく、Ｊ．Ａ．内部に直接進入",
+        "meaning": "To shut down Jet Alone, we went aboard",
+        "en": "To shut down Jet Alone,\nwe went aboard",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N013_15",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "全プログラムを消去する作戦を実行",
+        "meaning": "and attempted to erase all its programs.",
+        "en": "and attempted to erase\nall its programs.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N013_16",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "しかし、プログラムは変更されており、",
+        "meaning": "However, the program had been altered.",
+        "en": "However, the program\nhad been altered.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N013_17",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "プログラム消去パスワード拒否",
+        "meaning": "Program deletion Password rejected",
+        "en": "Program deletion\n*Password rejected*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N013_18",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "作戦を変更 強制的に制御棒を動かす",
+        "meaning": "We changed tactics and tried to force the control rods into place.",
+        "en": "We changed tactics and\ntried to force the control\nrods into place.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N013_19",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "それとは無関係にＪ．Ａ．は活動を停止",
+        "meaning": "Jet Alone shut down independently of our efforts.",
+        "en": "Jet Alone shut down\nindependently of our efforts.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N013_20",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "今回の事件は、何者かの手により仕組まれた可能性が高い",
+        "meaning": "It is highly probable that someone engineered the incident.",
+        "en": "It is highly probable\nthat someone engineered\nthe incident.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N014_20",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標は、エヴァ参号機に潜み、起動実験中に確認",
+        "meaning": "The target was discovered inside Eva Unit-03 during the activation test.",
+        "en": "The target was discovered\ninside Eva Unit-03 during\nthe activation test.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N014_21",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "参号機、廃棄 使徒と識別し戦闘開始",
+        "meaning": "Unit-03 was written off, redesignated an Angel and engaged in combat.",
+        "en": "We wrote off Unit-03,\nclassified it as an *Angel*\nand engaged it.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N014_22",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標は、参号機を操り、圧倒的な強さを見せるが",
+        "meaning": "In control of Unit-03, the target displayed overwhelming strength.",
+        "en": "In control of Unit-03,\nthe target displayed\noverwhelming strength.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N014_23",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "苦戦の末、使徒殲滅に成功",
+        "meaning": "After a bitter struggle, we destroyed the Angel.",
+        "en": "After a bitter struggle,\nwe *destroyed the Angel*.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N014_24",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "参号機パイロット 鈴原トウジ 死亡",
+        "meaning": "Unit-03 pilot Toji Suzuhara killed in action",
+        "en": "Unit-03 pilot *Toji Suzuhara*\n*was confirmed dead.*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N015_9",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "エヴァシリーズ９機に果敢に挑むエヴァ",
+        "meaning": "Our Eva boldly took on all nine Eva Series units.",
+        "en": "Our *Eva* boldly took on\nall nine *Eva Series* units.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N015_10",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "Ｓ²機関を搭載し、圧倒的な戦闘力を持つ目標を前に",
+        "meaning": "Faced with the overwhelming power of an enemy equipped with S2 Engines,",
+        "en": "Equipped with S2 Engines,\nthe enemy had overwhelming\ncombat power.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N015_11",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "果ての無いような苦戦を強いられる",
+        "meaning": "our Eva fought a desperate, seemingly endless battle.",
+        "en": "Our Eva fought a desperate,\nseemingly endless battle.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N015_12",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "しかし、",
+        "meaning": "In the end, however,",
+        "en": "Even so,",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N015_13",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "全てのエヴァシリーズ、殲滅に成功",
+        "meaning": "the entire Eva Series was destroyed.",
+        "en": "the entire *Eva Series*\nwas destroyed.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N015_14",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "そして…",
+        "meaning": "And then...",
+        "en": "And then...",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N015_15",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "ついに、我々のエヴァはエヴァシリーズによって沈黙する",
+        "meaning": "Finally, the Eva Series silenced our Eva.",
+        "en": "the *Eva Series* finally\nsilenced our *Eva*.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "N015_16",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "パイロットの生死も不明",
+        "meaning": "The pilot's fate is unknown.",
+        "en": "The pilot's fate is unknown.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S001_20",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "時に、西暦２０１５年",
+        "meaning": "The year is 2015 A.D.",
+        "en": "The year is 2015 A.D.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S001_21",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第３新東京市直上",
+        "meaning": "Directly above Tokyo-3",
+        "en": "Directly above Tokyo-3",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S001_22",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "使徒に対する通常兵器の効果は認められず",
+        "meaning": "Conventional weapons prove ineffective against the Angel.",
+        "en": "Conventional weapons prove\nineffective against the *Angel*.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S001_23",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "国連軍は作戦の遂行を断念",
+        "meaning": "UN forces abandon the operation",
+        "en": "UN forces abandon\nthe operation",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S001_24",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "全指揮権を特務機関『ネルフ』へ委譲",
+        "meaning": "and transfer full command to the special agency NERV.",
+        "en": "and transfer full command\nto the special agency *NERV*.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S001_25",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "ネルフ本部、第７ケイジ",
+        "meaning": "NERV Headquarters Cage 7",
+        "en": "NERV Headquarters\nCage 7",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S001_26",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "最初の適格者（ファースト・チルドレン）",
+        "meaning": "First qualified pilot, read as First Child",
+        "en": "*First Child*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S001_27",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "綾波レイ",
+        "meaning": "Rei Ayanami",
+        "en": "Rei Ayanami",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S001_28",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "３人目の適格者（サード・チルドレン）",
+        "meaning": "Third qualified pilot, read as Third Child",
+        "en": "*Third Child*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S001_29",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "碇シンジ",
+        "meaning": "Shinji Ikari",
+        "en": "Shinji Ikari",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S001_30",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "逃げちゃ駄目だ",
+        "meaning": "I mustn't run away.",
+        "en": "I mustn't run away.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S001_31",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第壱話 使徒、襲来",
+        "meaning": "Episode 1 Angel Attack",
+        "en": "Episode 1\n*Angel Attack*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S002_15",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "太平洋・国連軍艦隊",
+        "meaning": "Pacific Ocean UN Fleet",
+        "en": "Pacific Ocean\nUN Fleet",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S002_16",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "２人目の適格者（セカンド・チルドレン）",
+        "meaning": "Second qualified pilot, read as Second Child",
+        "en": "*Second Child*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S002_17",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "惣流・アスカ・ラングレー",
+        "meaning": "Asuka Langley Soryu",
+        "en": "Asuka Langley Soryu",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S003_19",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第壱話 レイ、心のむこうに",
+        "meaning": "Rei, beyond the heart",
+        "en": "Episode 1\n*Rei I*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S004_4",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "ネルフ本部、第１発令所",
+        "meaning": "NERV Headquarters Command Center 1",
+        "en": "NERV Headquarters\nCommand Center 1",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S005_26",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第壱話 女の戦い",
+        "meaning": "Episode 1 A Woman's Battle",
+        "en": "Episode 1\nA *Woman's* Battle",
+        "note": "Emphasize Woman as in the Japanese title."
+      }
+    ]
+  },
+  {
+    "id": "S006_4",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第壱話 アナザー・ワールド",
+        "meaning": "Episode 1 Another World",
+        "en": "Episode 1\n*Another World*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S007_10",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "セントラルドグマに突如出現した使徒の正体は、",
+        "meaning": "The Angel that suddenly appeared in Central Dogma",
+        "en": "An *Angel* suddenly appeared\nin Central Dogma.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S007_11",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標は、ターミナルドグマを目指して侵攻",
+        "meaning": "The target advanced toward Terminal Dogma.",
+        "en": "The target advanced\ntoward Terminal Dogma.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S007_12",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "初号機パイロット碇シンジ 参号機パイロット鈴原トウジが目標を追撃",
+        "meaning": "Shinji Ikari in Unit-01 and Toji Suzuhara in Unit-03 pursued the target.",
+        "en": "Shinji Ikari in Unit-01\nand Toji Suzuhara in Unit-03\npursued the target.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S007_13",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "接触に成功",
+        "meaning": "Contact established",
+        "en": "Contact established.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S007_14",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "結果、",
+        "meaning": "As a result,",
+        "en": "Outcome",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S007_15",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "目標の説得に成功",
+        "meaning": "the target was persuaded to stand down.",
+        "en": "We persuaded the target\nto stand down.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S007_17",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第壱話 エンジェル バスター",
+        "meaning": "Episode 1 Angel Buster",
+        "en": "Episode 1\n*Angel Buster*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S008_2",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第壱話 トウジ ふたたび",
+        "meaning": "Episode 1 Toji Returns",
+        "en": "Episode 1\n*Toji* Returns",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S009_6",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "加持 リョウジ",
+        "meaning": "Ryoji Kaji",
+        "en": "Ryoji Kaji",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S009_8",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "特殊監査部所属",
+        "meaning": "Special Inspection Department",
+        "en": "Special Inspection Department",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S009_9",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第壱話 ＶＳ．ゼーレ",
+        "meaning": "Episode 1 VS. SEELE",
+        "en": "Episode 1\nVS. *SEELE*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S010_2",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第壱話 シバムラティックバランス",
+        "meaning": "Episode 1 Shibamuratic Balance",
+        "en": "Episode 1\n*Shibamuratic Balance*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S011_6",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第壱話 人類補完計画",
+        "meaning": "Episode 1 Human Instrumentality Project",
+        "en": "Episode 1\n*Human Instrumentality Project*",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "S012_2",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第壱話 補完される心",
+        "meaning": "Episode 1 The Heart Made Whole",
+        "en": "Episode 1\nA *Heart* Made Whole",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "IM003551",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "「何を願う？」",
+        "meaning": "\"What do you wish for?\"",
+        "en": "\"What do you wish for?\"",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "IM003552",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "「本当にそうなのか？」",
+        "meaning": "\"Is that really true?\"",
+        "en": "\"Is that really true?\"",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "IM003553",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "「今までは、充たされていたのか？」",
+        "meaning": "\"Were you satisfied until now?\"",
+        "en": "\"Were you satisfied\nuntil now?\"",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "IM003554",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "「現実を認めたくない、受け入れたくない。」",
+        "meaning": "\"I don't want to face reality. I don't want to accept it.\"",
+        "en": "\"I don't want to face reality.\nI don't want to accept it.\"",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "IM003555",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "「逃げることしかできない。」",
+        "meaning": "\"All I can do is run away.\"",
+        "en": "\"All I can do is run away.\"",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "IM003556",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "「誰も、他人の心はわからない。」",
+        "meaning": "\"No one knows what's in another person's heart.\"",
+        "en": "\"No one knows what's in\n*another person's* heart.\"",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "IM003557",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "「しかし、やがてそれは裏切られる。」",
+        "meaning": "\"But sooner or later, that trust will be betrayed.\"",
+        "en": "\"But sooner or later,\nthat trust will be betrayed.\"",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "IM003558",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "「しかし、期待はできない。」",
+        "meaning": "\"But I can't count on it.\"",
+        "en": "\"But I can't count on it.\"",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "IM003559",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "「しかし、現実は何も変わらない。」",
+        "meaning": "\"But that doesn't change reality one bit.\"",
+        "en": "\"But that doesn't change\nreality one bit.\"",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "IM003560",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "「そうやって、自分に嘘をついて、これからも生きていく。」",
+        "meaning": "\"That's how I'll go on living, lying to myself.\"",
+        "en": "\"That's how I'll go on living,\nlying to *myself*.\"",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "IM003561",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "「だが、いつも自由は与えられている。」",
+        "meaning": "\"But you've always been free to choose.\"",
+        "en": "\"But you've always been\nfree to choose.\"",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "IM003562",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "おめでとう",
+        "meaning": "Congratulations!",
+        "en": "Congratulations!",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "IM003563",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "ありがとう",
+        "meaning": "Thank you",
+        "en": "Thank you",
+        "note": ""
+      }
+    ]
+  }
+]

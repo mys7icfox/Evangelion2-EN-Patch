@@ -1,0 +1,1269 @@
+[
+{
+"file": "SLPS_252.99",
+"off": "0x10b058",
+"max_bytes": 31,
+"ja": "変形した眼鏡を握り締めた…。",
+"en": "Gripped the bent glasses..."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b078",
+"max_bytes": 79,
+"ja": "プレイヤ以外のキャラが所持すると、親愛を上げる思考が選択されやすくなります。",
+"en": "If held by a non-player character, they will favor affection-raising thoughts."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b0c8",
+"max_bytes": 15,
+"ja": "変形した眼鏡",
+"en": "Bent Glasses"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b0d8",
+"max_bytes": 23,
+"ja": "戦闘能力が向上します。",
+"en": "Raises combat ability."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b0f0",
+"max_bytes": 23,
+"ja": "特別仕様プラグスーツ",
+"en": "Special Plugsuit"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b108",
+"max_bytes": 79,
+"ja": "セカンド・チルドレンに関する最深度情報を入手するために偽造された出張計画書。",
+"en": "A forged trip plan to obtain top-depth info on the Second Child."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b158",
+"max_bytes": 23,
+"ja": "ドイツ出張計画書",
+"en": "Germany Trip Plan"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b170",
+"max_bytes": 71,
+"ja": "第１始祖民族に関する非公開情報を入手するために偽造された出張計画書。",
+"en": "A forged trip plan to get classified info on the First Ancestral Race."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b1b8",
+"max_bytes": 23,
+"ja": "小笠原出張計画書",
+"en": "Ogasawara Trip Plan"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b1d0",
+"max_bytes": 71,
+"ja": "ロンギヌスの槍に関する非公開情報を入手するために偽造された出張計画書。",
+"en": "A forged trip plan to get classified info on the Lance of Longinus."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b218",
+"max_bytes": 15,
+"ja": "南極視察計画書",
+"en": "Antarctic Plan"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b228",
+"max_bytes": 63,
+"ja": "Σ機関に関する非公開情報を\n入手するために偽造された出張計画書。",
+"en": "A forged trip plan to get\nclassified info on Sigma Unit."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b268",
+"max_bytes": 23,
+"ja": "第２支部視察計画書",
+"en": "Branch 2 Inspection"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b280",
+"max_bytes": 63,
+"ja": "このアイテムを所持した状態で、ネルフ施設に移動してください。",
+"en": "Carry this item and go to a NERV facility."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b2c0",
+"max_bytes": 79,
+"ja": "マルドゥック機関に関する最深度情報を入手するために偽造された出張計画書。",
+"en": "A forged trip plan to obtain top-depth info on the Marduk Institute."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b310",
+"max_bytes": 15,
+"ja": "京都出張計画書",
+"en": "Kyoto Trip Plan"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b320",
+"max_bytes": 31,
+"ja": "ゼーレ専用のＩＤカード。",
+"en": "An ID card for SEELE only."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b340",
+"max_bytes": 15,
+"ja": "ゼーレＩＤ",
+"en": "SEELE ID"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b350",
+"max_bytes": 23,
+"ja": "偽造されたＩＤカード。",
+"en": "A forged ID card."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b368",
+"max_bytes": 15,
+"ja": "特殊偽造ＩＤ",
+"en": "Special Fake ID"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b378",
+"max_bytes": 31,
+"ja": "上級ネルフ職員のＩＤカード。",
+"en": "A senior NERV staff ID card."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b398",
+"max_bytes": 23,
+"ja": "上級ネルフ職員ＩＤ",
+"en": "Sr. NERV Staff ID"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b3b0",
+"max_bytes": 31,
+"ja": "ネルフ職員のＩＤカード。",
+"en": "A NERV staff ID card."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b3d0",
+"max_bytes": 23,
+"ja": "ネルフスタッフＩＤ",
+"en": "NERV Staff ID"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b3e8",
+"max_bytes": 63,
+"ja": "使うと、非公開情報か最深度情報を入手することが出来る書類。",
+"en": "Document that yields classified or top-depth info when used."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b428",
+"max_bytes": 15,
+"ja": "機密報告書",
+"en": "Secret Report"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b438",
+"max_bytes": 79,
+"ja": "使うと、一般情報か非公開情報、まれに最深度情報を入手することが出来る書類。",
+"en": "Document that yields general or classified, rarely top-depth info."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b488",
+"max_bytes": 15,
+"ja": "極秘報告書",
+"en": "Classified Rpt"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b498",
+"max_bytes": 31,
+"ja": "有益な情報は得られなかった。",
+"en": "No useful info obtained."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b4b8",
+"max_bytes": 7,
+"ja": "なし",
+"en": "None"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b4c0",
+"max_bytes": 71,
+"ja": "使うと、一般情報か、まれに非公開情報を入手することが出来る書類。",
+"en": "Document that yields general or, rarely, classified info when used."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b508",
+"max_bytes": 15,
+"ja": "未検閲の報告書",
+"en": "Unvetted Report"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b518",
+"max_bytes": 23,
+"ja": "なんか緊張してきた。",
+"en": "I'm getting nervous."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b530",
+"max_bytes": 23,
+"ja": "緊張感に包まれる飲み物",
+"en": "Nerve-Racking Drink"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b548",
+"max_bytes": 63,
+"ja": "使うと、体調の水分は回復しますが、緊張した気分になります。",
+"en": "Restores body hydration but makes you feel nervous."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b588",
+"max_bytes": 15,
+"ja": "ホラードリンク",
+"en": "Horror Drink"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b598",
+"max_bytes": 23,
+"ja": "嫌な気分になった…。",
+"en": "Feel awful..."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b5b0",
+"max_bytes": 23,
+"ja": "辛い気分になれる飲み物",
+"en": "Sours your mood drink"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b5c8",
+"max_bytes": 55,
+"ja": "使うと、体調の水分は回復しますが、嫌な気分になります。",
+"en": "Restores Thirst, but puts you in a bad mood."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b600",
+"max_bytes": 23,
+"ja": "ハリネズミエキス",
+"en": "Hedgehog Extract"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b618",
+"max_bytes": 23,
+"ja": "怒りが込み上げてきた！",
+"en": "Rage is boiling up!"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b630",
+"max_bytes": 31,
+"ja": "怒りたい気分になれる飲み物",
+"en": "A drink that makes you angry"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b650",
+"max_bytes": 63,
+"ja": "使うと、体調の水分は回復しますが、腹立たしい気分になります。",
+"en": "Restores Thirst, but makes you feel irritated."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b690",
+"max_bytes": 23,
+"ja": "ヴァルカンジュース",
+"en": "Vulcan Juice"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b6a8",
+"max_bytes": 23,
+"ja": "ちょっとヘコんだ…。",
+"en": "Feeling a bit down..."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b6c0",
+"max_bytes": 31,
+"ja": "悲しい気分に浸れる飲み物",
+"en": "A drink for sad moods"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b6e0",
+"max_bytes": 63,
+"ja": "使うと、体調の水分は回復しますが、悲しい気分になります。",
+"en": "Restores Thirst, but makes you feel sad."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b720",
+"max_bytes": 15,
+"ja": "クライドリンク",
+"en": "Cry Drink"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b730",
+"max_bytes": 47,
+"ja": "体力が少し回復して、気持ちも落ち着いた！",
+"en": "Regained some HP and calmed down!"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b760",
+"max_bytes": 23,
+"ja": "気持ちが落ち着く飲み物",
+"en": "A calming drink"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b778",
+"max_bytes": 55,
+"ja": "使うと、体調の空腹と水分を回復し、気分は落ち着きます。",
+"en": "Restores Hunger and Thirst, and calms you."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b7b0",
+"max_bytes": 23,
+"ja": "スポーツドリンク",
+"en": "Sports Drink"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b7c8",
+"max_bytes": 31,
+"ja": "体力が回復して、目も覚めた！",
+"en": "HP restored and I'm awake!"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b7e8",
+"max_bytes": 15,
+"ja": "疲労回復飲料",
+"en": "Recovery Drink"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b7f8",
+"max_bytes": 55,
+"ja": "使うと、体調の空腹と眠気を回復し、気分も良くなります。",
+"en": "Restores Hunger and Sleep, and lifts your mood."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b830",
+"max_bytes": 15,
+"ja": "快適ゼット",
+"en": "Comfort Z"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b840",
+"max_bytes": 47,
+"ja": "喉は潤ったけど、トイレに行きたくなった！",
+"en": "Not thirsty, but need the toilet!"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b870",
+"max_bytes": 15,
+"ja": "水分補完飲料",
+"en": "Hydration Drink"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b880",
+"max_bytes": 79,
+"ja": "使うと、体調の水分は全回復しますが、徐々に体調のＷＣが増加していきます。",
+"en": "Fully restores Thirst, but WC slowly rises."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b8d0",
+"max_bytes": 23,
+"ja": "マックスウォーター",
+"en": "Max Water"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b8e8",
+"max_bytes": 23,
+"ja": "悶々としてきた。",
+"en": "Getting restless."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b900",
+"max_bytes": 23,
+"ja": "元気になる飲み物",
+"en": "A pep-up drink"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b918",
+"max_bytes": 55,
+"ja": "使うと、体調の空腹を回復し、Ｈな気分が上昇します。",
+"en": "Restores Hunger and raises your Lust level."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b950",
+"max_bytes": 23,
+"ja": "絶倫黒マムシドリンク",
+"en": "Black Viper Drink"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b968",
+"max_bytes": 15,
+"ja": "安眠促進寝具",
+"en": "Sleep Bedding"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b978",
+"max_bytes": 71,
+"ja": "所持していると、体調の眠気の\n回復効率が、就寝時に少しアップします。",
+"en": "While held, Sleep recovers a bit\nfaster when you go to bed."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b9c0",
+"max_bytes": 15,
+"ja": "安眠マクラ",
+"en": "Sleep Pillow"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10b9d0",
+"max_bytes": 47,
+"ja": "希少な本皮と、職人技術が注ぎ込まれた一品",
+"en": "Rare leather and master craftsmanship"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10ba00",
+"max_bytes": 79,
+"ja": "プレイヤ以外のキャラが所持すると、名声を高めたい思考が選択されやすくなります。",
+"en": "If held by an NPC, they more often choose to seek fame."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10ba50",
+"max_bytes": 15,
+"ja": "高級財布",
+"en": "Fancy Wallet"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10ba60",
+"max_bytes": 31,
+"ja": "特定の人の居場所を確認出来ます",
+"en": "Check where someone is"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10ba80",
+"max_bytes": 71,
+"ja": "所持していると、特定キャラの\n居場所を確認できる行動が\n起動できます。",
+"en": "While held, lets you check\nwhere a certain character\nis."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bac8",
+"max_bytes": 15,
+"ja": "携帯電話",
+"en": "Cell Phone"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bad8",
+"max_bytes": 15,
+"ja": "本格的な迷彩服",
+"en": "Real Camo Gear"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bae8",
+"max_bytes": 79,
+"ja": "プレイヤ以外のキャラが所持すると、正義をなしたい思考が選択されやすくなります。",
+"en": "If held by an NPC, they more often choose to do justice."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bb38",
+"max_bytes": 7,
+"ja": "迷彩服",
+"en": "Camo"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bb40",
+"max_bytes": 39,
+"ja": "ネコマークがついたカワイイマグカップ",
+"en": "A cute mug with a cat logo"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bb68",
+"max_bytes": 87,
+"ja": "プレイヤ以外のキャラが所持すると、体調の水分を回復する思考が選択されやすくなります。",
+"en": "If held by an NPC, they more often choose to restore Thirst."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bbc0",
+"max_bytes": 15,
+"ja": "マグカップ",
+"en": "Mug"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bbd0",
+"max_bytes": 31,
+"ja": "かわいいクマのぬいぐるみ",
+"en": "A cute teddy bear"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bbf0",
+"max_bytes": 87,
+"ja": "プレイヤ以外のキャラが所持すると、みんなに好かれたい思考が選択されやすくなります。",
+"en": "If held by an NPC, they more often choose to be liked by all."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bc48",
+"max_bytes": 23,
+"ja": "クマのぬいぐるみ",
+"en": "Teddy Bear"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bc60",
+"max_bytes": 23,
+"ja": "携帯情報端末機器",
+"en": "PDA"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bc78",
+"max_bytes": 47,
+"ja": "所持していると、情報技能が\n＋１０されます。",
+"en": "While held, Info skill\nrises by 10."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bcb0",
+"max_bytes": 31,
+"ja": "最新型のオーディオテープ",
+"en": "Newest audio tape"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bce0",
+"max_bytes": 23,
+"ja": "災厄防止のお守り",
+"en": "Charm against disaster"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bcf8",
+"max_bytes": 87,
+"ja": "プレイヤ以外のキャラが所持すると、嫌いなキャラから離れる思考が選択されやすくなります。",
+"en": "If held by an NPC, they more often choose to avoid people they dislike."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bd50",
+"max_bytes": 7,
+"ja": "お守り",
+"en": "Charm"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bd58",
+"max_bytes": 23,
+"ja": "情報収集効率ＵＰ",
+"en": "Better info gathering"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bd70",
+"max_bytes": 47,
+"ja": "所持していると、事務技能が\n＋１０されます。",
+"en": "While held, Office skill\nrises by 10."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bda0",
+"max_bytes": 7,
+"ja": "参考書",
+"en": "Primer"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bda8",
+"max_bytes": 23,
+"ja": "過激な内容の娯楽雑誌",
+"en": "A racy magazine"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bdc0",
+"max_bytes": 71,
+"ja": "プレイヤ以外のキャラが所持すると、Ｈな思考が選択されやすくなります。",
+"en": "If held by an NPC, they more often choose lewd things."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10be08",
+"max_bytes": 7,
+"ja": "Ｈな本",
+"en": "H Book"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10be10",
+"max_bytes": 7,
+"ja": "指輪",
+"en": "Ring"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10be18",
+"max_bytes": 87,
+"ja": "プレイヤ以外のキャラが所持すると、アイテムを入手する思考が\n選択されやすくなります。",
+"en": "If held by an NPC, they more often choose to get items."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10be70",
+"max_bytes": 7,
+"ja": "ピアス",
+"en": "Earring"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10be78",
+"max_bytes": 87,
+"ja": "プレイヤ以外のキャラが所持すると、機密情報を入手する思考が\n選択されやすくなります。",
+"en": "If held by an NPC, they more often choose to get secret info."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bed0",
+"max_bytes": 15,
+"ja": "サングラス",
+"en": "Sunglasses"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bee0",
+"max_bytes": 31,
+"ja": "入浴時に使用すると清潔感ＵＰ",
+"en": "Cleaner bath time"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bf00",
+"max_bytes": 71,
+"ja": "所持していると、体調の風呂の\n回復効率が、入浴時に少しアップします。",
+"en": "While held, Bath recovers a bit\nfaster when you bathe."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bf48",
+"max_bytes": 7,
+"ja": "入浴剤",
+"en": "Bubbles"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bf50",
+"max_bytes": 55,
+"ja": "ローズの香りが広がる…、気持ちが落ち着くようだ。",
+"en": "A rose scent spreads... Calming."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bf88",
+"max_bytes": 39,
+"ja": "ローズの香りのアロマテラピー用オイル",
+"en": "Rose scented aromatherapy oil"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bfb0",
+"max_bytes": 31,
+"ja": "使うと、気分が落ち着きます。",
+"en": "Using it calms your mood."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bfd0",
+"max_bytes": 15,
+"ja": "アロマオイル",
+"en": "Aroma Oil"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bfe0",
+"max_bytes": 15,
+"ja": "体臭を抑えた！",
+"en": "Body odor gone!"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10bff0",
+"max_bytes": 23,
+"ja": "気になる体臭を消します",
+"en": "Removes body odor"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c008",
+"max_bytes": 39,
+"ja": "使うと、体調の風呂を回復できます。",
+"en": "Using it restores Bath."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c030",
+"max_bytes": 23,
+"ja": "エチケットスプレー",
+"en": "Deodorant Spray"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c048",
+"max_bytes": 15,
+"ja": "目が覚めた！",
+"en": "I'm awake!"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c058",
+"max_bytes": 23,
+"ja": "眠気が吹き飛びます",
+"en": "Blows away drowsiness"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c070",
+"max_bytes": 39,
+"ja": "使うと、体調の眠気を回復できます。",
+"en": "Using it restores Sleep."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c098",
+"max_bytes": 15,
+"ja": "冷却バンド",
+"en": "Cooling Band"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c0a8",
+"max_bytes": 23,
+"ja": "身だしなみを整えます",
+"en": "Tidies your appearance"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c0c0",
+"max_bytes": 87,
+"ja": "プレイヤ以外のキャラが所持すると、みんなに好かれたい思考が\n選択されやすくなります。",
+"en": "If held by an NPC, they more often choose to be liked by all."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c118",
+"max_bytes": 7,
+"ja": "手鏡",
+"en": "Mirror"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c120",
+"max_bytes": 7,
+"ja": "香水袋",
+"en": "Sachet"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c128",
+"max_bytes": 23,
+"ja": "少し目が覚めた！",
+"en": "Feeling a bit awake!"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c140",
+"max_bytes": 15,
+"ja": "刺激的な目薬",
+"en": "Stinging drops"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c150",
+"max_bytes": 39,
+"ja": "使うと、体調の眠気を少し回復できます。",
+"en": "Using it restores a little Sleep."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c178",
+"max_bytes": 7,
+"ja": "目薬",
+"en": "Drops"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c180",
+"max_bytes": 15,
+"ja": "ハナをかんだ。",
+"en": "Blew my nose."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c190",
+"max_bytes": 23,
+"ja": "携帯用ティッシュ",
+"en": "Portable tissues"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c1a8",
+"max_bytes": 39,
+"ja": "使うと、ちょっぴり気分が良くなります。",
+"en": "Using it lifts your mood a bit."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c1d0",
+"max_bytes": 23,
+"ja": "ポケットティッシュ",
+"en": "Pocket Tissues"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c1e8",
+"max_bytes": 23,
+"ja": "ハンカチで手を拭いた！",
+"en": "Wiped hands with it!"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c200",
+"max_bytes": 15,
+"ja": "エチケット用品",
+"en": "Grooming item"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c210",
+"max_bytes": 39,
+"ja": "使うと、体調の風呂を少し回復できます。",
+"en": "Using it restores a little Bath."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c238",
+"max_bytes": 15,
+"ja": "ハンカチ",
+"en": "Handkerchief"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c248",
+"max_bytes": 23,
+"ja": "おしゃれ用アクセサリー",
+"en": "A fashion accessory"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c260",
+"max_bytes": 71,
+"ja": "プレイヤ以外のキャラが所持すると、恋愛の思考が選択されやすくなります。",
+"en": "If held by an NPC, they more often choose romance."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c2a8",
+"max_bytes": 15,
+"ja": "ネックレス",
+"en": "Necklace"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c2b8",
+"max_bytes": 39,
+"ja": "近場から海外まで、手広い紹介の旅行本",
+"en": "A travel book, near and far"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c2e0",
+"max_bytes": 87,
+"ja": "プレイヤ以外のキャラが所持すると、友情を大切にする思考が選択されやすくなります。",
+"en": "If held by an NPC, they more often value friendship."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c338",
+"max_bytes": 23,
+"ja": "トラベルガイドブック",
+"en": "Travel Guide"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c350",
+"max_bytes": 23,
+"ja": "マンガを読みました。",
+"en": "Read a comic."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c368",
+"max_bytes": 23,
+"ja": "絵が小綺麗な漫画雑誌",
+"en": "Neatly drawn manga mag"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c380",
+"max_bytes": 79,
+"ja": "プレイヤ以外のキャラが所持すると、何もしたくない思考が選択されやすくなります。",
+"en": "If held by an NPC, they more often choose to do nothing."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c3d0",
+"max_bytes": 7,
+"ja": "マンガ",
+"en": "Manga"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c3d8",
+"max_bytes": 15,
+"ja": "週刊総合情報誌",
+"en": "Weekly news mag"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c3e8",
+"max_bytes": 47,
+"ja": "所持していると、情報技能が＋１されます。",
+"en": "While held, Info skill rises by 1."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c418",
+"max_bytes": 7,
+"ja": "週刊誌",
+"en": "Weekly"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c420",
+"max_bytes": 39,
+"ja": "このアイテムは、ここでは使えない。",
+"en": "Can't use this item here."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c448",
+"max_bytes": 31,
+"ja": "政治経済充実の、日日経産新聞",
+"en": "Rich politics and economy news"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c468",
+"max_bytes": 47,
+"ja": "所持していると、事務技能が＋１されます。",
+"en": "While held, Office skill rises by 1."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c498",
+"max_bytes": 7,
+"ja": "新聞",
+"en": "Paper"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c4a0",
+"max_bytes": 39,
+"ja": "生鮮食料品コーナーのスイカ。空腹を回復",
+"en": "Fresh watermelon. Restores Hunger"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c4c8",
+"max_bytes": 47,
+"ja": "使うと、体調の空腹と水分を少し回復できます。",
+"en": "Using it restores a little Hunger and Thirst."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c4f8",
+"max_bytes": 7,
+"ja": "スイカ",
+"en": "Melon"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c500",
+"max_bytes": 39,
+"ja": "喉ごしごっくりＢＯＡビール。水分を回復",
+"en": "Smooth BOA beer. Restores Thirst"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c528",
+"max_bytes": 7,
+"ja": "ビール",
+"en": "Beer"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c530",
+"max_bytes": 39,
+"ja": "難しい漢字タイトルの缶茶。水分を回復",
+"en": "Canned tea. Restores Thirst"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c558",
+"max_bytes": 7,
+"ja": "緑茶",
+"en": "Tea"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c560",
+"max_bytes": 39,
+"ja": "砂糖控えめの缶コーヒー。水分を回復",
+"en": "Low sugar coffee. Thirst+"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c588",
+"max_bytes": 15,
+"ja": "コーヒー",
+"en": "Coffee"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c598",
+"max_bytes": 15,
+"ja": "喉が潤った！",
+"en": "Thirst gone!"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c5a8",
+"max_bytes": 39,
+"ja": "最近テレビＣＭが盛んな商品。水分を回復",
+"en": "A hot TV ad item. Restores Thirst"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c5d0",
+"max_bytes": 39,
+"ja": "使うと、体調の水分を回復できます。",
+"en": "Using it restores Thirst."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c5f8",
+"max_bytes": 15,
+"ja": "ジュース",
+"en": "Juice"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c608",
+"max_bytes": 23,
+"ja": "体力が少し回復した！",
+"en": "HP restored a little!"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c620",
+"max_bytes": 39,
+"ja": "卵をたっぷり使ったプリン。空腹を回復",
+"en": "Egg-rich pudding. Restores Hunger"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c648",
+"max_bytes": 7,
+"ja": "プリン",
+"en": "Pudding"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c650",
+"max_bytes": 39,
+"ja": "飾り気の無いショートケーキ。空腹を回復",
+"en": "Plain shortcake. Restores Hunger"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c678",
+"max_bytes": 15,
+"ja": "ショートケーキ",
+"en": "Shortcake"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c688",
+"max_bytes": 39,
+"ja": "下品なパッケージの即席麺。空腹を回復",
+"en": "Garish instant noodles. Restores hunger"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c6b0",
+"max_bytes": 23,
+"ja": "インスタントラーメン",
+"en": "Instant Ramen"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c6c8",
+"max_bytes": 39,
+"ja": "ハムとレタスのサンドイッチ。空腹を回復",
+"en": "Ham lettuce sandwich. Restores hunger"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c6f0",
+"max_bytes": 15,
+"ja": "サンドイッチ",
+"en": "Sandwich"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c700",
+"max_bytes": 23,
+"ja": "空腹が回復した！",
+"en": "Hunger restored!"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c718",
+"max_bytes": 39,
+"ja": "チョコを塗ったクロワッサン。空腹を回復",
+"en": "Choco croissant. Restores hunger"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c740",
+"max_bytes": 39,
+"ja": "使うと、体調の空腹を少し回復できます。",
+"en": "Use to restore a little hunger."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c768",
+"max_bytes": 15,
+"ja": "菓子パン",
+"en": "Sweet Bun"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c778",
+"max_bytes": 23,
+"ja": "空腹がかなり回復した！",
+"en": "Hunger restored a lot!"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c790",
+"max_bytes": 39,
+"ja": "ごくありふれたコンビニ弁当。空腹を回復",
+"en": "Plain store bento. Restores hunger"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c7b8",
+"max_bytes": 39,
+"ja": "使うと、体調の空腹を回復できます。",
+"en": "Use to restore hunger."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c7e0",
+"max_bytes": 15,
+"ja": "コンビニ弁当",
+"en": "Store Bento"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c7f0",
+"max_bytes": 23,
+"ja": "空腹が少し回復した！",
+"en": "Hunger restored a bit!"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c808",
+"max_bytes": 39,
+"ja": "カロリー控えめ減塩スナック。空腹を回復",
+"en": "Low-cal low-salt snack. Restores hunger"
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c830",
+"max_bytes": 47,
+"ja": "使うと、体調の空腹をわずかに\n回復できます。",
+"en": "Use to restore a tiny bit of\nhunger."
+},
+{
+"file": "SLPS_252.99",
+"off": "0x10c860",
+"max_bytes": 23,
+"ja": "スナック菓子",
+"en": "Snack Food"
+}
+]

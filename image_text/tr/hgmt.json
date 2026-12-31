@@ -1,0 +1,438 @@
+[
+  {
+    "id": "STATUS_1",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "空腹",
+        "meaning": "Hunger",
+        "en": "Hunger",
+        "note": ""
+      },
+      {
+        "sprite": 2,
+        "jp": "水分",
+        "meaning": "Need for water",
+        "en": "Thirst",
+        "note": ""
+      },
+      {
+        "sprite": 3,
+        "jp": "眠気",
+        "meaning": "Drowsiness and need for sleep",
+        "en": "Sleep",
+        "note": ""
+      },
+      {
+        "sprite": 4,
+        "jp": "ＷＣ",
+        "meaning": "Need to use the restroom",
+        "en": "Toilet",
+        "note": "",
+        "short": "WC"
+      },
+      {
+        "sprite": 5,
+        "jp": "風呂",
+        "meaning": "Need for a bath",
+        "en": "Bath",
+        "note": ""
+      },
+      {
+        "sprite": 6,
+        "jp": "情報",
+        "meaning": "Intelligence gathering",
+        "en": "Info",
+        "note": ""
+      },
+      {
+        "sprite": 7,
+        "jp": "事務",
+        "meaning": "Clerical work",
+        "en": "Admin",
+        "note": ""
+      },
+      {
+        "sprite": 8,
+        "jp": "白兵",
+        "meaning": "Close combat",
+        "en": "Melee",
+        "note": ""
+      },
+      {
+        "sprite": 10,
+        "jp": "所持金",
+        "meaning": "Money on hand",
+        "en": "Cash",
+        "note": ""
+      },
+      {
+        "sprite": 11,
+        "jp": "技能レベル",
+        "meaning": "Skill levels",
+        "en": "Skill Levels",
+        "note": "",
+        "short": "Skills"
+      },
+      {
+        "sprite": 12,
+        "jp": "体調",
+        "meaning": "Physical condition",
+        "en": "Health",
+        "note": ""
+      },
+      {
+        "sprite": 13,
+        "jp": "円",
+        "meaning": "Japanese yen",
+        "en": "¥",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "STATUS_18",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "機密情報",
+        "meaning": "Confidential information",
+        "en": "Secret Info",
+        "note": ""
+      },
+      {
+        "sprite": 2,
+        "jp": "情報一覧",
+        "meaning": "List of information entries",
+        "en": "Info List",
+        "note": "",
+        "short": "Index"
+      },
+      {
+        "sprite": 3,
+        "jp": "内容",
+        "meaning": "Contents of the selected entry",
+        "en": "Details",
+        "note": "",
+        "short": "Text"
+      },
+      {
+        "sprite": 5,
+        "jp": "広報公開情報",
+        "meaning": "Information released to the public",
+        "en": "Public Info",
+        "note": "",
+        "short": "Public"
+      },
+      {
+        "sprite": 6,
+        "jp": "一般情報",
+        "meaning": "General information",
+        "en": "General Info",
+        "note": "",
+        "short": "General"
+      },
+      {
+        "sprite": 7,
+        "jp": "非公開情報",
+        "meaning": "Classified information",
+        "en": "Classified Info",
+        "note": "",
+        "short": "Classified"
+      },
+      {
+        "sprite": 8,
+        "jp": "最深度情報",
+        "meaning": "Information at the highest clearance level",
+        "en": "Top Secret Info",
+        "note": "",
+        "short": "Top Secret"
+      }
+    ]
+  },
+  {
+    "id": "STATUS_19",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "アイテム",
+        "meaning": "Items",
+        "en": "Items",
+        "note": ""
+      },
+      {
+        "sprite": 2,
+        "jp": "所持しているアイテム",
+        "meaning": "Items currently in your possession",
+        "en": "Items on Hand",
+        "note": ""
+      },
+      {
+        "sprite": 3,
+        "jp": "アイテム説明",
+        "meaning": "Description of the selected item",
+        "en": "Item Description",
+        "note": "",
+        "short": "Description"
+      },
+      {
+        "sprite": 5,
+        "jp": "使う",
+        "meaning": "Use the selected item",
+        "en": "Use",
+        "note": ""
+      },
+      {
+        "sprite": 6,
+        "jp": "捨てる",
+        "meaning": "Throw away the selected item",
+        "en": "Discard",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "STATUS_24",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "碇シンジ",
+        "meaning": "Shinji Ikari",
+        "en": "Shinji Ikari",
+        "note": "",
+        "short": "Shinji"
+      }
+    ]
+  },
+  {
+    "id": "STATUS_25",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "惣流・アスカ・ラングレー",
+        "meaning": "Asuka Langley Soryu",
+        "en": "Asuka Langley Soryu",
+        "note": "",
+        "short": "Asuka"
+      }
+    ]
+  },
+  {
+    "id": "STATUS_26",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "綾波レイ",
+        "meaning": "Rei Ayanami",
+        "en": "Rei Ayanami",
+        "note": "",
+        "short": "Rei"
+      }
+    ]
+  },
+  {
+    "id": "STATUS_27",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "葛城ミサト",
+        "meaning": "Misato Katsuragi",
+        "en": "Misato Katsuragi",
+        "note": "",
+        "short": "Misato"
+      }
+    ]
+  },
+  {
+    "id": "STATUS_28",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "碇ゲンドウ",
+        "meaning": "Gendo Ikari",
+        "en": "Gendo Ikari",
+        "note": "",
+        "short": "Gendo"
+      }
+    ]
+  },
+  {
+    "id": "STATUS_29",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "冬月コウゾウ",
+        "meaning": "Kozo Fuyutsuki",
+        "en": "Kozo Fuyutsuki",
+        "note": "",
+        "short": "Kozo"
+      }
+    ]
+  },
+  {
+    "id": "STATUS_30",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "赤木リツコ",
+        "meaning": "Ritsuko Akagi",
+        "en": "Ritsuko Akagi",
+        "note": "",
+        "short": "Ritsuko"
+      }
+    ]
+  },
+  {
+    "id": "STATUS_31",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "伊吹マヤ",
+        "meaning": "Maya Ibuki",
+        "en": "Maya Ibuki",
+        "note": "",
+        "short": "Maya"
+      }
+    ]
+  },
+  {
+    "id": "STATUS_32",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "日向マコト",
+        "meaning": "Makoto Hyuga",
+        "en": "Makoto Hyuga",
+        "note": "",
+        "short": "Makoto"
+      }
+    ]
+  },
+  {
+    "id": "STATUS_33",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "青葉シゲル",
+        "meaning": "Shigeru Aoba",
+        "en": "Shigeru Aoba",
+        "note": "",
+        "short": "Shigeru"
+      }
+    ]
+  },
+  {
+    "id": "STATUS_34",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "加持リョウジ",
+        "meaning": "Ryoji Kaji",
+        "en": "Ryoji Kaji",
+        "note": "",
+        "short": "Ryoji"
+      }
+    ]
+  },
+  {
+    "id": "STATUS_35",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "洞木ヒカリ",
+        "meaning": "Hikari Horaki",
+        "en": "Hikari Horaki",
+        "note": "",
+        "short": "Hikari"
+      }
+    ]
+  },
+  {
+    "id": "STATUS_36",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "鈴原トウジ",
+        "meaning": "Toji Suzuhara",
+        "en": "Toji Suzuhara",
+        "note": "",
+        "short": "Toji"
+      }
+    ]
+  },
+  {
+    "id": "STATUS_37",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "相田ケンスケ",
+        "meaning": "Kensuke Aida",
+        "en": "Kensuke Aida",
+        "note": "",
+        "short": "Kensuke"
+      }
+    ]
+  },
+  {
+    "id": "STATUS_38",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "渚カヲル",
+        "meaning": "Kaworu Nagisa",
+        "en": "Kaworu Nagisa",
+        "note": "",
+        "short": "Kaworu"
+      }
+    ]
+  },
+  {
+    "id": "STATUS_39",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "ペンペン",
+        "meaning": "Pen Pen",
+        "en": "Pen Pen",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "STATUS_40",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "機密情報",
+        "meaning": "Confidential information",
+        "en": "Secret Info",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "STATUS_41",
+    "items": [
+      {
+        "sprite": 1,
+        "jp": "アイテム",
+        "meaning": "Items",
+        "en": "Items",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "IM059800",
+    "items": [
+      {
+        "sprite": null,
+        "jp": "第3新東京環状線7号",
+        "meaning": "Tokyo-3 Loop Line, service No. 7",
+        "en": "Tokyo-3 Loop Line No. 7",
+        "note": "",
+        "short": "Tokyo-3 Loop No. 7"
+      }
+    ]
+  }
+]

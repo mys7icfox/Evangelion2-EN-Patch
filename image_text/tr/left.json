@@ -1,0 +1,1022 @@
+[
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x62778",
+  "max_bytes": 15,
+  "ja": "キャンセル",
+  "en": "Cancel"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x62a08",
+  "max_bytes": 15,
+  "ja": "Νミサイル攻撃",
+  "en": "N2 Missile Fire"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x65018",
+  "max_bytes": 23,
+  "ja": "\u0016\u0001移動終了 \u0016\u0002キャンセル",
+  "en": "\u0016\u0001End Move \u0016\u0002Cancel"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x65030",
+  "max_bytes": 23,
+  "ja": "\u0016\u0001メニュー　\u0016\u0002終了",
+  "en": "\u0016\u0001Menu \u0016\u0002Exit"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x65048",
+  "max_bytes": 15,
+  "ja": "\u0016\u0001移動　\u0016\u0002終了",
+  "en": "\u0016\u0001Move \u0016\u0002Exit"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x65058",
+  "max_bytes": 15,
+  "ja": "\u0016\u0001情報　\u0016\u0002終了",
+  "en": "\u0016\u0001Info \u0016\u0002Exit"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x65068",
+  "max_bytes": 7,
+  "ja": "\u0016\u0002終了",
+  "en": "\u0016\u0002Exit"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x65070",
+  "max_bytes": 23,
+  "ja": "\u0016\u0003エヴァへ \u0016\u0004国連軍へ",
+  "en": "\u0016\u0003Eva \u0016\u0004UN Forces"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x65088",
+  "max_bytes": 15,
+  "ja": "\u0016\u0003エヴァへ",
+  "en": "\u0016\u0003Eva"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x65bd8",
+  "max_bytes": 23,
+  "ja": "\u0016\u0001詳細情報 \u0016\u0002終了",
+  "en": "\u0016\u0001Details \u0016\u0002Exit"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x65bf0",
+  "max_bytes": 7,
+  "ja": "\u0016\u0002終了",
+  "en": "\u0016\u0002Exit"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x65bf8",
+  "max_bytes": 23,
+  "ja": "\u0016\u0003エヴァへ \u0016\u0004国連軍へ",
+  "en": "\u0016\u0003Eva \u0016\u0004UN Forces"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x65c10",
+  "max_bytes": 15,
+  "ja": "\u0016\u0003エヴァへ",
+  "en": "\u0016\u0003Eva"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x734f0",
+  "max_bytes": 47,
+  "ja": "近接／射撃／\nΝミサイルの３種類\nの攻撃方法がある",
+  "en": "Attack types:\nMelee, Ranged,\nand N2 Missiles"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x77588",
+  "max_bytes": 15,
+  "ja": "Νミサイル",
+  "en": "N2 Missile"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x78ad8",
+  "max_bytes": 31,
+  "ja": "○第３新東京市の施設稼動率:%d％",
+  "en": "Tokyo-3 Facilities Ready: %d％"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x78af8",
+  "max_bytes": 31,
+  "ja": "○ジオフロントの施設稼動率:%d％",
+  "en": "Geofront Facilities Ready: %d％"
+ },
+ {
+  "file": "PROG/MINIGAME.BIN",
+  "off": "0x26c8",
+  "max_bytes": 47,
+  "ja": "エヴァ初号機の予備電源終了。\n活動限界です。\n",
+  "en": "Unit-01 backup power depleted.\nTime expired.\n"
+ },
+ {
+  "file": "PROG/MINIGAME.BIN",
+  "off": "0x2710",
+  "max_bytes": 63,
+  "ja": "暴走しているΘΑに\n内蔵電源が切れる前に\n追いついて下さい。",
+  "en": "Catch the runaway Jet Alone\nbefore internal power runs out.",
+  "note": "Theta + Alpha read as Jet Alone from the chase and JA Kai battle text."
+ },
+ {
+  "file": "PROG/MINIGAME.BIN",
+  "off": "0x2750",
+  "max_bytes": 87,
+  "ja": "ΘΑは矢印の方向にいます。\n暴走するΘΑを正面にとらえるほど\n早く追いつくことができます。",
+  "en": "The arrow points to Jet Alone.\nKeep it straight ahead to\ncatch up faster.",
+  "note": "Theta + Alpha read as Jet Alone from the chase and JA Kai battle text."
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xac948",
+  "max_bytes": 79,
+  "ja": "■　第三新東京市\n被害総額：%-5D億円\n復興予算：%-5D億円\n復旧本数：%-5D％／本\n",
+  "en": "Tokyo-3 (100M yen)\nDamage: %-5D\nRebuild budget: %-5D\nRestored: %-5D％/bldg.\n"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xac998",
+  "max_bytes": 167,
+  "ja": "■　エヴァンゲリオン\n被害総額：%-5D億円\n修復予算：%-5D億円\n修復効率：%-5D％／ＨＰ\n零号機：%3D／%3D\n初号機：%3D／%3D\n弐号機：%3D／%3D\n参号機：%3D／%3D\n四号機：%3D／%3D\n",
+  "en": "Evangelion (100M yen)\nDamage: %-5D\nRepair budget: %-5D\nRepair rate: %-5D％/HP\nUnit-00: %3D/%3D\nUnit-01: %3D/%3D\nUnit-02: %3D/%3D\nUnit-03: %3D/%3D\nUnit-04: %3D/%3D\n"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xb5e40",
+  "max_bytes": 31,
+  "ja": "ＥＶＡ%sの稼動状況　…　%3D％\n",
+  "en": "Eva %s Status: %3D％\n"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xb5e90",
+  "max_bytes": 39,
+  "ja": "支援施設の稼動状況　…　　　%3D％\n",
+  "en": "Support Facilities Status: %3D％\n"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4478",
+  "max_bytes": 15,
+  "ja": "オプション",
+  "en": "Options"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4488",
+  "max_bytes": 7,
+  "ja": "ロード",
+  "en": "Load"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4490",
+  "max_bytes": 7,
+  "ja": "スタート",
+  "en": "Start"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x44a0",
+  "max_bytes": 23,
+  "ja": "タイトル画面予定地",
+  "en": "",
+  "note": "debug"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x45b0",
+  "max_bytes": 31,
+  "ja": "「%s」を\nプレイしますか？",
+  "en": "Play\n\"%s\"?"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x45d0",
+  "max_bytes": 23,
+  "ja": "「%s」をプレイしますか？",
+  "en": "Play \"%s\"?"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4628",
+  "max_bytes": 23,
+  "ja": "カヲル補完シナリオ。",
+  "en": "Kaworu Made Whole"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4640",
+  "max_bytes": 23,
+  "ja": "ケンスケ補完シナリオ。",
+  "en": "Kensuke Made Whole"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4658",
+  "max_bytes": 23,
+  "ja": "トウジ補完シナリオ。",
+  "en": "Toji Made Whole"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4670",
+  "max_bytes": 23,
+  "ja": "ヒカリ補完シナリオ。",
+  "en": "Hikari Made Whole"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4688",
+  "max_bytes": 23,
+  "ja": "加持補完シナリオ。",
+  "en": "Kaji Made Whole"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x46a0",
+  "max_bytes": 23,
+  "ja": "青葉補完シナリオ。",
+  "en": "Aoba Made Whole"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x46b8",
+  "max_bytes": 23,
+  "ja": "日向補完シナリオ。",
+  "en": "Hyuga Made Whole"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x46d0",
+  "max_bytes": 23,
+  "ja": "マヤ補完シナリオ。",
+  "en": "Maya Made Whole"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x46e8",
+  "max_bytes": 23,
+  "ja": "リツコ補完シナリオ。",
+  "en": "Ritsuko Made Whole"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4700",
+  "max_bytes": 23,
+  "ja": "冬月補完シナリオ。",
+  "en": "Fuyutsuki Made Whole"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4718",
+  "max_bytes": 23,
+  "ja": "ゲンドウ補完シナリオ。",
+  "en": "Gendo Made Whole"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4730",
+  "max_bytes": 23,
+  "ja": "ミサト補完シナリオ。",
+  "en": "Misato Made Whole"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4748",
+  "max_bytes": 23,
+  "ja": "レイ補完シナリオ。",
+  "en": "Rei Made Whole"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4760",
+  "max_bytes": 23,
+  "ja": "アスカ補完シナリオ。",
+  "en": "Asuka Made Whole"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4778",
+  "max_bytes": 23,
+  "ja": "シンジ補完シナリオ。",
+  "en": "Shinji Made Whole"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4790",
+  "max_bytes": 79,
+  "ja": "碇ゲンドウでプレイ。\n望むものは、たった一つ。\n真実を手に、たどり着く先は？",
+  "en": "Play as Gendo Ikari.\nHe wants one thing. Where will\nthe truth lead him?"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x47e0",
+  "max_bytes": 95,
+  "ja": "碇シンジでプレイ。　ゲーム難易度最高。\n絶望的な状況から、プレイヤは世界を\n救うことができるか。",
+  "en": "Play as Shinji Ikari.\nCan you save a world in despair?\nDifficulty: Highest"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4840",
+  "max_bytes": 71,
+  "ja": "渚カヲルでプレイ。\nタブリスは、全ての使徒を敵に回す戦いを\n選択した…。",
+  "en": "Play as Kaworu Nagisa.\nTabris has chosen to fight\nevery other Angel..."
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4888",
+  "max_bytes": 87,
+  "ja": "加持リョウジでプレイ。\nゼーレとネルフを相手に、\n加持の真実を求める孤独な戦いが始まる。",
+  "en": "Play as Ryoji Kaji.\nAlone against SEELE and NERV,\nKaji sets out to find the truth."
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x48e0",
+  "max_bytes": 79,
+  "ja": "鈴原トウジでプレイ。\n全ての使徒を倒し、残った荒野で\nトウジが見たものは…。",
+  "en": "Play as Toji Suzuhara.\nThe Angels are gone. What did\nToji see in the wasteland?"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4930",
+  "max_bytes": 95,
+  "ja": "碇シンジでプレイ。\nシンジ達の穏やかな生活が永遠に続く…。\n注：このシナリオに結末は存在しません。",
+  "en": "Play as Shinji Ikari.\nLife goes on in peace forever...\nThis scenario has no ending."
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4998",
+  "max_bytes": 87,
+  "ja": "碇シンジでプレイ。\n多くを失い、自分をも見失うシンジの前に、\n一人の少年が現れた…。",
+  "en": "Play as Shinji Ikari.\nShinji has lost so much, even\nhimself. Then a boy appears..."
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x49f0",
+  "max_bytes": 63,
+  "ja": "葛城ミサトでプレイ。\nエヴァチームを率い、ミサトの戦いが始まる。",
+  "en": "Play as Misato Katsuragi.\nLead the Eva team into battle."
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4a30",
+  "max_bytes": 63,
+  "ja": "綾波レイでプレイ。\nその、孤独な心の向こうにあるものは…。",
+  "en": "Play as Rei Ayanami.\nWhat lies beyond her lonely heart?"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4a70",
+  "max_bytes": 71,
+  "ja": "惣流・アスカ・ラングレーでプレイ。\n第六使徒、ガギエルよりゲーム開始。",
+  "en": "Play as Asuka Langley Soryu.\nFace Gaghiel, the Sixth Angel."
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4ab8",
+  "max_bytes": 95,
+  "ja": "エヴァンゲリオン初号機パイロット、\n碇シンジでプレイ。\n第三使徒、サキエルとの戦闘よりゲーム開始。",
+  "en": "Play as Shinji Ikari, pilot of\nUnit-01. Your first opponent is\nSachiel, the Third Angel."
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4b28",
+  "max_bytes": 39,
+  "ja": "27：補完される心　　　　　　ペンペン",
+  "en": "27: A Heart Made Whole  Pen Pen"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4b50",
+  "max_bytes": 39,
+  "ja": "26：補完される心　　　　　　　カヲル",
+  "en": "26: A Heart Made Whole  Kaworu"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4b78",
+  "max_bytes": 39,
+  "ja": "25：補完される心　　　　　　ケンスケ",
+  "en": "25: A Heart Made Whole  Kensuke"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4ba0",
+  "max_bytes": 39,
+  "ja": "24：補完される心　　　　　　　トウジ",
+  "en": "24: A Heart Made Whole  Toji"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4bc8",
+  "max_bytes": 39,
+  "ja": "23：補完される心　　　　　　　ヒカリ",
+  "en": "23: A Heart Made Whole  Hikari"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4bf0",
+  "max_bytes": 39,
+  "ja": "22：補完される心　　　　　　　　加持",
+  "en": "22: A Heart Made Whole  Kaji"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4c18",
+  "max_bytes": 39,
+  "ja": "21：補完される心　　　　　　　　青葉",
+  "en": "21: A Heart Made Whole  Aoba"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4c40",
+  "max_bytes": 39,
+  "ja": "20：補完される心　　　　　　　　日向",
+  "en": "20: A Heart Made Whole  Hyuga"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4c68",
+  "max_bytes": 39,
+  "ja": "19：補完される心　　　　　　　　マヤ",
+  "en": "19: A Heart Made Whole  Maya"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4c90",
+  "max_bytes": 39,
+  "ja": "18：補完される心　　　　　　　リツコ",
+  "en": "18: A Heart Made Whole  Ritsuko"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4cb8",
+  "max_bytes": 39,
+  "ja": "17：補完される心　　　　　　　　冬月",
+  "en": "17: A Heart Made Whole  Fuyutsuki"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4ce0",
+  "max_bytes": 39,
+  "ja": "16：補完される心　　　　　　ゲンドウ",
+  "en": "16: A Heart Made Whole  Gendo"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4d08",
+  "max_bytes": 39,
+  "ja": "15：補完される心　　　　　　　ミサト",
+  "en": "15: A Heart Made Whole  Misato"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4d30",
+  "max_bytes": 39,
+  "ja": "14：補完される心　　　　　　　　レイ",
+  "en": "14: A Heart Made Whole  Rei"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4d58",
+  "max_bytes": 39,
+  "ja": "13：補完される心　　　　　　　アスカ",
+  "en": "13: A Heart Made Whole  Asuka"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4d80",
+  "max_bytes": 39,
+  "ja": "12：補完される心　　　　　　　シンジ",
+  "en": "12: A Heart Made Whole  Shinji"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4da8",
+  "max_bytes": 39,
+  "ja": "11：人類補完計画　　　　　　ゲンドウ",
+  "en": "11: Instrumentality Project  Gendo"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4dd0",
+  "max_bytes": 39,
+  "ja": "10：シバムラティックバランス　シンジ",
+  "en": "10: Shibamuratic Balance  Shinji"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4df8",
+  "max_bytes": 39,
+  "ja": "09：エンジェルバスター　　　　カヲル",
+  "en": "09: Angel Buster  Kaworu"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4e20",
+  "max_bytes": 39,
+  "ja": "08：ＶＳゼーレ　　　　　　　　　加持",
+  "en": "08: VS. SEELE  Kaji"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4e48",
+  "max_bytes": 39,
+  "ja": "07：トウジふたたび　　　　　　トウジ",
+  "en": "07: Toji Returns  Toji"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4e70",
+  "max_bytes": 39,
+  "ja": "06：アナザー・ワールド　　　　シンジ",
+  "en": "06: Another World  Shinji"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4e98",
+  "max_bytes": 39,
+  "ja": "05：最後のシ者　　　　　　　　シンジ",
+  "en": "05 The Beginning & the End  Shinji"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4ec0",
+  "max_bytes": 39,
+  "ja": "04：女の戦い　　　　　　　　　ミサト",
+  "en": "04: A Woman's Battle  Misato"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4ee8",
+  "max_bytes": 39,
+  "ja": "03：レイ　心のむこうに　　　　　レイ",
+  "en": "03: Rei I  Rei"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4f10",
+  "max_bytes": 39,
+  "ja": "02：アスカ来日　　　　　　　　アスカ",
+  "en": "02: Asuka Strikes!  Asuka"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4f38",
+  "max_bytes": 39,
+  "ja": "01：使徒、襲来　　　　　　　　シンジ",
+  "en": "01: Angel Attack  Shinji"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4f68",
+  "max_bytes": 31,
+  "ja": "プレイヤーキャラを変更しますか？",
+  "en": "Change player character?"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4fb0",
+  "max_bytes": 39,
+  "ja": "シナリオ開始イベントをキャンセルします。",
+  "en": "Skip the opening scene."
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x50c0",
+  "max_bytes": 6,
+  "ja": "ﾌﾌLｾ",
+  "en": "",
+  "note": "debug"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x50f8",
+  "max_bytes": 23,
+  "ja": "グラデのＯＮＯＦＦ",
+  "en": "",
+  "note": "debug"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x5110",
+  "max_bytes": 15,
+  "ja": "アンビエント",
+  "en": "",
+  "note": "debug"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x5120",
+  "max_bytes": 7,
+  "ja": "カメラ",
+  "en": "",
+  "note": "debug"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x52e8",
+  "max_bytes": 15,
+  "ja": "補完される心",
+  "en": "Made Whole"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x5308",
+  "max_bytes": 15,
+  "ja": "人類補完計画",
+  "en": "Instrumentality"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x5328",
+  "max_bytes": 23,
+  "ja": "シバムラティックバランス",
+  "en": "Shibamuratic Balance"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x5358",
+  "max_bytes": 23,
+  "ja": "エンジェルバスター",
+  "en": "Angel Buster"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x5380",
+  "max_bytes": 15,
+  "ja": "ＶＳ．ゼーレ",
+  "en": "VS. SEELE"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x53a0",
+  "max_bytes": 15,
+  "ja": "トウジふたたび",
+  "en": "Toji Returns"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x53c0",
+  "max_bytes": 23,
+  "ja": "アナザー・ワールド",
+  "en": "Another World"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x53e8",
+  "max_bytes": 15,
+  "ja": "最後のシ者",
+  "en": "Beginning & End"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x5408",
+  "max_bytes": 15,
+  "ja": "女の戦い",
+  "en": "Woman's Battle",
+  "note": "Short for A Woman's Battle; slot is 16 bytes"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x5428",
+  "max_bytes": 23,
+  "ja": "レイ、心のむこうに",
+  "en": "Rei I"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x5450",
+  "max_bytes": 15,
+  "ja": "アスカ、来日",
+  "en": "Asuka Strikes!"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x5470",
+  "max_bytes": 15,
+  "ja": "使徒、襲来",
+  "en": "Angel Attack"
+ },
+ {
+  "file": "EVENT/BS040.HAR",
+  "off": "0:1",
+  "max_bytes": null,
+  "ja": "ケーブルを\n切断する／キャンセル",
+  "en": "Cut the\numbilical cable／Cancel"
+ },
+ {
+  "file": "EVENT/BS074.HAR",
+  "off": "0:3",
+  "max_bytes": null,
+  "ja": "もう一度\n説明から／もう一度\n実践から／今日はもう\nやめておく",
+  "en": "Repeat the\nexplanation／Practice again／Stop for today"
+ },
+ {
+  "file": "EVENT/BS075.HAR",
+  "off": "0:5",
+  "max_bytes": null,
+  "ja": "もう一度\n説明から／もう一度\n実践から／今日はもう\nやめておく",
+  "en": "Repeat the\nexplanation／Practice again／Stop for today"
+ },
+ {
+  "file": "EVENT/BS076.HAR",
+  "off": "0:3",
+  "max_bytes": null,
+  "ja": "もう一度\n説明から／もう一度\n実践から／今日はもう\nやめておく",
+  "en": "Repeat the\nexplanation／Practice again／Stop for today"
+ },
+ {
+  "file": "EVENT/BS091.HAR",
+  "off": "0:8",
+  "max_bytes": null,
+  "ja": "構わん、やれ。／今は、まだその\n時ではないか。",
+  "en": "Do it anyway.／Is it still\ntoo soon?"
+ },
+ {
+  "file": "EVENT/BS092.HAR",
+  "off": "0:19",
+  "max_bytes": null,
+  "ja": "構わん、やれ。／今は、まだその\n時ではないか。",
+  "en": "Do it anyway.／Is it still\ntoo soon?"
+ },
+ {
+  "file": "EVENT/F042.HAR",
+  "off": "0:1100",
+  "max_bytes": null,
+  "ja": "ゲンドウに\nついていく／…私を呼んでいる",
+  "en": "Follow Gendo／...Someone is\ncalling me."
+ },
+ {
+  "file": "SLPS_252.99",
+  "off": "0x106d50",
+  "max_bytes": 15,
+  "ja": "Yes  No",
+  "en": " Yes      No",
+  "note": "beta text realigned"
+ },
+ {
+  "file": "SLPS_252.99",
+  "off": "0x107258",
+  "max_bytes": 15,
+  "ja": "Yes  No",
+  "en": " Yes      No",
+  "note": "beta text realigned"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x6be08",
+  "max_bytes": 15,
+  "ja": "No Equipment",
+  "en": "No Equipment ",
+  "note": "beta text realigned"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x73788",
+  "max_bytes": 15,
+  "ja": "No Equipment",
+  "en": "No Equipment ",
+  "note": "beta text realigned"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x77150",
+  "max_bytes": 15,
+  "ja": "No Damage",
+  "en": "No Damage ",
+  "note": "beta text realigned"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x77160",
+  "max_bytes": 7,
+  "ja": "Minor",
+  "en": "Minor ",
+  "note": "beta text realigned"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x77168",
+  "max_bytes": 7,
+  "ja": "Medium",
+  "en": "Medium ",
+  "note": "beta text realigned"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x77170",
+  "max_bytes": 7,
+  "ja": "Heavy",
+  "en": "Heavy ",
+  "note": "beta text realigned"
+ },
+ {
+  "file": "SLPS_252.99",
+  "off": "0x111158",
+  "max_bytes": 31,
+  "ja": "\n\n\n%8s %-2D日目 %2D：%02D",
+  "en": "\n\n\n%8s Day %-2D %2D：%02D",
+  "note": "save card"
+ },
+ {
+  "file": "SLPS_252.99",
+  "off": "0x111178",
+  "max_bytes": 15,
+  "ja": "\n\n\n%8s　終了",
+  "en": "\n\n\n%8s Complete",
+  "note": "save card"
+ },
+ {
+  "file": "PROG/TITLE.BIN",
+  "off": "0x4610",
+  "max_bytes": 23,
+  "ja": "ペンペン補完シナリオ。",
+  "en": "Pen Pen Made Whole",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x68298",
+  "max_bytes": 15,
+  "ja": "ネルフ陥落",
+  "en": "NERV Has Fallen",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x6c650",
+  "max_bytes": 23,
+  "ja": "初号機の体内電源0",
+  "en": "Unit-01 Battery at 0",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x87740",
+  "max_bytes": 79,
+  "ja": "奥へと通路が伸びている。\n通路の脇には巨大なダクトが\n並行して設置してある…。",
+  "en": "The passage leads deeper.\nA huge duct runs alongside\nit...",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x87b38",
+  "max_bytes": 71,
+  "ja": "駄目だ、今所有するＩＤカードでは\nこの扉のロックは解除できない…。",
+  "en": "No good. None of my ID cards\nwill unlock this door...",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x90e88",
+  "max_bytes": 23,
+  "ja": "京都１泊２日の旅",
+  "en": "Overnight Kyoto Trip",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x90f10",
+  "max_bytes": 23,
+  "ja": "%sを入手しました。",
+  "en": "Obtained %s.",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x96c18",
+  "max_bytes": 23,
+  "ja": "%sが%sを気にした。\n",
+  "en": "%s noticed %s.\n",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x98940",
+  "max_bytes": 47,
+  "ja": "現在、偽造可能な書類、ＩＤカードはありません。",
+  "en": "No papers or ID cards\ncan be forged right now.",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xad008",
+  "max_bytes": 15,
+  "ja": "体力 %3d\n",
+  "en": "Stamina %3d\n",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xad018",
+  "max_bytes": 15,
+  "ja": "水分 %3d\n",
+  "en": "Thirst %3d\n",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xad028",
+  "max_bytes": 15,
+  "ja": "睡眠 %3d\n",
+  "en": "Sleep %3d\n",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xad038",
+  "max_bytes": 15,
+  "ja": "生理 %3d\n",
+  "en": "Bladder %3d\n",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xad048",
+  "max_bytes": 15,
+  "ja": "清潔 %3d\n",
+  "en": "Hygiene %3d\n",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xb4b18",
+  "max_bytes": 15,
+  "ja": "体力 %3d\n",
+  "en": "Stamina %3d\n",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xb4b28",
+  "max_bytes": 15,
+  "ja": "水分 %3d\n",
+  "en": "Thirst %3d\n",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xb4b38",
+  "max_bytes": 15,
+  "ja": "睡眠 %3d\n",
+  "en": "Sleep %3d\n",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xb4b48",
+  "max_bytes": 15,
+  "ja": "生理 %3d\n",
+  "en": "Bladder %3d\n",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xb4b58",
+  "max_bytes": 15,
+  "ja": "清潔 %3d\n",
+  "en": "Hygiene %3d\n",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x90418",
+  "max_bytes": 23,
+  "ja": "　友情%-4D％%s　%s\n",
+  "en": " Friendship%3d％%s %s\n",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x90430",
+  "max_bytes": 23,
+  "ja": "　愛情%-4D％%s　%s\n",
+  "en": " Love      %3d％%s %s\n",
+  "note": "missed by the beta: string sits right behind a data table"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x90448",
+  "max_bytes": 23,
+  "ja": "　親愛%-4D％%s　%s\n",
+  "en": " Affection %3d％%s %s\n",
+  "note": "missed by the beta: string sits right behind a data table"
+ }
+]

@@ -1,0 +1,8836 @@
+[
+ {
+  "id": "BTL2D_29",
+  "items": [
+   {
+    "sprite": 11,
+    "jp": "零号機",
+    "meaning": "UNIT-00",
+    "en": "UNIT-00",
+    "note": ""
+   },
+   {
+    "sprite": 12,
+    "jp": "初号機",
+    "meaning": "UNIT-01",
+    "en": "UNIT-01",
+    "note": ""
+   },
+   {
+    "sprite": 13,
+    "jp": "弐号機",
+    "meaning": "UNIT-02",
+    "en": "UNIT-02",
+    "note": ""
+   },
+   {
+    "sprite": 14,
+    "jp": "参号機",
+    "meaning": "UNIT-03",
+    "en": "UNIT-03",
+    "note": ""
+   },
+   {
+    "sprite": 15,
+    "jp": "四号機",
+    "meaning": "UNIT-04",
+    "en": "UNIT-04",
+    "note": ""
+   },
+   {
+    "sprite": 16,
+    "jp": "両機",
+    "meaning": "BOTH",
+    "en": "BOTH",
+    "note": "",
+    "short": "2"
+   },
+   {
+    "sprite": 17,
+    "jp": "零",
+    "meaning": "Unit number 00",
+    "en": "00",
+    "note": ""
+   },
+   {
+    "sprite": 18,
+    "jp": "初",
+    "meaning": "Unit number 01",
+    "en": "01",
+    "note": ""
+   },
+   {
+    "sprite": 19,
+    "jp": "弐",
+    "meaning": "Unit number 02",
+    "en": "02",
+    "note": ""
+   },
+   {
+    "sprite": 20,
+    "jp": "参",
+    "meaning": "Unit number 03",
+    "en": "03",
+    "note": ""
+   },
+   {
+    "sprite": 21,
+    "jp": "四",
+    "meaning": "Unit number 04",
+    "en": "04",
+    "note": ""
+   },
+   {
+    "sprite": 22,
+    "jp": "第参使徒",
+    "meaning": "3RD ANGEL",
+    "en": "*3RD* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 23,
+    "jp": "第四使徒",
+    "meaning": "4TH ANGEL",
+    "en": "*4TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 24,
+    "jp": "第伍使徒",
+    "meaning": "5TH ANGEL",
+    "en": "*5TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 25,
+    "jp": "第六使徒",
+    "meaning": "6TH ANGEL",
+    "en": "*6TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 26,
+    "jp": "第七使徒",
+    "meaning": "7TH ANGEL",
+    "en": "*7TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 27,
+    "jp": "第八使徒",
+    "meaning": "8TH ANGEL",
+    "en": "*8TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 28,
+    "jp": "第九使徒",
+    "meaning": "9TH ANGEL",
+    "en": "*9TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 29,
+    "jp": "第拾使徒",
+    "meaning": "10TH ANGEL",
+    "en": "*10TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 30,
+    "jp": "第拾壱使徒",
+    "meaning": "11TH ANGEL",
+    "en": "*11TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 31,
+    "jp": "第拾弐使徒",
+    "meaning": "12TH ANGEL",
+    "en": "*12TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 32,
+    "jp": "第拾参使徒",
+    "meaning": "13TH ANGEL",
+    "en": "*13TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 33,
+    "jp": "第拾四使徒",
+    "meaning": "14TH ANGEL",
+    "en": "*14TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 34,
+    "jp": "第拾伍使徒",
+    "meaning": "15TH ANGEL",
+    "en": "*15TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 35,
+    "jp": "第拾六使徒",
+    "meaning": "16TH ANGEL",
+    "en": "*16TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 36,
+    "jp": "第拾七使徒",
+    "meaning": "17TH ANGEL",
+    "en": "*17TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 38,
+    "jp": "サキエル",
+    "meaning": "SACHIEL",
+    "en": "SACHIEL",
+    "note": ""
+   },
+   {
+    "sprite": 39,
+    "jp": "ラミエル",
+    "meaning": "RAMIEL",
+    "en": "RAMIEL",
+    "note": ""
+   },
+   {
+    "sprite": 40,
+    "jp": "マトリエル",
+    "meaning": "MATARAEL",
+    "en": "MATARAEL",
+    "note": ""
+   },
+   {
+    "sprite": 41,
+    "jp": "ゼルエル",
+    "meaning": "ZERUEL",
+    "en": "ZERUEL",
+    "note": ""
+   },
+   {
+    "sprite": 42,
+    "jp": "タブリス",
+    "meaning": "TABRIS",
+    "en": "TABRIS",
+    "note": ""
+   },
+   {
+    "sprite": 43,
+    "jp": "ガギエル",
+    "meaning": "GAGHIEL",
+    "en": "GAGHIEL",
+    "note": ""
+   },
+   {
+    "sprite": 44,
+    "jp": "サハクィエル",
+    "meaning": "SAHAQUIEL",
+    "en": "SAHAQUIEL",
+    "note": ""
+   },
+   {
+    "sprite": 45,
+    "jp": "レリエル",
+    "meaning": "LELIEL",
+    "en": "LELIEL",
+    "note": ""
+   },
+   {
+    "sprite": 46,
+    "jp": "シャムシェル",
+    "meaning": "SHAMSHEL",
+    "en": "SHAMSHEL",
+    "note": ""
+   },
+   {
+    "sprite": 47,
+    "jp": "イスラフェル",
+    "meaning": "ISRAFEL",
+    "en": "ISRAFEL",
+    "note": ""
+   },
+   {
+    "sprite": 48,
+    "jp": "バルディエル",
+    "meaning": "BARDIEL",
+    "en": "BARDIEL",
+    "note": ""
+   },
+   {
+    "sprite": 49,
+    "jp": "アルミサエル",
+    "meaning": "ARMISAEL",
+    "en": "ARMISAEL",
+    "note": ""
+   },
+   {
+    "sprite": 50,
+    "jp": "サンダルフォン",
+    "meaning": "SANDALPHON",
+    "en": "SANDALPHON",
+    "note": ""
+   },
+   {
+    "sprite": 51,
+    "jp": "イロウル",
+    "meaning": "IREUL",
+    "en": "IREUL",
+    "note": ""
+   },
+   {
+    "sprite": 52,
+    "jp": "アラエル",
+    "meaning": "ARAEL",
+    "en": "ARAEL",
+    "note": ""
+   },
+   {
+    "sprite": 53,
+    "jp": "耐久度",
+    "meaning": "Durability",
+    "en": "Dur.",
+    "note": ""
+   },
+   {
+    "sprite": 54,
+    "jp": "シンクロ率",
+    "meaning": "Synch Rate",
+    "en": "Synch Rate",
+    "note": "",
+    "short": "Synch"
+   },
+   {
+    "sprite": 55,
+    "jp": "ゼロエリアまで",
+    "meaning": "Distance to the Zero Area",
+    "en": "To Zero Area",
+    "note": "",
+    "short": "To Zero"
+   },
+   {
+    "sprite": 58,
+    "jp": "EVA量産機",
+    "meaning": "Mass Production Eva",
+    "en": "MP EVA",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "BTL2D_32",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "電源ビル",
+    "meaning": "Power Supply",
+    "en": "Power Building",
+    "note": "",
+    "short": "Power Bldg."
+   },
+   {
+    "sprite": 1,
+    "jp": "武器庫ビル",
+    "meaning": "Armory",
+    "en": "Armory Building",
+    "note": "",
+    "short": "Armory"
+   },
+   {
+    "sprite": 2,
+    "jp": "兵装ビル",
+    "meaning": "Weapons Tower",
+    "en": "Weapon Building",
+    "note": "",
+    "short": "Wpn. Bldg."
+   },
+   {
+    "sprite": 3,
+    "jp": "防御施設",
+    "meaning": "Defenses",
+    "en": "Defense Facility",
+    "note": "",
+    "short": "Defense"
+   },
+   {
+    "sprite": 4,
+    "jp": "ネルフ本部",
+    "meaning": "NERV HQ",
+    "en": "NERV HQ",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "BTL2D_33",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "零号機　耐久度",
+    "meaning": "UNIT-00 durability",
+    "en": "UNIT-00   Dur.",
+    "note": "Set Dur. at upper right. Keep the English name or system label and gauge clear."
+   },
+   {
+    "sprite": 1,
+    "jp": "初号機　耐久度",
+    "meaning": "UNIT-01 durability",
+    "en": "UNIT-01   Dur.",
+    "note": "Set Dur. at upper right. Keep the English name or system label and gauge clear."
+   },
+   {
+    "sprite": 2,
+    "jp": "弐号機　耐久度",
+    "meaning": "UNIT-02 durability",
+    "en": "UNIT-02   Dur.",
+    "note": "Set Dur. at upper right. Keep the English name or system label and gauge clear."
+   },
+   {
+    "sprite": 3,
+    "jp": "参号機　耐久度",
+    "meaning": "UNIT-03 durability",
+    "en": "UNIT-03   Dur.",
+    "note": "Set Dur. at upper right. Keep the English name or system label and gauge clear."
+   },
+   {
+    "sprite": 4,
+    "jp": "四号機　耐久度",
+    "meaning": "UNIT-04 durability",
+    "en": "UNIT-04   Dur.",
+    "note": "Set Dur. at upper right. Keep the English name or system label and gauge clear."
+   },
+   {
+    "sprite": 5,
+    "jp": "両機　耐久度",
+    "meaning": "BOTH durability",
+    "en": "BOTH   Dur.",
+    "note": "Set Dur. at upper right. Keep the English name or system label and gauge clear."
+   },
+   {
+    "sprite": 6,
+    "jp": "EVA量産機　耐久度",
+    "meaning": "MP EVA durability",
+    "en": "MP EVA   Dur.",
+    "note": "Set Dur. at upper right. Keep the English name or system label and gauge clear."
+   }
+  ]
+ },
+ {
+  "id": "BTL2D_34",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "電源ビル　耐久度",
+    "meaning": "Power durability",
+    "en": "Power Building   Dur.",
+    "note": "Set Dur. at upper right. Keep the English name or system label and gauge clear.",
+    "short": "Power Bldg.   Dur."
+   },
+   {
+    "sprite": 1,
+    "jp": "武器庫ビル　耐久度",
+    "meaning": "Armory durability",
+    "en": "Armory Building   Dur.",
+    "note": "Set Dur. at upper right. Keep the English name or system label and gauge clear.",
+    "short": "Armory   Dur."
+   },
+   {
+    "sprite": 2,
+    "jp": "兵装ビル　耐久度",
+    "meaning": "Weapons durability",
+    "en": "Weapon Building   Dur.",
+    "note": "Set Dur. at upper right. Keep the English name or system label and gauge clear.",
+    "short": "Wpn. Bldg.   Dur."
+   },
+   {
+    "sprite": 3,
+    "jp": "防御施設　耐久度",
+    "meaning": "Defenses durability",
+    "en": "Defense Facility   Dur.",
+    "note": "Set Dur. at upper right. Keep the English name or system label and gauge clear.",
+    "short": "Defense   Dur."
+   },
+   {
+    "sprite": 4,
+    "jp": "国連軍　耐久度",
+    "meaning": "UN Forces durability",
+    "en": "UN Forces   Dur.",
+    "note": "Set Dur. at upper right. Keep the English name or system label and gauge clear."
+   },
+   {
+    "sprite": 5,
+    "jp": "ネルフ本部　耐久度",
+    "meaning": "NERV HQ durability",
+    "en": "NERV HQ   Dur.",
+    "note": "Set Dur. at upper right. Keep the English name or system label and gauge clear."
+   },
+   {
+    "sprite": 6,
+    "jp": "耐久度",
+    "meaning": "Durability",
+    "en": "Dur.",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "EVA量産機の剣",
+    "meaning": "MP Eva Sword",
+    "en": "MP Eva Sword",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "パレットライフル",
+    "meaning": "Pallet Rifle",
+    "en": "Pallet Rifle",
+    "note": ""
+   },
+   {
+    "sprite": 9,
+    "jp": "ライフル",
+    "meaning": "Rifle",
+    "en": "Rifle",
+    "note": ""
+   },
+   {
+    "sprite": 10,
+    "jp": "ポジトロンライフル",
+    "meaning": "Positron Rifle",
+    "en": "Positron Rifle",
+    "note": ""
+   },
+   {
+    "sprite": 11,
+    "jp": "ポジトロン・S",
+    "meaning": "Positron S",
+    "en": "Positron S",
+    "note": ""
+   },
+   {
+    "sprite": 12,
+    "jp": "シールド",
+    "meaning": "Shield",
+    "en": "Shield",
+    "note": ""
+   },
+   {
+    "sprite": 13,
+    "jp": "強化シールド",
+    "meaning": "Reinforced Shield",
+    "en": "Reinforced Shield",
+    "note": "",
+    "short": "Reinf. Shield"
+   },
+   {
+    "sprite": 14,
+    "jp": "マステマ",
+    "meaning": "Mastema",
+    "en": "Mastema",
+    "note": ""
+   },
+   {
+    "sprite": 15,
+    "jp": "デュアルソー",
+    "meaning": "Dual Saw",
+    "en": "Dual Saw",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "BTL2D_41",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "使徒出現予想範囲",
+    "meaning": "Predicted Angel Entry Zone",
+    "en": "Predicted Angel Entry Zone",
+    "note": "",
+    "short": "Angel Entry Zone"
+   }
+  ]
+ },
+ {
+  "id": "BTL2D_42",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "防御成功",
+    "meaning": "Guard Held",
+    "en": "Guard Held",
+    "note": ""
+   },
+   {
+    "sprite": 1,
+    "jp": "防御失敗",
+    "meaning": "Guard Failed",
+    "en": "Guard Failed",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "BTL2D_57",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "活動限界まであと",
+    "meaning": "Time until shutdown",
+    "en": "Power Left",
+    "note": "Leave timer recess clear.",
+    "short": "Time Left"
+   }
+  ]
+ },
+ {
+  "id": "BRIEF_1",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "使徒出現予想範囲",
+    "meaning": "Predicted Angel Entry Zone",
+    "en": "Predicted Angel Entry Zone",
+    "note": "",
+    "short": "Angel Entry Zone"
+   }
+  ]
+ },
+ {
+  "id": "MISSIO_0",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "出撃パイロット",
+    "meaning": "Pilots Deploying",
+    "en": "Pilots Deploying",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "MISSIO_1",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "綾波レイ",
+    "meaning": "Rei Ayanami",
+    "en": "Rei Ayanami",
+    "note": "Keep ordinal at left. Use Child in the singular.",
+    "short": "Rei"
+   },
+   {
+    "sprite": 1,
+    "jp": "惣流・アスカ・ラングレー",
+    "meaning": "Asuka Langley Soryu",
+    "en": "Asuka Langley Soryu",
+    "note": "Keep ordinal at left. Use Child in the singular.",
+    "short": "Asuka"
+   },
+   {
+    "sprite": 2,
+    "jp": "碇シンジ",
+    "meaning": "Shinji Ikari",
+    "en": "Shinji Ikari",
+    "note": "Keep ordinal at left. Use Child in the singular.",
+    "short": "Shinji"
+   },
+   {
+    "sprite": 3,
+    "jp": "鈴原トウジ",
+    "meaning": "Toji Suzuhara",
+    "en": "Toji Suzuhara",
+    "note": "Keep ordinal at left. Use Child in the singular.",
+    "short": "Toji"
+   },
+   {
+    "sprite": 4,
+    "jp": "渚カヲル",
+    "meaning": "Kaworu Nagisa",
+    "en": "Kaworu Nagisa",
+    "note": "Keep ordinal at left. Use Child in the singular.",
+    "short": "Kaworu"
+   }
+  ]
+ },
+ {
+  "id": "MISSIO_2",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "EVA量産機の剣",
+    "meaning": "MP Eva Sword",
+    "en": "MP Eva Sword",
+    "note": ""
+   },
+   {
+    "sprite": 1,
+    "jp": "パレットライフル",
+    "meaning": "Pallet Rifle",
+    "en": "Pallet Rifle",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "ライフル",
+    "meaning": "Rifle",
+    "en": "Rifle",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "ポジトロンライフル",
+    "meaning": "Positron Rifle",
+    "en": "Positron Rifle",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "ポジトロン・S",
+    "meaning": "Positron S",
+    "en": "Positron S",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "シールド",
+    "meaning": "Shield",
+    "en": "Shield",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "強化シールド",
+    "meaning": "Reinforced Shield",
+    "en": "Reinforced Shield",
+    "note": "",
+    "short": "Reinf. Shield"
+   },
+   {
+    "sprite": 7,
+    "jp": "マステマ",
+    "meaning": "Mastema",
+    "en": "Mastema",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "デュアルソー",
+    "meaning": "Dual Saw",
+    "en": "Dual Saw",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "MISSIO_4",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "零号機",
+    "meaning": "UNIT-00",
+    "en": "UNIT-00",
+    "note": "Keep the fixed EVA identifier at left. Right-hand unit tag only."
+   },
+   {
+    "sprite": 1,
+    "jp": "初号機",
+    "meaning": "UNIT-01",
+    "en": "UNIT-01",
+    "note": "Keep the fixed EVA identifier at left. Right-hand unit tag only."
+   },
+   {
+    "sprite": 2,
+    "jp": "弐号機",
+    "meaning": "UNIT-02",
+    "en": "UNIT-02",
+    "note": "Keep the fixed EVA identifier at left. Right-hand unit tag only."
+   },
+   {
+    "sprite": 3,
+    "jp": "参号機",
+    "meaning": "UNIT-03",
+    "en": "UNIT-03",
+    "note": "Keep the fixed EVA identifier at left. Right-hand unit tag only."
+   },
+   {
+    "sprite": 4,
+    "jp": "四号機",
+    "meaning": "UNIT-04",
+    "en": "UNIT-04",
+    "note": "Keep the fixed EVA identifier at left. Right-hand unit tag only."
+   },
+   {
+    "sprite": 5,
+    "jp": "両機",
+    "meaning": "BOTH",
+    "en": "BOTH",
+    "note": "Keep the fixed EVA identifier at left. Right-hand unit tag only."
+   }
+  ]
+ },
+ {
+  "id": "MISSIO_5",
+  "items": [
+   {
+    "sprite": 2,
+    "jp": "稼働状況",
+    "meaning": "Status",
+    "en": "Status",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "シンクロ率",
+    "meaning": "Synch Rate",
+    "en": "Synch Rate",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "A.T.フィールド",
+    "meaning": "A.T. Field",
+    "en": "A.T. Field",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "碇シンジ",
+    "meaning": "Shinji Ikari",
+    "en": "Shinji Ikari",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "惣流アスカラングレー",
+    "meaning": "Asuka Langley Soryu",
+    "en": "Asuka Langley Soryu",
+    "note": ""
+   },
+   {
+    "sprite": 9,
+    "jp": "綾波レイ",
+    "meaning": "Rei Ayanami",
+    "en": "Rei Ayanami",
+    "note": ""
+   },
+   {
+    "sprite": 10,
+    "jp": "鈴原トウジ",
+    "meaning": "Toji Suzuhara",
+    "en": "Toji Suzuhara",
+    "note": ""
+   },
+   {
+    "sprite": 11,
+    "jp": "渚カヲル",
+    "meaning": "Kaworu Nagisa",
+    "en": "Kaworu Nagisa",
+    "note": ""
+   },
+   {
+    "sprite": 12,
+    "jp": "出撃可能",
+    "meaning": "Ready",
+    "en": "Ready",
+    "note": ""
+   },
+   {
+    "sprite": 13,
+    "jp": "入院中",
+    "meaning": "Hospitalized",
+    "en": "Hospitalized",
+    "note": "",
+    "short": "In Care"
+   },
+   {
+    "sprite": 14,
+    "jp": "EVA起動不可",
+    "meaning": "Eva Cannot Start",
+    "en": "Eva Cannot Start",
+    "note": "",
+    "short": "No Startup"
+   },
+   {
+    "sprite": 15,
+    "jp": "EVA凍結中",
+    "meaning": "Eva Suspended",
+    "en": "Eva Suspended",
+    "note": "",
+    "short": "On Hold"
+   },
+   {
+    "sprite": 16,
+    "jp": "死亡",
+    "meaning": "Dead",
+    "en": "Dead",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "OPERAT_0",
+  "items": [
+   {
+    "sprite": 2,
+    "jp": "移動",
+    "meaning": "Move",
+    "en": "Move",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "装備",
+    "meaning": "Equip",
+    "en": "Equip",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "情報",
+    "meaning": "Info",
+    "en": "Info",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "OPERAT_1",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "攻撃リスト",
+    "meaning": "Attacks",
+    "en": "Attacks",
+    "note": ""
+   },
+   {
+    "sprite": 1,
+    "jp": "装備品情報",
+    "meaning": "Item Info",
+    "en": "Gear Info",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "射程",
+    "meaning": "Range",
+    "en": "Range",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "射角",
+    "meaning": "Arc",
+    "en": "Arc",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "攻撃方向",
+    "meaning": "Direction",
+    "en": "Direction",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "攻撃力",
+    "meaning": "Power",
+    "en": "Attack",
+    "note": "",
+    "short": "ATK"
+   },
+   {
+    "sprite": 6,
+    "jp": "弾数",
+    "meaning": "Ammo",
+    "en": "Ammo",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "チャージ時間",
+    "meaning": "Charge Time",
+    "en": "Charge Time",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "EVA移動速度",
+    "meaning": "Eva Speed",
+    "en": "Eva Speed",
+    "note": ""
+   },
+   {
+    "sprite": 9,
+    "jp": "備考：",
+    "meaning": "Notes:",
+    "en": "Notes:",
+    "note": ""
+   },
+   {
+    "sprite": 10,
+    "jp": "装備武器",
+    "meaning": "Weapons",
+    "en": "Weapons",
+    "note": ""
+   },
+   {
+    "sprite": 11,
+    "jp": "装備品",
+    "meaning": "Gear",
+    "en": "Gear",
+    "note": ""
+   },
+   {
+    "sprite": 12,
+    "jp": "状態",
+    "meaning": "State",
+    "en": "State",
+    "note": ""
+   },
+   {
+    "sprite": 13,
+    "jp": "移動速度",
+    "meaning": "Speed",
+    "en": "Speed",
+    "note": ""
+   },
+   {
+    "sprite": 14,
+    "jp": "装備",
+    "meaning": "Equip",
+    "en": "Equip",
+    "note": ""
+   },
+   {
+    "sprite": 15,
+    "jp": "ステータス",
+    "meaning": "Status",
+    "en": "Status",
+    "note": ""
+   },
+   {
+    "sprite": 16,
+    "jp": "耐久度",
+    "meaning": "Durability",
+    "en": "Durability",
+    "note": "",
+    "short": "Dur."
+   },
+   {
+    "sprite": 17,
+    "jp": "ヘイフリック",
+    "meaning": "Hayflick",
+    "en": "Hayflick",
+    "note": ""
+   },
+   {
+    "sprite": 18,
+    "jp": "シンクロ率（攻撃）",
+    "meaning": "Synch Rate (ATK)",
+    "en": "Synch Rate (ATK)",
+    "note": ""
+   },
+   {
+    "sprite": 19,
+    "jp": "A.T.フィールド（防御）",
+    "meaning": "A.T. Field (DEF)",
+    "en": "A.T. Field (DEF)",
+    "note": ""
+   },
+   {
+    "sprite": 20,
+    "jp": "攻撃性能",
+    "meaning": "Attack Stats",
+    "en": "Attack Stats",
+    "note": "",
+    "short": "ATK Stats"
+   }
+  ]
+ },
+ {
+  "id": "OPERAT_3",
+  "items": [
+   {
+    "sprite": 4,
+    "jp": "出撃",
+    "meaning": "Deploy",
+    "en": "Deploy",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "待機",
+    "meaning": "Stand By",
+    "en": "Stand By",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "OPERAT_4",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "パイロット選択",
+    "meaning": "Select Pilots",
+    "en": "Select Pilots",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "OPERAT_5",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "碇シンジ",
+    "meaning": "Shinji Ikari",
+    "en": "Shinji\nIkari",
+    "note": ""
+   },
+   {
+    "sprite": 1,
+    "jp": "惣流・アスカ・ラングレー",
+    "meaning": "Asuka Soryu",
+    "en": "Asuka\nSoryu",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "綾波レイ",
+    "meaning": "Rei Ayanami",
+    "en": "Rei\nAyanami",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "鈴原トウジ",
+    "meaning": "Toji Suzuhara",
+    "en": "Toji\nSuzuhara",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "渚カヲル",
+    "meaning": "Kaworu Nagisa",
+    "en": "Kaworu\nNagisa",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "メンバー確定",
+    "meaning": "Confirm Team",
+    "en": "Confirm Team",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "OPERAT_6",
+  "items": [
+   {
+    "sprite": 2,
+    "jp": "稼働状況",
+    "meaning": "Status",
+    "en": "Status",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "シンクロ率",
+    "meaning": "Synch Rate",
+    "en": "Synch Rate",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "A.T.フィールド",
+    "meaning": "A.T. Field",
+    "en": "A.T. Field",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "碇シンジ",
+    "meaning": "Shinji Ikari",
+    "en": "Shinji Ikari",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "惣流アスカラングレー",
+    "meaning": "Asuka Langley Soryu",
+    "en": "Asuka Langley Soryu",
+    "note": ""
+   },
+   {
+    "sprite": 9,
+    "jp": "綾波レイ",
+    "meaning": "Rei Ayanami",
+    "en": "Rei Ayanami",
+    "note": ""
+   },
+   {
+    "sprite": 10,
+    "jp": "鈴原トウジ",
+    "meaning": "Toji Suzuhara",
+    "en": "Toji Suzuhara",
+    "note": ""
+   },
+   {
+    "sprite": 11,
+    "jp": "渚カヲル",
+    "meaning": "Kaworu Nagisa",
+    "en": "Kaworu Nagisa",
+    "note": ""
+   },
+   {
+    "sprite": 12,
+    "jp": "出撃可能",
+    "meaning": "Ready",
+    "en": "Ready",
+    "note": ""
+   },
+   {
+    "sprite": 13,
+    "jp": "入院中",
+    "meaning": "Hospitalized",
+    "en": "Hospitalized",
+    "note": "",
+    "short": "In Care"
+   },
+   {
+    "sprite": 14,
+    "jp": "EVA起動不可",
+    "meaning": "Eva Cannot Start",
+    "en": "Eva Cannot Start",
+    "note": "",
+    "short": "No Startup"
+   },
+   {
+    "sprite": 15,
+    "jp": "EVA凍結中",
+    "meaning": "Eva Suspended",
+    "en": "Eva Suspended",
+    "note": "",
+    "short": "On Hold"
+   },
+   {
+    "sprite": 16,
+    "jp": "死亡",
+    "meaning": "Dead",
+    "en": "Dead",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "RESULT_0",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "エヴァ　号機、",
+    "meaning": "EVA UNIT-  :",
+    "en": "EVA UNIT-  :",
+    "note": "Center the two-digit gap at the original blank between エヴァ and 号機. Put the colon to its right. Reserve the numeral's original horizontal position. Do not print a placeholder."
+   },
+   {
+    "sprite": 1,
+    "jp": "零",
+    "meaning": "00",
+    "en": "00",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "初",
+    "meaning": "01",
+    "en": "01",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "弐",
+    "meaning": "02",
+    "en": "02",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "参",
+    "meaning": "03",
+    "en": "03",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "四",
+    "meaning": "04",
+    "en": "04",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "RESULT_1",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "損害無し",
+    "meaning": "Undamaged",
+    "en": "Undamaged",
+    "note": ""
+   },
+   {
+    "sprite": 1,
+    "jp": "小破",
+    "meaning": "Light Damage",
+    "en": "Light Damage",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "中破",
+    "meaning": "Moderate Damage",
+    "en": "Moderate Damage",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "大破",
+    "meaning": "Heavy Damage",
+    "en": "Heavy Damage",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "ロスト",
+    "meaning": "Lost",
+    "en": "Lost",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "RESULT_2",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "同パイロット",
+    "meaning": "Pilot",
+    "en": "Pilot",
+    "note": ""
+   },
+   {
+    "sprite": 1,
+    "jp": "綾波レイ、",
+    "meaning": "Rei Ayanami:",
+    "en": "Rei Ayanami:",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "碇シンジ、",
+    "meaning": "Shinji Ikari:",
+    "en": "Shinji Ikari:",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "惣流・アスカ・ラングレー、",
+    "meaning": "Asuka Langley Soryu:",
+    "en": "Asuka Langley Soryu:",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "鈴原トウジ、",
+    "meaning": "Toji Suzuhara:",
+    "en": "Toji Suzuhara:",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "渚カヲル、",
+    "meaning": "Kaworu Nagisa:",
+    "en": "Kaworu Nagisa:",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "RESULT_3",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "負傷無し",
+    "meaning": "Unhurt",
+    "en": "Unhurt",
+    "note": ""
+   },
+   {
+    "sprite": 1,
+    "jp": "軽傷",
+    "meaning": "Minor Injuries",
+    "en": "Minor Injuries",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "重傷",
+    "meaning": "Serious Injuries",
+    "en": "Serious Injuries",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "意識不明の重体",
+    "meaning": "Critical, Unconscious",
+    "en": "Critical, Unconscious",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "死亡",
+    "meaning": "Dead",
+    "en": "Dead",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "RESULT_4",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "上記　名入院",
+    "meaning": "Of these,   hospitalized",
+    "en": "Of these,   hospitalized",
+    "note": "Leave the original digit slot after the comma and before hospitalized. Fits 1, 2 or 3. Reserve the numeral's original horizontal position. Do not print a placeholder."
+   }
+  ]
+ },
+ {
+  "id": "RESULT_5",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "第３新東京市の被害",
+    "meaning": "Damage to Tokyo-3",
+    "en": "Damage to Tokyo-3",
+    "note": ""
+   },
+   {
+    "sprite": 1,
+    "jp": "第３新東京市は、",
+    "meaning": "Tokyo-3 sustained",
+    "en": "Tokyo-3 sustained",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "軽微",
+    "meaning": "minor damage.",
+    "en": "minor damage.",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "甚大",
+    "meaning": "severe damage.",
+    "en": "severe damage.",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "中規模の被害を被る",
+    "meaning": "moderate damage.",
+    "en": "moderate\ndamage.",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "壊滅的な被害を被る",
+    "meaning": "catastrophic damage.",
+    "en": "catastrophic\ndamage.",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "RESULT_6",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "本戦闘の被害報告",
+    "meaning": "Battle Damage Report",
+    "en": "Battle Damage Report",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STUDY_0",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "パイロットのA.T.とエヴァとの関係",
+    "meaning": "How Pilot A.T. Affects the Eva",
+    "en": "How Pilot A.T. Affects the Eva",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STUDY_1",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "パイロットへのダメージフィードバック",
+    "meaning": "Damage Feedback to the Pilot",
+    "en": "Damage Feedback to the Pilot",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STUDY_2",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "パイロットのA.T.",
+    "meaning": "Pilot A.T.",
+    "en": "Pilot A.T.",
+    "note": ""
+   },
+   {
+    "sprite": 1,
+    "jp": "シンクロ率（攻撃力）",
+    "meaning": "Synch Rate (Attack)",
+    "en": "Synch Rate\n(Attack)",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "A.T.フィールド（防御力）",
+    "meaning": "A.T. Field (Defense)",
+    "en": "A.T. Field\n(Defense)",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STUDY_3",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "A.T.の高さは「攻撃力」と「防御力」に影響！",
+    "meaning": "A.T. affects both attack and defense!",
+    "en": "A.T. affects both attack and defense!",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STUDY_5",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "A.T.が高いとエヴァは強くなる！",
+    "meaning": "High A.T. strengthens the Eva!",
+    "en": "High A.T. strengthens the Eva!",
+    "note": ""
+   },
+   {
+    "sprite": 1,
+    "jp": "A.T.が低いとエヴァは弱くなる！",
+    "meaning": "Low A.T. weakens the Eva!",
+    "en": "Low A.T. weakens the Eva!",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STUDY_8",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "フィードバックによるイメージコントロール",
+    "meaning": "Mental Image Control via Feedback",
+    "en": "Mental Image Control via Feedback",
+    "note": ""
+   },
+   {
+    "sprite": 1,
+    "jp": "フィードバックによる精神ダメージ",
+    "meaning": "Mental Damage from Feedback",
+    "en": "Mental Damage from Feedback",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STUDY_10",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "使徒からのダメージ",
+    "meaning": "Damage from Angel",
+    "en": "Damage from Angel",
+    "note": ""
+   },
+   {
+    "sprite": 1,
+    "jp": "パイロットのA.T.低下",
+    "meaning": "Pilot A.T. falls",
+    "en": "Pilot A.T. falls",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "シンクロ率低下（攻撃力低下）",
+    "meaning": "Synch Rate falls (Attack falls)",
+    "en": "Synch Rate falls\n(Attack falls)",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "A.T.フィールド低下（防御力低下）",
+    "meaning": "A.T. Field falls (Defense falls)",
+    "en": "A.T. Field weakens\n(Defense falls)",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STUDY_11",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "シンクロ率が３０以下",
+    "meaning": "Synch Rate at 30 or Below",
+    "en": "Synch Rate at 30 or Below",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STUDY_12",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "エヴァ、操縦不能！",
+    "meaning": "Eva Control Lost!",
+    "en": "Eva Control Lost!",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STUDY_13",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "使徒へのダメージ",
+    "meaning": "Damage to Angel",
+    "en": "Damage to Angel",
+    "note": ""
+   },
+   {
+    "sprite": 1,
+    "jp": "パイロットのA.T.上昇",
+    "meaning": "Pilot A.T. rises",
+    "en": "Pilot A.T. rises",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "シンクロ率上昇（攻撃力上昇）",
+    "meaning": "Synch Rate rises (Attack rises)",
+    "en": "Synch Rate rises\n(Attack rises)",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "A.T.フィールド上昇（防御力上昇）",
+    "meaning": "A.T. Field rises (Defense rises)",
+    "en": "A.T. Field grows\n(Defense rises)",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "EYECAT_3",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "使徒、殲滅",
+    "meaning": "Angel destroyed",
+    "en": "*Angel destroyed*",
+    "note": "",
+    "where": "upper right"
+   },
+   {
+    "sprite": null,
+    "jp": "作戦完遂",
+    "meaning": "Mission accomplished",
+    "en": "*Mission accomplished*",
+    "note": "",
+    "where": "middle left"
+   },
+   {
+    "sprite": null,
+    "jp": "作戦計画書",
+    "meaning": "Operations Plan",
+    "en": "Operations Plan",
+    "note": "",
+    "where": "top center document"
+   },
+   {
+    "sprite": null,
+    "jp": "希望",
+    "meaning": "HOPE",
+    "en": "HOPE",
+    "note": "",
+    "where": "left edge"
+   },
+   {
+    "sprite": null,
+    "jp": "パイロット死亡確認",
+    "meaning": "Pilot confirmed dead",
+    "en": "Pilot confirmed dead",
+    "note": "",
+    "where": "right center"
+   },
+   {
+    "sprite": null,
+    "jp": "本日貸し切り",
+    "meaning": "Private Party Today",
+    "en": "Private Party Today",
+    "note": "",
+    "where": "lower left sign"
+   },
+   {
+    "sprite": null,
+    "jp": "膠着状態",
+    "meaning": "Stalemate",
+    "en": "Stalemate",
+    "note": "",
+    "where": "bottom left"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "fine print and cropped handwriting"
+   }
+  ]
+ },
+ {
+  "id": "EYECAT_4",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "MAGI回答不能を提示",
+    "meaning": "MAGI: No answer possible",
+    "en": "MAGI: No answer possible",
+    "note": "",
+    "where": "center left"
+   },
+   {
+    "sprite": null,
+    "jp": "防衛線にて迎撃システムにより交戦",
+    "meaning": "Engagement at the defense line by intercept systems",
+    "en": "Intercept systems engaged\nat the defense line",
+    "note": "",
+    "where": "upper right, both lines"
+   },
+   {
+    "sprite": null,
+    "jp": "徒が市街地に攻撃",
+    "meaning": "Angel attacks the city",
+    "en": "The *Angel* attacked the city.",
+    "note": "Left edge cropped. Match N001_19.",
+    "where": "clipped left caption"
+   },
+   {
+    "sprite": null,
+    "jp": "初号機が目標を殲滅",
+    "meaning": "Unit-01 destroyed the target.",
+    "en": "Unit-01 destroyed the target.",
+    "note": "",
+    "where": "lower right caption"
+   },
+   {
+    "sprite": null,
+    "jp": "敵データ不明のまま交戦、近接戦を回避",
+    "meaning": "No enemy data. Close combat avoided.",
+    "en": "No enemy data.\nClose combat avoided.",
+    "note": "",
+    "where": "upper middle"
+   }
+  ]
+ },
+ {
+  "id": "EYECAT_5",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "使徒、殲滅",
+    "meaning": "Angel destroyed",
+    "en": "*Angel destroyed*",
+    "note": "",
+    "where": "upper right"
+   },
+   {
+    "sprite": null,
+    "jp": "作戦完遂",
+    "meaning": "Mission accomplished",
+    "en": "*Mission accomplished*",
+    "note": "",
+    "where": "upper left"
+   },
+   {
+    "sprite": null,
+    "jp": "「緊急召集」",
+    "meaning": "Emergency Call-Up",
+    "en": "Emergency Call-Up",
+    "note": "",
+    "where": "center"
+   },
+   {
+    "sprite": null,
+    "jp": "否定",
+    "meaning": "DENIED",
+    "en": "DENIED",
+    "note": "",
+    "where": "right edge"
+   },
+   {
+    "sprite": null,
+    "jp": "作戦を実行",
+    "meaning": "Operation launched",
+    "en": "Operation launched",
+    "note": "",
+    "where": "lower right"
+   },
+   {
+    "sprite": null,
+    "jp": "エヴァンゲリオン起動",
+    "meaning": "Evangelion activated",
+    "en": "*Evangelion* was activated.",
+    "note": "Faint caption. Probable match to N001_21.",
+    "where": "bottom left caption"
+   }
+  ]
+ },
+ {
+  "id": "EYECAT_6",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "ダルフォン",
+    "meaning": "dalphon",
+    "en": "dalphon",
+    "note": "Cropped tail of Sandalphon.",
+    "where": "upper left edge"
+   },
+   {
+    "sprite": null,
+    "jp": "襲来",
+    "meaning": "Attack",
+    "en": "Attack",
+    "note": "",
+    "where": "center"
+   },
+   {
+    "sprite": null,
+    "jp": "膠着状態",
+    "meaning": "Stalemate",
+    "en": "Stalemate",
+    "note": "",
+    "where": "right center"
+   },
+   {
+    "sprite": null,
+    "jp": "シャムシエル",
+    "meaning": "Shamshel",
+    "en": "Shamshel",
+    "note": "",
+    "where": "lower left"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "upper middle, center left and lower right fine captions"
+   }
+  ]
+ },
+ {
+  "id": "TITLE_1",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "ロード",
+    "meaning": "Load",
+    "en": "Load",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_10",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "新世紀 エヴァンゲリオン",
+    "meaning": "NEON GENESIS EVANGELION 2",
+    "en": "NEON GENESIS\n*EVANGELION* 2",
+    "note": "Preserve the existing layered logo and numeral. Replace only the Japanese lettering."
+   }
+  ]
+ },
+ {
+  "id": "TITLE_11",
+  "items": [
+   {
+    "sprite": 2,
+    "jp": "シナリオ選択",
+    "meaning": "Select Scenario",
+    "en": "Select Scenario",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "データロード",
+    "meaning": "Load Game",
+    "en": "Load Game",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "オプション",
+    "meaning": "Options",
+    "en": "Options",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "ゲームスタート",
+    "meaning": "Start Game",
+    "en": "Start Game",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_14",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "シナリオ選択",
+    "meaning": "Select Scenario",
+    "en": "Select Scenario",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_16",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "使徒、襲来",
+    "meaning": "The Angel attacks",
+    "en": "Angel Attack",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_17",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "アスカ、来日",
+    "meaning": "Asuka arrives in Japan",
+    "en": "Asuka Strikes!",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_18",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "レイ、心のむこうに",
+    "meaning": "Rei, beyond the heart",
+    "en": "Rei I",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_19",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "女の戦い",
+    "meaning": "A woman's battle",
+    "en": "A Woman's Battle",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_20",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "最後のシ者",
+    "meaning": "The final messenger",
+    "en": "The Beginning and the End, or Knockin' on Heaven's Door",
+    "note": "",
+    "short": "The Beginning and the End"
+   }
+  ]
+ },
+ {
+  "id": "TITLE_21",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "アナザー・ワールド",
+    "meaning": "Another World",
+    "en": "Another World",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_22",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "トウジふたたび",
+    "meaning": "Toji Returns",
+    "en": "Toji Returns",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_23",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "VS.ゼーレ",
+    "meaning": "VS. SEELE",
+    "en": "VS. SEELE",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_24",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "エンジェルバスター",
+    "meaning": "Angel Buster",
+    "en": "Angel Buster",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_25",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "シバムラティックバランス",
+    "meaning": "Shibamuratic Balance",
+    "en": "Shibamuratic Balance",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_26",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "人類補完計画",
+    "meaning": "Human Instrumentality Project",
+    "en": "Human Instrumentality Project",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_27",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "補完される心",
+    "meaning": "A Heart Made Whole",
+    "en": "A Heart Made Whole",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_28",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "補完される心",
+    "meaning": "A Heart Made Whole",
+    "en": "A Heart Made Whole",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_29",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "補完される心",
+    "meaning": "A Heart Made Whole",
+    "en": "A Heart Made Whole",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_30",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "補完される心",
+    "meaning": "A Heart Made Whole",
+    "en": "A Heart Made Whole",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_31",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "補完される心",
+    "meaning": "A Heart Made Whole",
+    "en": "A Heart Made Whole",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_32",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "補完される心",
+    "meaning": "A Heart Made Whole",
+    "en": "A Heart Made Whole",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_33",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "補完される心",
+    "meaning": "A Heart Made Whole",
+    "en": "A Heart Made Whole",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_34",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "補完される心",
+    "meaning": "A Heart Made Whole",
+    "en": "A Heart Made Whole",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_35",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "補完される心",
+    "meaning": "A Heart Made Whole",
+    "en": "A Heart Made Whole",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_36",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "補完される心",
+    "meaning": "A Heart Made Whole",
+    "en": "A Heart Made Whole",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_37",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "補完される心",
+    "meaning": "A Heart Made Whole",
+    "en": "A Heart Made Whole",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_38",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "補完される心",
+    "meaning": "A Heart Made Whole",
+    "en": "A Heart Made Whole",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_39",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "補完される心",
+    "meaning": "A Heart Made Whole",
+    "en": "A Heart Made Whole",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_40",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "補完される心",
+    "meaning": "A Heart Made Whole",
+    "en": "A Heart Made Whole",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_41",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "補完される心",
+    "meaning": "A Heart Made Whole",
+    "en": "A Heart Made Whole",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_42",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "補完される心",
+    "meaning": "A Heart Made Whole",
+    "en": "A Heart Made Whole",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "TITLE_64",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "テレビ東京",
+    "meaning": "TV TOKYO",
+    "en": "TV TOKYO",
+    "note": "",
+    "where": "first line"
+   },
+   {
+    "sprite": null,
+    "jp": "EVA製作委員会",
+    "meaning": "EVA Production Committee",
+    "en": "EVA Production Committee",
+    "note": "",
+    "where": "second line"
+   }
+  ]
+ },
+ {
+  "id": "OPTION_1",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "オプション",
+    "meaning": "Options",
+    "en": "Options",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "OPTION_4",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "オプション",
+    "meaning": "Options",
+    "en": "Options",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "ステレオ",
+    "meaning": "Stereo",
+    "en": "Stereo",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "モノラル",
+    "meaning": "Mono",
+    "en": "Mono",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "速い",
+    "meaning": "Fast",
+    "en": "Fast",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "普通",
+    "meaning": "Normal",
+    "en": "Normal",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "遅い",
+    "meaning": "Slow",
+    "en": "Slow",
+    "note": ""
+   },
+   {
+    "sprite": 11,
+    "jp": "ボイス有",
+    "meaning": "Voices On",
+    "en": "Voices On",
+    "note": ""
+   },
+   {
+    "sprite": 12,
+    "jp": "ボイス無",
+    "meaning": "Voices Off",
+    "en": "Voices Off",
+    "note": ""
+   },
+   {
+    "sprite": 13,
+    "jp": "サウンド",
+    "meaning": "Sound",
+    "en": "Sound",
+    "note": ""
+   },
+   {
+    "sprite": 14,
+    "jp": "ゲーム進行速度",
+    "meaning": "Game Speed",
+    "en": "Game Speed",
+    "note": ""
+   },
+   {
+    "sprite": 15,
+    "jp": "振動機能",
+    "meaning": "Vibration",
+    "en": "Vibration",
+    "note": ""
+   },
+   {
+    "sprite": 16,
+    "jp": "キャラボイス",
+    "meaning": "Character Voices",
+    "en": "Character Voices",
+    "note": ""
+   },
+   {
+    "sprite": 17,
+    "jp": "戦闘デモ頻度",
+    "meaning": "Battle Animation Frequency",
+    "en": "Battle Animation Frequency",
+    "note": "",
+    "short": "Battle Animations"
+   },
+   {
+    "sprite": 18,
+    "jp": "オプション終了",
+    "meaning": "Exit Options",
+    "en": "Exit Options",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SAVE_0",
+  "items": [
+   {
+    "sprite": 0,
+    "jp": "セーブ",
+    "meaning": "Save",
+    "en": "Save",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SAVE_2",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "使徒、襲来",
+    "meaning": "The Angel attacks",
+    "en": "Angel Attack",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "アスカ、来日",
+    "meaning": "Asuka arrives in Japan",
+    "en": "Asuka Strikes!",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "レイ、心のむこうに",
+    "meaning": "Rei, beyond the heart",
+    "en": "Rei I",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "最後のシ者",
+    "meaning": "The final messenger",
+    "en": "The Beginning and the End, or Knockin' on Heaven's Door",
+    "note": "",
+    "short": "The Beginning and the End"
+   },
+   {
+    "sprite": 5,
+    "jp": "女の戦い",
+    "meaning": "A woman's battle",
+    "en": "A Woman's Battle",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "アナザー・ワールド",
+    "meaning": "Another World",
+    "en": "Another World",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "エンジェルバスター",
+    "meaning": "Angel Buster",
+    "en": "Angel Buster",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "トウジふたたび",
+    "meaning": "Toji Returns",
+    "en": "Toji Returns",
+    "note": ""
+   },
+   {
+    "sprite": 9,
+    "jp": "VS.ゼーレ",
+    "meaning": "VS. SEELE",
+    "en": "VS. SEELE",
+    "note": ""
+   },
+   {
+    "sprite": 10,
+    "jp": "シバムラティックバランス",
+    "meaning": "Shibamuratic Balance",
+    "en": "Shibamuratic Balance",
+    "note": ""
+   },
+   {
+    "sprite": 11,
+    "jp": "人類補完計画",
+    "meaning": "Human Instrumentality Project",
+    "en": "Human Instrumentality Project",
+    "note": ""
+   },
+   {
+    "sprite": 12,
+    "jp": "補完される心",
+    "meaning": "A Heart Made Whole",
+    "en": "A Heart Made Whole",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SAVE_20",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "セーブ",
+    "meaning": "Save",
+    "en": "Save",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SCREEN_0",
+  "items": [
+   {
+    "sprite": 18,
+    "jp": "碇シンジ",
+    "meaning": "Shinji Ikari",
+    "en": "Shinji\nIkari",
+    "note": "",
+    "short": "S.\nIkari"
+   },
+   {
+    "sprite": 19,
+    "jp": "惣流・アスカ・ラングレー",
+    "meaning": "Asuka Langley Soryu",
+    "en": "Asuka\nSoryu",
+    "note": "",
+    "short": "A.\nSoryu"
+   },
+   {
+    "sprite": 20,
+    "jp": "綾波レイ",
+    "meaning": "Rei Ayanami",
+    "en": "Rei\nAyanami",
+    "note": "",
+    "short": "R.\nAyanami"
+   },
+   {
+    "sprite": 21,
+    "jp": "葛城ミサト",
+    "meaning": "Misato Katsuragi",
+    "en": "Misato\nKatsuragi",
+    "note": "",
+    "short": "M.\nKatsuragi"
+   },
+   {
+    "sprite": 22,
+    "jp": "碇ゲンドウ",
+    "meaning": "Gendo Ikari",
+    "en": "Gendo\nIkari",
+    "note": "",
+    "short": "G.\nIkari"
+   },
+   {
+    "sprite": 23,
+    "jp": "冬月コウゾウ",
+    "meaning": "Kozo Fuyutsuki",
+    "en": "Kozo\nFuyutsuki",
+    "note": "",
+    "short": "K.\nFuyutsuki"
+   },
+   {
+    "sprite": 24,
+    "jp": "赤木リツコ",
+    "meaning": "Ritsuko Akagi",
+    "en": "Ritsuko\nAkagi",
+    "note": "",
+    "short": "R.\nAkagi"
+   },
+   {
+    "sprite": 25,
+    "jp": "伊吹マヤ",
+    "meaning": "Maya Ibuki",
+    "en": "Maya\nIbuki",
+    "note": "",
+    "short": "M.\nIbuki"
+   },
+   {
+    "sprite": 26,
+    "jp": "日向マコト",
+    "meaning": "Makoto Hyuga",
+    "en": "Makoto\nHyuga",
+    "note": "",
+    "short": "M.\nHyuga"
+   },
+   {
+    "sprite": 27,
+    "jp": "青葉シゲル",
+    "meaning": "Shigeru Aoba",
+    "en": "Shigeru\nAoba",
+    "note": "",
+    "short": "S.\nAoba"
+   },
+   {
+    "sprite": 28,
+    "jp": "加持リョウジ",
+    "meaning": "Ryoji Kaji",
+    "en": "Ryoji\nKaji",
+    "note": "",
+    "short": "R.\nKaji"
+   },
+   {
+    "sprite": 29,
+    "jp": "洞木ヒカリ",
+    "meaning": "Hikari Horaki",
+    "en": "Hikari\nHoraki",
+    "note": "",
+    "short": "H.\nHoraki"
+   },
+   {
+    "sprite": 30,
+    "jp": "鈴原トウジ",
+    "meaning": "Toji Suzuhara",
+    "en": "Toji\nSuzuhara",
+    "note": "",
+    "short": "T.\nSuzuhara"
+   },
+   {
+    "sprite": 31,
+    "jp": "相田ケンスケ",
+    "meaning": "Kensuke Aida",
+    "en": "Kensuke\nAida",
+    "note": "",
+    "short": "K.\nAida"
+   },
+   {
+    "sprite": 32,
+    "jp": "渚カヲル",
+    "meaning": "Kaworu Nagisa",
+    "en": "Kaworu\nNagisa",
+    "note": "",
+    "short": "K.\nNagisa"
+   },
+   {
+    "sprite": 33,
+    "jp": "ペンペン",
+    "meaning": "Pen Pen",
+    "en": "Pen\nPen",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SCREEN_1",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "第参使徒",
+    "meaning": "3RD ANGEL",
+    "en": "3RD\nANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "第四使徒",
+    "meaning": "4TH ANGEL",
+    "en": "4TH\nANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "第伍使徒",
+    "meaning": "5TH ANGEL",
+    "en": "5TH\nANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "第六使徒",
+    "meaning": "6TH ANGEL",
+    "en": "6TH\nANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "第七使徒",
+    "meaning": "7TH ANGEL",
+    "en": "7TH\nANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "第八使徒",
+    "meaning": "8TH ANGEL",
+    "en": "8TH\nANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "第九使徒",
+    "meaning": "9TH ANGEL",
+    "en": "9TH\nANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "第拾使徒",
+    "meaning": "10TH ANGEL",
+    "en": "10TH\nANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 9,
+    "jp": "第拾壱使徒",
+    "meaning": "11TH ANGEL",
+    "en": "11TH\nANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 10,
+    "jp": "第拾弐使徒",
+    "meaning": "12TH ANGEL",
+    "en": "12TH\nANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 11,
+    "jp": "第拾参使徒",
+    "meaning": "13TH ANGEL",
+    "en": "13TH\nANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 12,
+    "jp": "第拾四使徒",
+    "meaning": "14TH ANGEL",
+    "en": "14TH\nANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 13,
+    "jp": "第拾伍使徒",
+    "meaning": "15TH ANGEL",
+    "en": "15TH\nANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 14,
+    "jp": "第拾六使徒",
+    "meaning": "16TH ANGEL",
+    "en": "16TH\nANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 15,
+    "jp": "第拾七使徒",
+    "meaning": "17TH ANGEL",
+    "en": "17TH\nANGEL",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SCREEN_11",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "時刻",
+    "meaning": "Time",
+    "en": "Time",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SCREEN_13",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "空腹",
+    "meaning": "Hunger",
+    "en": "Hunger",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "水分",
+    "meaning": "Thirst",
+    "en": "Thirst",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "眠気",
+    "meaning": "Sleep",
+    "en": "Sleep",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "風呂",
+    "meaning": "Bath",
+    "en": "Bath",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SCREEN_14",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "新世紀 エヴァンゲリオン",
+    "meaning": "NEON GENESIS EVANGELION 2",
+    "en": "NEON GENESIS\n*EVANGELION* 2",
+    "note": "Preserve the existing layered logo and numeral. Replace only the Japanese lettering."
+   }
+  ]
+ },
+ {
+  "id": "SHOP_1",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "コンビニ",
+    "meaning": "Convenience Store",
+    "en": "Store",
+    "note": "Short form: the full name ran into the Basket tab line; the footer already reads CONVENIENCE STORE.",
+    "short": "Store"
+   }
+  ]
+ },
+ {
+  "id": "SHOP_3",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "コンビニ",
+    "meaning": "Convenience Store",
+    "en": "Store",
+    "note": "Short form: the full name ran into the Basket tab line; the footer already reads CONVENIENCE STORE.",
+    "short": "Store"
+   },
+   {
+    "sprite": 3,
+    "jp": "買い物カゴ",
+    "meaning": "Basket",
+    "en": "Basket",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "商品棚",
+    "meaning": "Shelves",
+    "en": "Shelves",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "所持金",
+    "meaning": "Cash",
+    "en": "Cash",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "購入金額",
+    "meaning": "Total",
+    "en": "Total",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "買い物カゴ",
+    "meaning": "Basket",
+    "en": "Basket",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "商品棚",
+    "meaning": "Shelves",
+    "en": "Shelves",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SHOP_5",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "買い物カゴ",
+    "meaning": "Basket",
+    "en": "Basket",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "買い物カゴ",
+    "meaning": "Basket",
+    "en": "Basket",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "商品棚",
+    "meaning": "Shelves",
+    "en": "Shelves",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "商品棚",
+    "meaning": "Shelves",
+    "en": "Shelves",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SHOP_8",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "空腹",
+    "meaning": "Hunger",
+    "en": "Hunger",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "水分",
+    "meaning": "Thirst",
+    "en": "Thirst",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "眠気",
+    "meaning": "Sleep",
+    "en": "Sleep",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "風呂",
+    "meaning": "Bath",
+    "en": "Bath",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "情報",
+    "meaning": "Info",
+    "en": "Info",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "事務",
+    "meaning": "Admin",
+    "en": "Admin",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "白兵",
+    "meaning": "Melee",
+    "en": "Melee",
+    "note": ""
+   },
+   {
+    "sprite": 10,
+    "jp": "所持金",
+    "meaning": "Cash",
+    "en": "Cash",
+    "note": ""
+   },
+   {
+    "sprite": 11,
+    "jp": "技能レベル",
+    "meaning": "Skill Level",
+    "en": "Skill Levels",
+    "note": ""
+   },
+   {
+    "sprite": 12,
+    "jp": "体調",
+    "meaning": "Health",
+    "en": "Health",
+    "note": ""
+   },
+   {
+    "sprite": 13,
+    "jp": "円",
+    "meaning": "yen",
+    "en": "¥",
+    "note": "Use after the amount only if the engine requires it.",
+    "short": "¥"
+   }
+  ]
+ },
+ {
+  "id": "STATE_0",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "状況確認",
+    "meaning": "Check Status",
+    "en": "Check Status",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "JA_23",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "J.A.まであと",
+    "meaning": "Range to J.A.",
+    "en": "Range to J.A.",
+    "note": "Keep the lower distance field and m.",
+    "short": "To J.A."
+   }
+  ]
+ },
+ {
+  "id": "JA_26",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "活動限界まであと",
+    "meaning": "Time until shutdown",
+    "en": "Power Left",
+    "note": "Leave timer recess clear.",
+    "short": "Time Left"
+   }
+  ]
+ },
+ {
+  "id": "JA_29",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "危険",
+    "meaning": "DANGER",
+    "en": "DANGER",
+    "note": "",
+    "where": "top"
+   },
+   {
+    "sprite": null,
+    "jp": "危険",
+    "meaning": "DANGER",
+    "en": "DANGER",
+    "note": "",
+    "where": "bottom"
+   }
+  ]
+ },
+ {
+  "id": "JA_30",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "危険",
+    "meaning": "DANGER",
+    "en": "DANGER",
+    "note": "",
+    "where": "top"
+   },
+   {
+    "sprite": null,
+    "jp": "危険",
+    "meaning": "DANGER",
+    "en": "DANGER",
+    "note": "",
+    "where": "bottom"
+   }
+  ]
+ },
+ {
+  "id": "JA_31",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "危険",
+    "meaning": "DANGER",
+    "en": "DANGER",
+    "note": "",
+    "where": "top"
+   },
+   {
+    "sprite": null,
+    "jp": "危険",
+    "meaning": "DANGER",
+    "en": "DANGER",
+    "note": "",
+    "where": "bottom"
+   }
+  ]
+ },
+ {
+  "id": "JA_36",
+  "items": [
+   {
+    "sprite": 11,
+    "jp": "零号機",
+    "meaning": "UNIT-00",
+    "en": "UNIT-00",
+    "note": ""
+   },
+   {
+    "sprite": 12,
+    "jp": "初号機",
+    "meaning": "UNIT-01",
+    "en": "UNIT-01",
+    "note": ""
+   },
+   {
+    "sprite": 13,
+    "jp": "弐号機",
+    "meaning": "UNIT-02",
+    "en": "UNIT-02",
+    "note": ""
+   },
+   {
+    "sprite": 14,
+    "jp": "参号機",
+    "meaning": "UNIT-03",
+    "en": "UNIT-03",
+    "note": ""
+   },
+   {
+    "sprite": 15,
+    "jp": "四号機",
+    "meaning": "UNIT-04",
+    "en": "UNIT-04",
+    "note": ""
+   },
+   {
+    "sprite": 16,
+    "jp": "両機",
+    "meaning": "BOTH",
+    "en": "BOTH",
+    "note": "",
+    "short": "2"
+   },
+   {
+    "sprite": 17,
+    "jp": "零",
+    "meaning": "Unit number 00",
+    "en": "00",
+    "note": ""
+   },
+   {
+    "sprite": 18,
+    "jp": "初",
+    "meaning": "Unit number 01",
+    "en": "01",
+    "note": ""
+   },
+   {
+    "sprite": 19,
+    "jp": "弐",
+    "meaning": "Unit number 02",
+    "en": "02",
+    "note": ""
+   },
+   {
+    "sprite": 20,
+    "jp": "参",
+    "meaning": "Unit number 03",
+    "en": "03",
+    "note": ""
+   },
+   {
+    "sprite": 21,
+    "jp": "四",
+    "meaning": "Unit number 04",
+    "en": "04",
+    "note": ""
+   },
+   {
+    "sprite": 22,
+    "jp": "第参使徒",
+    "meaning": "3RD ANGEL",
+    "en": "*3RD* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 23,
+    "jp": "第四使徒",
+    "meaning": "4TH ANGEL",
+    "en": "*4TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 24,
+    "jp": "第伍使徒",
+    "meaning": "5TH ANGEL",
+    "en": "*5TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 25,
+    "jp": "第六使徒",
+    "meaning": "6TH ANGEL",
+    "en": "*6TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 26,
+    "jp": "第七使徒",
+    "meaning": "7TH ANGEL",
+    "en": "*7TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 27,
+    "jp": "第八使徒",
+    "meaning": "8TH ANGEL",
+    "en": "*8TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 28,
+    "jp": "第九使徒",
+    "meaning": "9TH ANGEL",
+    "en": "*9TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 29,
+    "jp": "第十使徒",
+    "meaning": "10TH ANGEL",
+    "en": "*10TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 30,
+    "jp": "第十一使徒",
+    "meaning": "11TH ANGEL",
+    "en": "*11TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 31,
+    "jp": "第十二使徒",
+    "meaning": "12TH ANGEL",
+    "en": "*12TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 32,
+    "jp": "第十三使徒",
+    "meaning": "13TH ANGEL",
+    "en": "*13TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 33,
+    "jp": "第十四使徒",
+    "meaning": "14TH ANGEL",
+    "en": "*14TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 34,
+    "jp": "第十五使徒",
+    "meaning": "15TH ANGEL",
+    "en": "*15TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 35,
+    "jp": "第十六使徒",
+    "meaning": "16TH ANGEL",
+    "en": "*16TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 36,
+    "jp": "第十七使徒",
+    "meaning": "17TH ANGEL",
+    "en": "*17TH* ANGEL",
+    "note": ""
+   },
+   {
+    "sprite": 38,
+    "jp": "サキエル",
+    "meaning": "SACHIEL",
+    "en": "SACHIEL",
+    "note": ""
+   },
+   {
+    "sprite": 39,
+    "jp": "ラミエル",
+    "meaning": "RAMIEL",
+    "en": "RAMIEL",
+    "note": ""
+   },
+   {
+    "sprite": 40,
+    "jp": "マトリエル",
+    "meaning": "MATARAEL",
+    "en": "MATARAEL",
+    "note": ""
+   },
+   {
+    "sprite": 41,
+    "jp": "ゼルエル",
+    "meaning": "ZERUEL",
+    "en": "ZERUEL",
+    "note": ""
+   },
+   {
+    "sprite": 42,
+    "jp": "タブリス",
+    "meaning": "TABRIS",
+    "en": "TABRIS",
+    "note": ""
+   },
+   {
+    "sprite": 43,
+    "jp": "ガギエル",
+    "meaning": "GAGHIEL",
+    "en": "GAGHIEL",
+    "note": ""
+   },
+   {
+    "sprite": 44,
+    "jp": "サハクィエル",
+    "meaning": "SAHAQUIEL",
+    "en": "SAHAQUIEL",
+    "note": ""
+   },
+   {
+    "sprite": 45,
+    "jp": "レリエル",
+    "meaning": "LELIEL",
+    "en": "LELIEL",
+    "note": ""
+   },
+   {
+    "sprite": 46,
+    "jp": "シャムシェル",
+    "meaning": "SHAMSHEL",
+    "en": "SHAMSHEL",
+    "note": ""
+   },
+   {
+    "sprite": 47,
+    "jp": "イスラフェル",
+    "meaning": "ISRAFEL",
+    "en": "ISRAFEL",
+    "note": ""
+   },
+   {
+    "sprite": 48,
+    "jp": "バルディエル",
+    "meaning": "BARDIEL",
+    "en": "BARDIEL",
+    "note": ""
+   },
+   {
+    "sprite": 49,
+    "jp": "アルミサエル",
+    "meaning": "ARMISAEL",
+    "en": "ARMISAEL",
+    "note": ""
+   },
+   {
+    "sprite": 50,
+    "jp": "サンダルフォン",
+    "meaning": "SANDALPHON",
+    "en": "SANDALPHON",
+    "note": ""
+   },
+   {
+    "sprite": 51,
+    "jp": "イロウル",
+    "meaning": "IREUL",
+    "en": "IREUL",
+    "note": ""
+   },
+   {
+    "sprite": 52,
+    "jp": "アラエル",
+    "meaning": "ARAEL",
+    "en": "ARAEL",
+    "note": ""
+   },
+   {
+    "sprite": 53,
+    "jp": "耐久度",
+    "meaning": "Durability",
+    "en": "Dur.",
+    "note": ""
+   },
+   {
+    "sprite": 54,
+    "jp": "シンクロ率",
+    "meaning": "Synch Rate",
+    "en": "Synch Rate",
+    "note": "",
+    "short": "Synch"
+   },
+   {
+    "sprite": 55,
+    "jp": "ゼロエリアまで",
+    "meaning": "Distance to the Zero Area",
+    "en": "To Zero Area",
+    "note": "",
+    "short": "To Zero"
+   },
+   {
+    "sprite": 58,
+    "jp": "EVA量産機",
+    "meaning": "Mass Production Eva",
+    "en": "MP EVA",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STAFF_0",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "新世紀エヴァンゲリオン２",
+    "meaning": "Neon Genesis Evangelion 2",
+    "en": "Neon Genesis Evangelion 2",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "ガイナックス",
+    "meaning": "GAINAX",
+    "en": "GAINAX",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "庵野秀明",
+    "meaning": "Hideaki Anno",
+    "en": "Hideaki Anno",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "／清川元夢",
+    "meaning": "Motomu Kiyokawa",
+    "en": "/ Motomu Kiyokawa",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "碇シンジ",
+    "meaning": "Shinji Ikari",
+    "en": "Shinji Ikari",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "／緒方恵美",
+    "meaning": "Megumi Ogata",
+    "en": "/ Megumi Ogata",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "綾波レイ",
+    "meaning": "Rei Ayanami",
+    "en": "Rei Ayanami",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "／林原めぐみ",
+    "meaning": "Megumi Hayashibara",
+    "en": "/ Megumi Hayashibara",
+    "note": ""
+   },
+   {
+    "sprite": 9,
+    "jp": "惣流・アスカ・ラングレー",
+    "meaning": "Asuka Langley Soryu",
+    "en": "Asuka Langley Soryu",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STAFF_1",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "／宮村優子",
+    "meaning": "Yuko Miyamura",
+    "en": "/ Yuko Miyamura",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "碇ユイ",
+    "meaning": "Yui Ikari",
+    "en": "Yui Ikari",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "葛城ミサト",
+    "meaning": "Misato Katsuragi",
+    "en": "Misato Katsuragi",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "／三石琴乃",
+    "meaning": "Kotono Mitsuishi",
+    "en": "/ Kotono Mitsuishi",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "碇ゲンドウ",
+    "meaning": "Gendo Ikari",
+    "en": "Gendo Ikari",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "／立木文彦",
+    "meaning": "Fumihiko Tachiki",
+    "en": "/ Fumihiko Tachiki",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "冬月コウゾウ",
+    "meaning": "Kozo Fuyutsuki",
+    "en": "Kozo Fuyutsuki",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "加持リョウジ",
+    "meaning": "Ryoji Kaji",
+    "en": "Ryoji Kaji",
+    "note": ""
+   },
+   {
+    "sprite": 9,
+    "jp": "／関智一",
+    "meaning": "Tomokazu Seki",
+    "en": "/ Tomokazu Seki",
+    "note": ""
+   },
+   {
+    "sprite": 10,
+    "jp": "相田ケンスケ",
+    "meaning": "Kensuke Aida",
+    "en": "Kensuke Aida",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STAFF_2",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "ケンスケパパ",
+    "meaning": "Kensuke's Father",
+    "en": "Kensuke's Father",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "／麦人",
+    "meaning": "Mugihito",
+    "en": "/ Mugihito",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "鈴原トウジ",
+    "meaning": "Toji Suzuhara",
+    "en": "Toji Suzuhara",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "／山寺宏一",
+    "meaning": "Koichi Yamadera",
+    "en": "/ Koichi Yamadera",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "洞木ヒカリ",
+    "meaning": "Hikari Horaki",
+    "en": "Hikari Horaki",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "／岩男潤子",
+    "meaning": "Junko Iwao",
+    "en": "/ Junko Iwao",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "伊吹マヤ",
+    "meaning": "Maya Ibuki",
+    "en": "Maya Ibuki",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "／長沢美樹",
+    "meaning": "Miki Nagasawa",
+    "en": "/ Miki Nagasawa",
+    "note": ""
+   },
+   {
+    "sprite": 9,
+    "jp": "トウジの妹",
+    "meaning": "Toji's Sister",
+    "en": "Toji's Sister",
+    "note": ""
+   },
+   {
+    "sprite": 10,
+    "jp": "／岩永哲哉",
+    "meaning": "Tetsuya Iwanaga",
+    "en": "/ Tetsuya Iwanaga",
+    "note": ""
+   },
+   {
+    "sprite": 11,
+    "jp": "赤木リツコ",
+    "meaning": "Ritsuko Akagi",
+    "en": "Ritsuko Akagi",
+    "note": ""
+   },
+   {
+    "sprite": 12,
+    "jp": "／石田彰",
+    "meaning": "Akira Ishida",
+    "en": "/ Akira Ishida",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STAFF_3",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "青葉シゲル",
+    "meaning": "Shigeru Aoba",
+    "en": "Shigeru Aoba",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "／子安武人",
+    "meaning": "Takehito Koyasu",
+    "en": "/ Takehito Koyasu",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "日向マコト",
+    "meaning": "Makoto Hyuga",
+    "en": "Makoto Hyuga",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "／結城比呂",
+    "meaning": "Hiro Yuki",
+    "en": "/ Hiro Yuki",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "渚カヲル",
+    "meaning": "Kaworu Nagisa",
+    "en": "Kaworu Nagisa",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "／山口由里子",
+    "meaning": "Yuriko Yamaguchi",
+    "en": "/ Yuriko Yamaguchi",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "キール・ロレンツ",
+    "meaning": "Keel Lorenz",
+    "en": "Keel Lorenz",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "時田シロウ",
+    "meaning": "Shiro Tokita",
+    "en": "Shiro Tokita",
+    "note": ""
+   },
+   {
+    "sprite": 9,
+    "jp": "／大塚芳忠",
+    "meaning": "Hochu Otsuka",
+    "en": "/ Hochu Otsuka",
+    "note": ""
+   },
+   {
+    "sprite": 10,
+    "jp": "赤木ナオコ",
+    "meaning": "Naoko Akagi",
+    "en": "Naoko Akagi",
+    "note": ""
+   },
+   {
+    "sprite": 11,
+    "jp": "／土井美加",
+    "meaning": "Mika Doi",
+    "en": "/ Mika Doi",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STAFF_4",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "諜報部員",
+    "meaning": "Intelligence Agent",
+    "en": "Intelligence Agent",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "／長嶝高士",
+    "meaning": "Takashi Nagasako",
+    "en": "/ Takashi Nagasako",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "店員",
+    "meaning": "Clerk",
+    "en": "Clerk",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "／永野広一",
+    "meaning": "Koichi Nagano",
+    "en": "/ Koichi Nagano",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "オペレーター男",
+    "meaning": "Male Operator",
+    "en": "Male Operator",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "／川島得愛",
+    "meaning": "Tokuyoshi Kawashima",
+    "en": "/ Tokuyoshi Kawashima",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "オペレーター女",
+    "meaning": "Female Operator",
+    "en": "Female Operator",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "／高木礼子",
+    "meaning": "Reiko Takagi",
+    "en": "/ Reiko Takagi",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STAFF_5",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "鵜之澤伸",
+    "meaning": "Shin Unozawa",
+    "en": "Shin Unozawa",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "塚越洋",
+    "meaning": "Hiroshi Tsukagoshi",
+    "en": "Hiroshi Tsukagoshi",
+    "note": "reading uncertain",
+    "short": "H. Tsukagoshi"
+   },
+   {
+    "sprite": 3,
+    "jp": "佐々木哲哉",
+    "meaning": "Tetsuya Sasaki",
+    "en": "Tetsuya Sasaki",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 4,
+    "jp": "東海林隆",
+    "meaning": "Takashi Shoji",
+    "en": "Takashi Shoji",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 5,
+    "jp": "今西智明",
+    "meaning": "Tomoaki Imanishi",
+    "en": "Tomoaki Imanishi",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 6,
+    "jp": "渡辺浩孝",
+    "meaning": "Hirotaka Watanabe",
+    "en": "Hirotaka Watanabe",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 7,
+    "jp": "稲垣浩文",
+    "meaning": "Hirofumi Inagaki",
+    "en": "Hirofumi Inagaki",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 8,
+    "jp": "須江剛",
+    "meaning": "Tsuyoshi Sue",
+    "en": "Tsuyoshi Sue",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 9,
+    "jp": "岡本吉弘",
+    "meaning": "Yoshihiro Okamoto",
+    "en": "Yoshihiro Okamoto",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 10,
+    "jp": "芝村裕吏",
+    "meaning": "Yuri Shibamura",
+    "en": "Yuri Shibamura",
+    "note": ""
+   },
+   {
+    "sprite": 11,
+    "jp": "アルファ・システム",
+    "meaning": "Alfa System",
+    "en": "Alfa System",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STAFF_6",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "月野真琴",
+    "meaning": "Makoto Tsukino",
+    "en": "Makoto Tsukino",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 2,
+    "jp": "櫻井剛",
+    "meaning": "Tsuyoshi Sakurai",
+    "en": "Tsuyoshi Sakurai",
+    "note": "reading uncertain",
+    "short": "T. Sakurai"
+   },
+   {
+    "sprite": 3,
+    "jp": "吉良勝弥",
+    "meaning": "Katsuya Kira",
+    "en": "Katsuya Kira",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 4,
+    "jp": "岩田裕司",
+    "meaning": "Yuji Iwata",
+    "en": "Yuji Iwata",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 5,
+    "jp": "櫻井真実",
+    "meaning": "Mami Sakurai",
+    "en": "Mami Sakurai",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 6,
+    "jp": "長亨",
+    "meaning": "Toru Cho",
+    "en": "Toru Cho",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 7,
+    "jp": "長谷川浩",
+    "meaning": "Hiroshi Hasegawa",
+    "en": "Hiroshi Hasegawa",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 8,
+    "jp": "田川修",
+    "meaning": "Osamu Tagawa",
+    "en": "Osamu Tagawa",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 9,
+    "jp": "林原裕之",
+    "meaning": "Hiroyuki Hayashibara",
+    "en": "Hiroyuki Hayashibara",
+    "note": "reading uncertain",
+    "short": "H. Hayashibara"
+   },
+   {
+    "sprite": 10,
+    "jp": "深澤正俊",
+    "meaning": "Masatoshi Fukazawa",
+    "en": "Masatoshi Fukazawa",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 11,
+    "jp": "宮崎和久",
+    "meaning": "Kazuhisa Miyazaki",
+    "en": "Kazuhisa Miyazaki",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 12,
+    "jp": "加納章義",
+    "meaning": "Akiyoshi Kano",
+    "en": "Akiyoshi Kano",
+    "note": "reading uncertain"
+   }
+  ]
+ },
+ {
+  "id": "STAFF_7",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "永田竜也",
+    "meaning": "Tatsuya Nagata",
+    "en": "Tatsuya Nagata",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 2,
+    "jp": "古賀健一",
+    "meaning": "Kenichi Koga",
+    "en": "Kenichi Koga",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 4,
+    "jp": "可徳和隆",
+    "meaning": "Kazutaka Katoku",
+    "en": "Kazutaka Katoku",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 5,
+    "jp": "高崎知良",
+    "meaning": "Tomoyoshi Takasaki",
+    "en": "Tomoyoshi Takasaki",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 6,
+    "jp": "大原知也",
+    "meaning": "Tomoya Ohara",
+    "en": "Tomoya Ohara",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 7,
+    "jp": "猿渡文子",
+    "meaning": "Fumiko Saruwatari",
+    "en": "Fumiko Saruwatari",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 8,
+    "jp": "上野恵",
+    "meaning": "Megumi Ueno",
+    "en": "Megumi Ueno",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 9,
+    "jp": "川元利華",
+    "meaning": "Rika Kawamoto",
+    "en": "Rika Kawamoto",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 10,
+    "jp": "東有紀",
+    "meaning": "Yuki Higashi",
+    "en": "Yuki Higashi",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 11,
+    "jp": "赤星衣美",
+    "meaning": "Emi Akahoshi",
+    "en": "Emi Akahoshi",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 12,
+    "jp": "山内幸典",
+    "meaning": "Yukinori Yamauchi",
+    "en": "Yukinori Yamauchi",
+    "note": "reading uncertain"
+   }
+  ]
+ },
+ {
+  "id": "STAFF_8",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "小山亜希子",
+    "meaning": "Akiko Koyama",
+    "en": "Akiko Koyama",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 2,
+    "jp": "嶋丈晴",
+    "meaning": "Takeharu Shima",
+    "en": "Takeharu Shima",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 3,
+    "jp": "さいとうりゅういち",
+    "meaning": "Ryuichi Saito",
+    "en": "Ryuichi Saito",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "末次誉亮",
+    "meaning": "Takaaki Suetsugu",
+    "en": "Takaaki Suetsugu",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 5,
+    "jp": "吉田猛",
+    "meaning": "Takeshi Yoshida",
+    "en": "Takeshi Yoshida",
+    "note": "reading uncertain",
+    "short": "T. Yoshida"
+   },
+   {
+    "sprite": 6,
+    "jp": "島村陽一",
+    "meaning": "Yoichi Shimamura",
+    "en": "Yoichi Shimamura",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 7,
+    "jp": "安田拓也",
+    "meaning": "Takuya Yasuda",
+    "en": "Takuya Yasuda",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 8,
+    "jp": "キャラテックス",
+    "meaning": "Charatex",
+    "en": "Charatex",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 9,
+    "jp": "ジーズデイズ",
+    "meaning": "These Days",
+    "en": "These Days",
+    "note": "reading uncertain"
+   }
+  ]
+ },
+ {
+  "id": "STAFF_9",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "田中英行",
+    "meaning": "Hideyuki Tanaka",
+    "en": "Hideyuki Tanaka",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "神保直史",
+    "meaning": "Naofumi Jimbo",
+    "en": "Naofumi Jimbo",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 3,
+    "jp": "佐川勝昭",
+    "meaning": "Katsuaki Sagawa",
+    "en": "Katsuaki Sagawa",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 4,
+    "jp": "遠山恵",
+    "meaning": "Megumi Toyama",
+    "en": "Megumi Toyama",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 5,
+    "jp": "スタジオD・O・A",
+    "meaning": "Studio D.O.A.",
+    "en": "Studio D.O.A.",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "AUDIO・タナカ",
+    "meaning": "Audio Tanaka",
+    "en": "Audio Tanaka",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "久保勝範",
+    "meaning": "Katsunori Kubo",
+    "en": "Katsunori Kubo",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 8,
+    "jp": "黒沢豪",
+    "meaning": "Go Kurosawa",
+    "en": "Go Kurosawa",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 9,
+    "jp": "八東洋子",
+    "meaning": "Yoko Hatto",
+    "en": "Yoko Hatto",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 10,
+    "jp": "澤田悦己",
+    "meaning": "Etsumi Sawada",
+    "en": "Etsumi Sawada",
+    "note": "reading uncertain"
+   }
+  ]
+ },
+ {
+  "id": "STAFF_10",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "西澤冬樹",
+    "meaning": "Fuyuki Nishizawa",
+    "en": "Fuyuki Nishizawa",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 2,
+    "jp": "中田理生",
+    "meaning": "Rio Nakata",
+    "en": "Rio Nakata",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 3,
+    "jp": "田中穣",
+    "meaning": "Minoru Tanaka",
+    "en": "Minoru Tanaka",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 4,
+    "jp": "星合真樹",
+    "meaning": "Masaki Hoshiai",
+    "en": "Masaki Hoshiai",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 5,
+    "jp": "株式会社バンダイ",
+    "meaning": "Bandai Co., Ltd.",
+    "en": "Bandai Co., Ltd.",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "原作",
+    "meaning": "Original Work",
+    "en": "Original Work",
+    "note": "",
+    "short": "Story"
+   },
+   {
+    "sprite": 7,
+    "jp": "キャスト",
+    "meaning": "Cast",
+    "en": "Cast",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "スタッフ",
+    "meaning": "Staff",
+    "en": "Staff",
+    "note": ""
+   },
+   {
+    "sprite": 9,
+    "jp": "制作進行",
+    "meaning": "Production Coordinator",
+    "en": "Production Coordinator",
+    "note": "",
+    "short": "Prod. Coord."
+   },
+   {
+    "sprite": 10,
+    "jp": "チーフプロデューサー",
+    "meaning": "Chief Producer",
+    "en": "Chief Producer",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STAFF_11",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "企画",
+    "meaning": "Planning",
+    "en": "Planning",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "プログラマー",
+    "meaning": "Programmers",
+    "en": "Programmers",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "開発",
+    "meaning": "Development",
+    "en": "Development",
+    "note": "",
+    "short": "Dev."
+   },
+   {
+    "sprite": 4,
+    "jp": "グラフィック",
+    "meaning": "Graphics",
+    "en": "Graphics",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "仕様",
+    "meaning": "Game Design",
+    "en": "Game Design",
+    "note": "",
+    "short": "Design"
+   },
+   {
+    "sprite": 6,
+    "jp": "サウンド",
+    "meaning": "Sound",
+    "en": "Sound",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "デバッグ",
+    "meaning": "Debugging",
+    "en": "Debugging",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "シナリオ監修",
+    "meaning": "Scenario Supervision",
+    "en": "Scenario Supervision",
+    "note": ""
+   },
+   {
+    "sprite": 9,
+    "jp": "製作",
+    "meaning": "Production",
+    "en": "Production",
+    "note": ""
+   },
+   {
+    "sprite": 10,
+    "jp": "タイトルデザイン",
+    "meaning": "Title Design",
+    "en": "Title Design",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STAFF_12",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "録音スタッフ",
+    "meaning": "Recording Staff",
+    "en": "Recording Staff",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "録音",
+    "meaning": "Recording",
+    "en": "Recording",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "音響監督",
+    "meaning": "Sound Director",
+    "en": "Sound Director",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "総監修",
+    "meaning": "General Supervisor",
+    "en": "General Supervisor",
+    "note": "",
+    "short": "Supervisor"
+   },
+   {
+    "sprite": 5,
+    "jp": "キャスティング協力",
+    "meaning": "Casting Assistance",
+    "en": "Casting Assistance",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "録音スタジオ",
+    "meaning": "Recording Studio",
+    "en": "Recording Studio",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "営業",
+    "meaning": "Sales",
+    "en": "Sales",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "音響制作",
+    "meaning": "Sound Production",
+    "en": "Sound Production",
+    "note": ""
+   },
+   {
+    "sprite": 9,
+    "jp": "広報",
+    "meaning": "Publicity",
+    "en": "Publicity",
+    "note": ""
+   },
+   {
+    "sprite": 10,
+    "jp": "松本健",
+    "meaning": "Ken Matsumoto",
+    "en": "Ken Matsumoto",
+    "note": "reading uncertain"
+   }
+  ]
+ },
+ {
+  "id": "STAFF_13",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "エンターテインメント・ソフトウェア・パブリッシング",
+    "meaning": "Entertainment Software Publishing",
+    "en": "Entertainment Software Publishing",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "テレビ東京",
+    "meaning": "TV TOKYO",
+    "en": "TV TOKYO",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "エグゼクティブプロデューサー",
+    "meaning": "Executive Producer",
+    "en": "Executive Producer",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "制作プロデューサー・総指揮",
+    "meaning": "Producer and General Director",
+    "en": "Producer and General Director",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STAFF_15",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "スペシャルサンクス",
+    "meaning": "Special Thanks",
+    "en": "Special Thanks",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "後藤能孝",
+    "meaning": "Yoshitaka Goto",
+    "en": "Yoshitaka Goto",
+    "note": "reading uncertain"
+   },
+   {
+    "sprite": 3,
+    "jp": "大野聡",
+    "meaning": "Satoshi Ono",
+    "en": "Satoshi Ono",
+    "note": "reading uncertain"
+   }
+  ]
+ },
+ {
+  "id": "STAFF_16",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "EVA製作委員会",
+    "meaning": "EVA Production Committee",
+    "en": "EVA Production Committee",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "NERVMAP_5",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "か",
+    "meaning": "Ka",
+    "en": "Ka",
+    "note": "Faded first syllable of Kaji."
+   }
+  ]
+ },
+ {
+  "id": "NERVMAP_18",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "かじ",
+    "meaning": "Kaji",
+    "en": "Kaji",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "NERVMAP_26",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "ネルフ施設",
+    "meaning": "NERV Facilities",
+    "en": "NERV Facilities",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "NERVMAP_28",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "第１発令所",
+    "meaning": "Command Center 1",
+    "en": "Command Center 1",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "総司令公務室",
+    "meaning": "Commander's Office",
+    "en": "Commander's Office",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "ミサトの執務室",
+    "meaning": "Misato's Office",
+    "en": "Misato's Office",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "食堂",
+    "meaning": "Cafeteria",
+    "en": "Cafeteria",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "リツコの研究室",
+    "meaning": "Ritsuko's Lab",
+    "en": "Ritsuko's Lab",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "加持の個室",
+    "meaning": "Kaji's Room",
+    "en": "Kaji's Room",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "自販機コーナー",
+    "meaning": "Vending Machines",
+    "en": "Vending Machines",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "カヲルの宿舎",
+    "meaning": "Kaworu's Quarters",
+    "en": "Kaworu's Quarters",
+    "note": ""
+   },
+   {
+    "sprite": 9,
+    "jp": "ネルフ大浴場",
+    "meaning": "NERV Baths",
+    "en": "NERV Baths",
+    "note": ""
+   },
+   {
+    "sprite": 10,
+    "jp": "セントラルドグマ",
+    "meaning": "Central Dogma",
+    "en": "Central Dogma",
+    "note": ""
+   },
+   {
+    "sprite": 11,
+    "jp": "第３新東京市",
+    "meaning": "Tokyo-3",
+    "en": "Tokyo-3",
+    "note": ""
+   },
+   {
+    "sprite": 12,
+    "jp": "自室に戻る",
+    "meaning": "Return to Room",
+    "en": "Return to Room",
+    "note": ""
+   },
+   {
+    "sprite": 13,
+    "jp": "第７ケイジ",
+    "meaning": "Cage 7",
+    "en": "Cage 7",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "NERVMAP_30",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "立入禁止",
+    "meaning": "NO ENTRY",
+    "en": "NO ENTRY",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "WORLDMAP_2",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "store sign below emblem"
+   }
+  ]
+ },
+ {
+  "id": "WORLDMAP_13",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "store sign below emblem"
+   }
+  ]
+ },
+ {
+  "id": "WORLDMAP_18",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "仮",
+    "meaning": "TEMP",
+    "en": "TEMP",
+    "note": "Provisional developer stamp.",
+    "where": "lower right red stamp"
+   }
+  ]
+ },
+ {
+  "id": "WORLDMAP_21",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "第３新東京市",
+    "meaning": "Tokyo-3",
+    "en": "Tokyo-3",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "WORLDMAP_22",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "第壱中学校",
+    "meaning": "First Junior High",
+    "en": "First Junior High",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "ネルフ施設",
+    "meaning": "NERV Facilities",
+    "en": "NERV Facilities",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "コンビニ",
+    "meaning": "Convenience Store",
+    "en": "Convenience Store",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "ミサトのマンション",
+    "meaning": "Misato's Apartment",
+    "en": "Misato's Apartment",
+    "note": ""
+   },
+   {
+    "sprite": 5,
+    "jp": "レイのマンション",
+    "meaning": "Rei's Apartment",
+    "en": "Rei's Apartment",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "自宅に戻る",
+    "meaning": "Return Home",
+    "en": "Return Home",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "地上の廃墟",
+    "meaning": "Surface Ruins",
+    "en": "Surface Ruins",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "データセーブ",
+    "meaning": "Save Game",
+    "en": "Save Game",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "WORLDMAP_25",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "立入禁止",
+    "meaning": "NO ENTRY",
+    "en": "NO ENTRY",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "DOGMA_14",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "仮",
+    "meaning": "TEMP",
+    "en": "TEMP",
+    "note": "Provisional developer stamp.",
+    "where": "lower right red stamp"
+   }
+  ]
+ },
+ {
+  "id": "DOGMA_15",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "仮",
+    "meaning": "TEMP",
+    "en": "TEMP",
+    "note": "Provisional developer stamp.",
+    "where": "lower right red stamp"
+   }
+  ]
+ },
+ {
+  "id": "DOGMA_16",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "仮",
+    "meaning": "TEMP",
+    "en": "TEMP",
+    "note": "Provisional developer stamp.",
+    "where": "lower right red stamp"
+   }
+  ]
+ },
+ {
+  "id": "DOGMA_17",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "仮",
+    "meaning": "TEMP",
+    "en": "TEMP",
+    "note": "Provisional developer stamp.",
+    "where": "lower right red stamp"
+   }
+  ]
+ },
+ {
+  "id": "DOGMA_18",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "仮",
+    "meaning": "TEMP",
+    "en": "TEMP",
+    "note": "Provisional developer stamp.",
+    "where": "lower right red stamp"
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_0",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "使徒、襲来",
+    "meaning": "The Angel attacks",
+    "en": "*Angel Attack*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_1",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "アスカ、来日",
+    "meaning": "Asuka arrives in Japan",
+    "en": "*Asuka Strikes!*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_2",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "レイ、心のむこうに",
+    "meaning": "Rei, beyond the heart",
+    "en": "*Rei* I",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_3",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "最後のシ者",
+    "meaning": "The final messenger",
+    "en": "*The Beginning and the End,*\nor *Knockin' on Heaven's Door*",
+    "note": "",
+    "short": "The Beginning and the End"
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_4",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "女の戦い",
+    "meaning": "A woman's battle",
+    "en": "A *Woman's* Battle",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_5",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "アナザー・ワールド",
+    "meaning": "Another World",
+    "en": "*Another World*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_6",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "エンジェルバスター",
+    "meaning": "Angel Buster",
+    "en": "*Angel Buster*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_7",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "トウジふたたび",
+    "meaning": "Toji Returns",
+    "en": "*Toji* Returns",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_8",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "VS.ゼーレ",
+    "meaning": "VS. SEELE",
+    "en": "VS. *SEELE*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_9",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "シバムラティックバランス",
+    "meaning": "Shibamuratic Balance",
+    "en": "*Shibamuratic Balance*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_10",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "見込みのない種子",
+    "meaning": "The Wanting Seed",
+    "en": "The Wanting *Seed*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_11",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "羊は見上げる",
+    "meaning": "The Sheep Look Up",
+    "en": "The *Sheep*\nLook Up",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_12",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "高い城のオトコ",
+    "meaning": "The Man in the High Castle",
+    "en": "The Man in the\n*High Castle*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_13",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "所有せざる人々",
+    "meaning": "The Dispossessed",
+    "en": "The *Dispossessed*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_14",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "コウスルト感ジマスカ？",
+    "meaning": "Can You Feel Anything When I Do This?",
+    "en": "Can You *Feel* Anything\nWhen I Do This?",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_15",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "あふれよわが涙、と警官は言った",
+    "meaning": "Flow My Tears, the Policeman Said",
+    "en": "Flow My *Tears*,\nthe Policeman Said",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_16",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "いつか、決して",
+    "meaning": "Sometime, Never",
+    "en": "Sometime, *Never*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_17",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "堕ちてゆく僕たち",
+    "meaning": "Down We Fall",
+    "en": "Down We *Fall*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_18",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "そして私は失われた道を辿り、この場所を見出した",
+    "meaning": "And I Have Come Upon This Place by Lost Ways",
+    "en": "And I Have Come Upon\nThis Place by *Lost Ways*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_19",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "訪問者",
+    "meaning": "The Visitor",
+    "en": "The *Visitor*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_20",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "出口はどこかへの入口",
+    "meaning": "The Exit Door Leads In",
+    "en": "The *Exit* Door\nLeads *In*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_21",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "ささやかな遺産",
+    "meaning": "Small Heirlooms",
+    "en": "Small *Heirlooms*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_22",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "内側の世界",
+    "meaning": "The World Inside",
+    "en": "The World *Inside*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_23",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "ある晴れた日に",
+    "meaning": "One fine day",
+    "en": "One *Ordinary Day*,\nwith Peanuts",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_24",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "すべての時間が噴きでた夜",
+    "meaning": "The Night That All Time Broke Out",
+    "en": "The *Night* That\nAll Time Broke Out",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_25",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "世界の縁にたつ都市をさまようモノ",
+    "meaning": "The Prowler in the City at the Edge of the World",
+    "en": "The Prowler in the *City*\nat the Edge of the World",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_26",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "心にかけられたる者",
+    "meaning": "That Thou Art Mindful of Him!",
+    "en": "That Thou Art\n*Mindful* of Him!",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_27",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "そして目覚めると、わたしはこの肌寒い丘にいた",
+    "meaning": "And I Awoke and Found Me Here on the Cold Hill's Side",
+    "en": "And I Awoke and Found\nMe Here on the\n*Cold Hill's Side*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_28",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "ドアたちがあいさつする男",
+    "meaning": "The Man Doors Said Hello To",
+    "en": "The *Man* Doors\nSaid Hello To",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_29",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "最後から２番目の真実",
+    "meaning": "The Penultimate Truth",
+    "en": "The *Penultimate* Truth",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_30",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "ささやかな叡知",
+    "meaning": "A Little Wisdom",
+    "en": "A Little *Wisdom*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_31",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "惨酷な方程式",
+    "meaning": "The Cold Equations",
+    "en": "The *Cold* Equations",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_32",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "つぎの番",
+    "meaning": "The Next in Line",
+    "en": "The Next in *Line*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_33",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "光あれ",
+    "meaning": "Let There Be Light",
+    "en": "Let There Be *Light*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_34",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "時とのもめごと",
+    "meaning": "Trouble with Time",
+    "en": "Trouble with *Time*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_35",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "すべての夏のこの一日に",
+    "meaning": "All Summer in a Day",
+    "en": "All *Summer* in a *Day*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_36",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "闇と夜明けのあいだ",
+    "meaning": "Between the Dark and the Daylight",
+    "en": "Between the *Dark*\nand the *Daylight*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_37",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "かくて光あり",
+    "meaning": "Making Light",
+    "en": "Making *Light*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_38",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "無辺への切符",
+    "meaning": "Ticket to Anywhere",
+    "en": "Ticket to *Anywhere*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_39",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "かくて神々は笑いき",
+    "meaning": "And the Gods Laughed",
+    "en": "And the Gods *Laughed*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_40",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "聖なる侵入",
+    "meaning": "The Divine Invasion",
+    "en": "The Divine *Invasion*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_41",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "眠れ、安らかに",
+    "meaning": "Asleep: With Still Hands",
+    "en": "Asleep: With *Still Hands*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_42",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "名前のない土地",
+    "meaning": "The Place with No Name",
+    "en": "The Place with *No Name*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_43",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "ガラスの小鬼が砕けるように",
+    "meaning": "Shattered Like a Glass Goblin",
+    "en": "Shattered Like\na *Glass Goblin*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_44",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第二の夜明け",
+    "meaning": "Second Dawn",
+    "en": "Second *Dawn*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_45",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "小さな、小さなジャッカル",
+    "meaning": "The Littlest Jackal",
+    "en": "The Littlest *Jackal*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_46",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "脱出を待つ者",
+    "meaning": "The Exile Waiting",
+    "en": "The *Exile* Waiting",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_47",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "俺には口がない、それでも俺は叫ぶ",
+    "meaning": "I Have No Mouth, and I Must Scream",
+    "en": "I Have No *Mouth*,\nand I Must *Scream*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_48",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "旅に出る時はほほえみを",
+    "meaning": "A Smile When You Set Out",
+    "en": "A *Smile*\nWhen You Set Out",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_49",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "血は異ならず",
+    "meaning": "No Different Flesh",
+    "en": "No Different *Flesh*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_50",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第壱話",
+    "meaning": "EPISODE 1",
+    "en": "EPISODE 1",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_51",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第弐話",
+    "meaning": "EPISODE 2",
+    "en": "EPISODE 2",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_52",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第参話",
+    "meaning": "EPISODE 3",
+    "en": "EPISODE 3",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_53",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第四話",
+    "meaning": "EPISODE 4",
+    "en": "EPISODE 4",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_54",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第伍話",
+    "meaning": "EPISODE 5",
+    "en": "EPISODE 5",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_55",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第六話",
+    "meaning": "EPISODE 6",
+    "en": "EPISODE 6",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_56",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第七話",
+    "meaning": "EPISODE 7",
+    "en": "EPISODE 7",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_57",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第八話",
+    "meaning": "EPISODE 8",
+    "en": "EPISODE 8",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_58",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第九話",
+    "meaning": "EPISODE 9",
+    "en": "EPISODE 9",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_59",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾話",
+    "meaning": "EPISODE 10",
+    "en": "EPISODE 10",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_60",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾壱話",
+    "meaning": "EPISODE 11",
+    "en": "EPISODE 11",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_61",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾弐話",
+    "meaning": "EPISODE 12",
+    "en": "EPISODE 12",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_62",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾参話",
+    "meaning": "EPISODE 13",
+    "en": "EPISODE 13",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_63",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾四話",
+    "meaning": "EPISODE 14",
+    "en": "EPISODE 14",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_64",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾伍話",
+    "meaning": "EPISODE 15",
+    "en": "EPISODE 15",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_65",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾六話",
+    "meaning": "EPISODE 16",
+    "en": "EPISODE 16",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_66",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾七話",
+    "meaning": "EPISODE 17",
+    "en": "EPISODE 17",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_67",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾八話",
+    "meaning": "EPISODE 18",
+    "en": "EPISODE 18",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_68",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾九話",
+    "meaning": "EPISODE 19",
+    "en": "EPISODE 19",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_69",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第弐拾話",
+    "meaning": "EPISODE 20",
+    "en": "EPISODE 20",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_70",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第壱話",
+    "meaning": "EPISODE 1",
+    "en": "EPISODE 1",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_71",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第弐話",
+    "meaning": "EPISODE 2",
+    "en": "EPISODE 2",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_72",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第参話",
+    "meaning": "EPISODE 3",
+    "en": "EPISODE 3",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_73",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第四話",
+    "meaning": "EPISODE 4",
+    "en": "EPISODE 4",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_74",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第伍話",
+    "meaning": "EPISODE 5",
+    "en": "EPISODE 5",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_75",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第六話",
+    "meaning": "EPISODE 6",
+    "en": "EPISODE 6",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_76",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第七話",
+    "meaning": "EPISODE 7",
+    "en": "EPISODE 7",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_77",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第八話",
+    "meaning": "EPISODE 8",
+    "en": "EPISODE 8",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_78",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第九話",
+    "meaning": "EPISODE 9",
+    "en": "EPISODE 9",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_79",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾話",
+    "meaning": "EPISODE 10",
+    "en": "EPISODE 10",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_80",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾壱話",
+    "meaning": "EPISODE 11",
+    "en": "EPISODE 11",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_81",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾弐話",
+    "meaning": "EPISODE 12",
+    "en": "EPISODE 12",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_82",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾参話",
+    "meaning": "EPISODE 13",
+    "en": "EPISODE 13",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_83",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾四話",
+    "meaning": "EPISODE 14",
+    "en": "EPISODE 14",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_84",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾伍話",
+    "meaning": "EPISODE 15",
+    "en": "EPISODE 15",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_85",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾六話",
+    "meaning": "EPISODE 16",
+    "en": "EPISODE 16",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_86",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾七話",
+    "meaning": "EPISODE 17",
+    "en": "EPISODE 17",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_87",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾八話",
+    "meaning": "EPISODE 18",
+    "en": "EPISODE 18",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_88",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第拾九話",
+    "meaning": "EPISODE 19",
+    "en": "EPISODE 19",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_89",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第弐拾話",
+    "meaning": "EPISODE 20",
+    "en": "EPISODE 20",
+    "note": "Rotate the complete label 90 degrees clockwise."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_100",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "日後",
+    "meaning": "Days Later",
+    "en": "Days Later",
+    "note": "Follows a number."
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_101",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "翌日",
+    "meaning": "The Next Day",
+    "en": "The Next Day",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "SUBTITLE_102",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "数日後",
+    "meaning": "Several Days Later",
+    "en": "Several Days Later",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "BS004_7",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "作戦計画書",
+    "meaning": "Operations Plan",
+    "en": "*Operations Plan*",
+    "note": "",
+    "where": "headline"
+   },
+   {
+    "sprite": null,
+    "jp": "EP2式サルベージ作業手順要綱",
+    "meaning": "Outline of EP2 Salvage Procedures",
+    "en": "Outline of EP2 Salvage Procedures",
+    "note": "",
+    "where": "subtitle"
+   },
+   {
+    "sprite": null,
+    "jp": "（含、LP3式補完手順）",
+    "meaning": "(Including LP3 Supplementary Procedures)",
+    "en": "(Including LP3 Supplementary Procedures)",
+    "note": "",
+    "where": "parenthesis"
+   }
+  ]
+ },
+ {
+  "id": "BS094_1",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "希望",
+    "meaning": "HOPE",
+    "en": "HOPE",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "E001_53",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "契約書",
+    "meaning": "AGREEMENT",
+    "en": "AGREEMENT",
+    "note": "",
+    "where": "cropped heading"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "two lines above signatures"
+   },
+   {
+    "sprite": null,
+    "jp": "加藤テルオ",
+    "meaning": "Teruo Kato",
+    "en": "Teruo Kato",
+    "note": "reading uncertain",
+    "where": "signature 1"
+   },
+   {
+    "sprite": null,
+    "jp": "大竹タダミツ",
+    "meaning": "Tadamitsu Otake",
+    "en": "Tadamitsu Otake",
+    "note": "reading uncertain",
+    "where": "signature 2"
+   },
+   {
+    "sprite": null,
+    "jp": "魚住ヨウジ",
+    "meaning": "Yoji Uozumi",
+    "en": "Yoji Uozumi",
+    "note": "reading uncertain",
+    "where": "signature 3"
+   },
+   {
+    "sprite": null,
+    "jp": "島木ミキオ",
+    "meaning": "Mikio Shimaki",
+    "en": "Mikio Shimaki",
+    "note": "reading uncertain",
+    "where": "signature 4"
+   },
+   {
+    "sprite": null,
+    "jp": "阿南カズキ",
+    "meaning": "Kazuki Anan",
+    "en": "Kazuki Anan",
+    "note": "reading uncertain",
+    "where": "signature 5"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "fine print below signatures and seals"
+   }
+  ]
+ },
+ {
+  "id": "F000_27",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "危険",
+    "meaning": "DANGER",
+    "en": "DANGER",
+    "note": "",
+    "where": "top"
+   },
+   {
+    "sprite": null,
+    "jp": "危険",
+    "meaning": "DANGER",
+    "en": "DANGER",
+    "note": "",
+    "where": "bottom"
+   }
+  ]
+ },
+ {
+  "id": "F000_28",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "危険",
+    "meaning": "DANGER",
+    "en": "DANGER",
+    "note": "",
+    "where": "top"
+   },
+   {
+    "sprite": null,
+    "jp": "危険",
+    "meaning": "DANGER",
+    "en": "DANGER",
+    "note": "",
+    "where": "bottom"
+   }
+  ]
+ },
+ {
+  "id": "F000_29",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "危険",
+    "meaning": "DANGER",
+    "en": "DANGER",
+    "note": "",
+    "where": "top"
+   },
+   {
+    "sprite": null,
+    "jp": "危険",
+    "meaning": "DANGER",
+    "en": "DANGER",
+    "note": "",
+    "where": "bottom"
+   }
+  ]
+ },
+ {
+  "id": "F000_31",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "防火用",
+    "meaning": "FIRE BUCKET",
+    "en": "FIRE BUCKET",
+    "note": "Bottom edge cropped."
+   }
+  ]
+ },
+ {
+  "id": "F001_3",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "御昇進おめでとう",
+    "meaning": "Congratulations on Your Promotion!",
+    "en": "Congratulations on Your Promotion!",
+    "note": "",
+    "where": "top"
+   },
+   {
+    "sprite": null,
+    "jp": "祝賀会場",
+    "meaning": "Celebration Here",
+    "en": "Celebration Here",
+    "note": "",
+    "where": "middle"
+   },
+   {
+    "sprite": null,
+    "jp": "本日貸し切り",
+    "meaning": "Closed for a Private Party Today",
+    "en": "Closed for a Private Party Today",
+    "note": "",
+    "where": "bottom"
+   }
+  ]
+ },
+ {
+  "id": "F002_2",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "お引越しなら",
+    "meaning": "Moving? Call",
+    "en": "Moving? Call",
+    "note": "",
+    "where": "slogan"
+   },
+   {
+    "sprite": null,
+    "jp": "ワン五郎運送",
+    "meaning": "Wangoro Movers",
+    "en": "*Wangoro Movers*",
+    "note": "",
+    "where": "red brand"
+   },
+   {
+    "sprite": null,
+    "jp": "わんごろごろ",
+    "meaning": "Wan-Go-Ro-Go-Ro",
+    "en": "Wan-Go-Ro-Go-Ro",
+    "note": "Phone mnemonic for the last five digits.",
+    "where": "above number"
+   },
+   {
+    "sprite": null,
+    "jp": "フリーダイヤル",
+    "meaning": "Toll-Free",
+    "en": "Toll-Free",
+    "note": "",
+    "where": "left of phone"
+   }
+  ]
+ },
+ {
+  "id": "F011_9",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "否決",
+    "meaning": "REJECTED",
+    "en": "REJECTED",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "F013_3",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "祝 J.A.完成披露記念会",
+    "meaning": "Celebrating the Unveiling of J.A.",
+    "en": "Celebrating the Unveiling of J.A.",
+    "note": "",
+    "where": "banner"
+   },
+   {
+    "sprite": null,
+    "jp": "祝 J.A.完成",
+    "meaning": "Congratulations on J.A.",
+    "en": "Congratulations on J.A.",
+    "note": "",
+    "where": "wreath 1 from left"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "wreath 1 side columns"
+   },
+   {
+    "sprite": null,
+    "jp": "祝 完成披露",
+    "meaning": "Congratulations on the Unveiling",
+    "en": "Congratulations on the Unveiling",
+    "note": "",
+    "where": "wreath 2 from left"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "wreath 2 side columns"
+   },
+   {
+    "sprite": null,
+    "jp": "祝 J.A.完成",
+    "meaning": "Congratulations on J.A.",
+    "en": "Congratulations on J.A.",
+    "note": "",
+    "where": "wreath 3 from left"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "wreath 3 side columns"
+   },
+   {
+    "sprite": null,
+    "jp": "祝 完成披露",
+    "meaning": "Congratulations on the Unveiling",
+    "en": "Congratulations on the Unveiling",
+    "note": "",
+    "where": "wreath 4 from left"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "wreath 4 side columns"
+   }
+  ]
+ },
+ {
+  "id": "F015_7",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "定員１０名",
+    "meaning": "Capacity 10",
+    "en": "Capacity 10",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "F030_2",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "あなたはパイロットですか？",
+    "meaning": "Are you a pilot? Y/N",
+    "en": "Are you a pilot? Y/N",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "F042_6",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第23電波井",
+    "meaning": "Radio Well 23",
+    "en": "Radio Well 23",
+    "note": "First line partly washed out.",
+    "where": "top monitor 3, line 1"
+   },
+   {
+    "sprite": null,
+    "jp": "第11光学観測所 Side-B",
+    "meaning": "Optical Station 11 Side-B",
+    "en": "Optical Station 11 Side-B",
+    "note": "",
+    "where": "top monitor 3, line 2"
+   },
+   {
+    "sprite": null,
+    "jp": "第23電波井",
+    "meaning": "Radio Well 23",
+    "en": "Radio Well 23",
+    "note": "First line partly washed out.",
+    "where": "top monitor 4, line 1"
+   },
+   {
+    "sprite": null,
+    "jp": "第12光学観測所 Side-B",
+    "meaning": "Optical Station 12 Side-B",
+    "en": "Optical Station 12 Side-B",
+    "note": "",
+    "where": "top monitor 4, line 2"
+   },
+   {
+    "sprite": null,
+    "jp": "湖尻峠SS",
+    "meaning": "Kojiri Pass SS",
+    "en": "Kojiri Pass SS",
+    "note": "",
+    "where": "bottom right"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "left monitor labels and static"
+   }
+  ]
+ },
+ {
+  "id": "F042_25",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "否定",
+    "meaning": "DENIED",
+    "en": "DENIED",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "F042_26",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "決議",
+    "meaning": "VOTE",
+    "en": "VOTE",
+    "note": "",
+    "where": "upper right yellow"
+   },
+   {
+    "sprite": null,
+    "jp": "承認",
+    "meaning": "APPROVED",
+    "en": "APPROVED",
+    "note": "",
+    "where": "right stamp"
+   }
+  ]
+ },
+ {
+  "id": "F046_2",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "何もかも嫌になりました。",
+    "meaning": "I can't take it anymore.",
+    "en": "I can't take it anymore.",
+    "note": "",
+    "where": "line 1"
+   },
+   {
+    "sprite": null,
+    "jp": "おとうさん、最後に会いたかった。",
+    "meaning": "Dad, I wanted to see you one last time.",
+    "en": "Dad, I wanted to see you one last time.",
+    "note": "",
+    "where": "line 2"
+   },
+   {
+    "sprite": null,
+    "jp": "今までありがとう。",
+    "meaning": "Thank you for everything.",
+    "en": "Thank you for everything.",
+    "note": "",
+    "where": "line 3"
+   },
+   {
+    "sprite": null,
+    "jp": "さようなら",
+    "meaning": "Goodbye.",
+    "en": "Goodbye.",
+    "note": "",
+    "where": "line 4"
+   }
+  ]
+ },
+ {
+  "id": "F053_1",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "契約書",
+    "meaning": "AGREEMENT",
+    "en": "AGREEMENT",
+    "note": "",
+    "where": "cropped heading"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "two lines above signatures"
+   },
+   {
+    "sprite": null,
+    "jp": "加藤テルオ",
+    "meaning": "Teruo Kato",
+    "en": "Teruo Kato",
+    "note": "reading uncertain",
+    "where": "signature 1"
+   },
+   {
+    "sprite": null,
+    "jp": "大竹タダミツ",
+    "meaning": "Tadamitsu Otake",
+    "en": "Tadamitsu Otake",
+    "note": "reading uncertain",
+    "where": "signature 2"
+   },
+   {
+    "sprite": null,
+    "jp": "魚住ヨウジ",
+    "meaning": "Yoji Uozumi",
+    "en": "Yoji Uozumi",
+    "note": "reading uncertain",
+    "where": "signature 3"
+   },
+   {
+    "sprite": null,
+    "jp": "島木ミキオ",
+    "meaning": "Mikio Shimaki",
+    "en": "Mikio Shimaki",
+    "note": "reading uncertain",
+    "where": "signature 4"
+   },
+   {
+    "sprite": null,
+    "jp": "阿南カズキ",
+    "meaning": "Kazuki Anan",
+    "en": "Kazuki Anan",
+    "note": "reading uncertain",
+    "where": "signature 5"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "fine print below signatures and seals"
+   }
+  ]
+ },
+ {
+  "id": "F077_4",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "決議",
+    "meaning": "VOTE",
+    "en": "VOTE",
+    "note": "",
+    "where": "upper right yellow"
+   },
+   {
+    "sprite": null,
+    "jp": "否決",
+    "meaning": "REJECTED",
+    "en": "REJECTED",
+    "note": "",
+    "where": "right stamp"
+   }
+  ]
+ },
+ {
+  "id": "F077_5",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "決",
+    "meaning": "Vote (clipped)",
+    "en": "VOTE",
+    "note": "Show only the same left edge of VOTE as the crop of F077_4.",
+    "where": "extreme right"
+   }
+  ]
+ },
+ {
+  "id": "F077_6",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "決",
+    "meaning": "Vote (clipped)",
+    "en": "VOTE",
+    "note": "Show only the same left edge of VOTE as the crop of F077_4.",
+    "where": "extreme right"
+   }
+  ]
+ },
+ {
+  "id": "F077_7",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "console screens"
+   }
+  ]
+ },
+ {
+  "id": "F078_7",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "決",
+    "meaning": "Vote (clipped)",
+    "en": "VOTE",
+    "note": "Show only the same left edge of VOTE as the crop of F077_4.",
+    "where": "extreme right"
+   }
+  ]
+ },
+ {
+  "id": "F079_7",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "決",
+    "meaning": "Vote (clipped)",
+    "en": "VOTE",
+    "note": "Show only the same left edge of VOTE as the crop of F077_4.",
+    "where": "extreme right"
+   }
+  ]
+ },
+ {
+  "id": "F080_5",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "決",
+    "meaning": "Vote (clipped)",
+    "en": "VOTE",
+    "note": "Show only the same left edge of VOTE as the crop of F077_4.",
+    "where": "extreme right"
+   }
+  ]
+ },
+ {
+  "id": "F081_8",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "決議",
+    "meaning": "VOTE",
+    "en": "VOTE",
+    "note": "",
+    "where": "upper right yellow"
+   },
+   {
+    "sprite": null,
+    "jp": "承認",
+    "meaning": "APPROVED",
+    "en": "APPROVED",
+    "note": "",
+    "where": "right stamp"
+   }
+  ]
+ },
+ {
+  "id": "F094_3",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "シンちゃんのおへや",
+    "meaning": "Shin-chan's Room",
+    "en": "Shin-chan's\nRoom",
+    "note": "",
+    "where": "door plaque"
+   }
+  ]
+ },
+ {
+  "id": "F094_4",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "許可なく立ち入るを禁ず。",
+    "meaning": "No entry without permission.",
+    "en": "No entry without permission.",
+    "note": "",
+    "where": "upper handwriting"
+   },
+   {
+    "sprite": null,
+    "jp": "勝手に入ったら殺すわよ！",
+    "meaning": "Come in without asking and I'll kill you!",
+    "en": "Come in without asking\nand I'll kill you!",
+    "note": "",
+    "where": "lower handwriting"
+   }
+  ]
+ },
+ {
+  "id": "N008_5",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "small map labels"
+   }
+  ]
+ },
+ {
+  "id": "N011_10",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "chalkboard handwriting"
+   }
+  ]
+ },
+ {
+  "id": "N013_4",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "希望",
+    "meaning": "HOPE",
+    "en": "HOPE",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "N013_11",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "危険",
+    "meaning": "DANGER",
+    "en": "DANGER",
+    "note": "",
+    "where": "top"
+   },
+   {
+    "sprite": null,
+    "jp": "危険",
+    "meaning": "DANGER",
+    "en": "DANGER",
+    "note": "",
+    "where": "bottom"
+   }
+  ]
+ },
+ {
+  "id": "S002_9",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "安全第一",
+    "meaning": "SAFETY FIRST",
+    "en": "SAFETY FIRST",
+    "note": "Only lower strokes at the top edge. Preserve the English beneath."
+   }
+  ]
+ },
+ {
+  "id": "S009_7",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "特務機関ネルフ",
+    "meaning": "Special Agency NERV",
+    "en": "Special Agency *NERV*",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "MANSION_82",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "生活当番表",
+    "meaning": "Chore Chart",
+    "en": "Chore Chart",
+    "note": "",
+    "where": "chart heading"
+   },
+   {
+    "sprite": null,
+    "jp": "月",
+    "meaning": "Mon",
+    "en": "Mon",
+    "note": "",
+    "where": "chart column 1"
+   },
+   {
+    "sprite": null,
+    "jp": "日",
+    "meaning": "Sun",
+    "en": "Sun",
+    "note": "",
+    "where": "calendar column 1"
+   },
+   {
+    "sprite": null,
+    "jp": "火",
+    "meaning": "Tue",
+    "en": "Tue",
+    "note": "",
+    "where": "chart column 2"
+   },
+   {
+    "sprite": null,
+    "jp": "月",
+    "meaning": "Mon",
+    "en": "Mon",
+    "note": "",
+    "where": "calendar column 2"
+   },
+   {
+    "sprite": null,
+    "jp": "水",
+    "meaning": "Wed",
+    "en": "Wed",
+    "note": "",
+    "where": "chart column 3"
+   },
+   {
+    "sprite": null,
+    "jp": "火",
+    "meaning": "Tue",
+    "en": "Tue",
+    "note": "",
+    "where": "calendar column 3"
+   },
+   {
+    "sprite": null,
+    "jp": "木",
+    "meaning": "Thu",
+    "en": "Thu",
+    "note": "",
+    "where": "chart column 4"
+   },
+   {
+    "sprite": null,
+    "jp": "水",
+    "meaning": "Wed",
+    "en": "Wed",
+    "note": "",
+    "where": "calendar column 4"
+   },
+   {
+    "sprite": null,
+    "jp": "金",
+    "meaning": "Fri",
+    "en": "Fri",
+    "note": "",
+    "where": "chart column 5"
+   },
+   {
+    "sprite": null,
+    "jp": "木",
+    "meaning": "Thu",
+    "en": "Thu",
+    "note": "",
+    "where": "calendar column 5"
+   },
+   {
+    "sprite": null,
+    "jp": "土",
+    "meaning": "Sat",
+    "en": "Sat",
+    "note": "",
+    "where": "chart column 6"
+   },
+   {
+    "sprite": null,
+    "jp": "金",
+    "meaning": "Fri",
+    "en": "Fri",
+    "note": "",
+    "where": "calendar column 6"
+   },
+   {
+    "sprite": null,
+    "jp": "日",
+    "meaning": "Sun",
+    "en": "Sun",
+    "note": "",
+    "where": "chart column 7"
+   },
+   {
+    "sprite": null,
+    "jp": "土",
+    "meaning": "Sat",
+    "en": "Sat",
+    "note": "",
+    "where": "calendar column 7"
+   },
+   {
+    "sprite": null,
+    "jp": "朝食",
+    "meaning": "Breakfast",
+    "en": "Breakfast",
+    "note": "",
+    "where": "row 1 label"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 1 Mon",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 1 Tue",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 1 Wed",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "ミ",
+    "meaning": "Misato",
+    "en": "M",
+    "note": "Keep heart outline.",
+    "where": "row 1 Thu"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 1 Fri",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 1 Sat",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "ア",
+    "meaning": "Asuka",
+    "en": "A",
+    "note": "Keep circle outline.",
+    "where": "row 1 Sun"
+   },
+   {
+    "sprite": null,
+    "jp": "夕食",
+    "meaning": "Dinner",
+    "en": "Dinner",
+    "note": "",
+    "where": "row 2 label"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 2 Mon",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "ア",
+    "meaning": "Asuka",
+    "en": "A",
+    "note": "Keep circle outline.",
+    "where": "row 2 Tue"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 2 Wed",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 2 Thu",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "ミ",
+    "meaning": "Misato",
+    "en": "M",
+    "note": "Keep heart outline.",
+    "where": "row 2 Fri"
+   },
+   {
+    "sprite": null,
+    "jp": "ア",
+    "meaning": "Asuka",
+    "en": "A",
+    "note": "Keep circle outline.",
+    "where": "row 2 Sat"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 2 Sun",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "ゴミ",
+    "meaning": "Trash",
+    "en": "Trash",
+    "note": "",
+    "where": "row 3 label"
+   },
+   {
+    "sprite": null,
+    "jp": "ミ",
+    "meaning": "Misato",
+    "en": "M",
+    "note": "Keep heart outline.",
+    "where": "row 3 Mon"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 3 Tue",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 3 Wed",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "ア",
+    "meaning": "Asuka",
+    "en": "A",
+    "note": "Keep circle outline.",
+    "where": "row 3 Thu"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 3 Fri",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 3 Sat",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 3 Sun",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "フロそうじ",
+    "meaning": "Clean Bath",
+    "en": "Clean Bath",
+    "note": "",
+    "where": "row 4 label"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 4 Mon",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 4 Tue",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "ミ",
+    "meaning": "Misato",
+    "en": "M",
+    "note": "Keep heart outline.",
+    "where": "row 4 Wed"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 4 Thu",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "ア",
+    "meaning": "Asuka",
+    "en": "A",
+    "note": "Keep circle outline.",
+    "where": "row 4 Fri"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 4 Sat",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "ミ",
+    "meaning": "Misato",
+    "en": "M",
+    "note": "Keep heart outline.",
+    "where": "row 4 Sun"
+   },
+   {
+    "sprite": null,
+    "jp": "洗たく",
+    "meaning": "Laundry",
+    "en": "Laundry",
+    "note": "",
+    "where": "row 5 label"
+   },
+   {
+    "sprite": null,
+    "jp": "ア",
+    "meaning": "Asuka",
+    "en": "A",
+    "note": "Keep circle outline.",
+    "where": "row 5 Mon"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 5 Tue",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 5 Wed",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "ミ",
+    "meaning": "Misato",
+    "en": "M",
+    "note": "Keep heart outline.",
+    "where": "row 5 Thu"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 5 Fri",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 5 Sat",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "シンジ",
+    "meaning": "Shinji",
+    "en": "Shinji",
+    "note": "",
+    "where": "row 5 Sun",
+    "short": "S"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "calendar fine print"
+   }
+  ]
+ },
+ {
+  "id": "MAPOBJ01_198",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "許可なく立ち入るを禁ず。",
+    "meaning": "No entry without permission.",
+    "en": "No entry without permission.",
+    "note": "",
+    "where": "upper handwriting"
+   },
+   {
+    "sprite": null,
+    "jp": "勝手に入ったら殺すわよ！",
+    "meaning": "Come in without asking and I'll kill you!",
+    "en": "Come in without asking\nand I'll kill you!",
+    "note": "",
+    "where": "lower handwriting"
+   }
+  ]
+ },
+ {
+  "id": "MAPOBJ01_315",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "シンちゃんのおへや",
+    "meaning": "Shin-chan's Room",
+    "en": "Shin-chan's\nRoom",
+    "note": "",
+    "where": "door plaque"
+   }
+  ]
+ },
+ {
+  "id": "MAPOBJ01_340",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "シンちゃんのおへや",
+    "meaning": "Shin-chan's Room",
+    "en": "Shin-chan's\nRoom",
+    "note": "",
+    "where": "door plaque"
+   }
+  ]
+ },
+ {
+  "id": "MAPOBJ10_265",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "非常口",
+    "meaning": "EXIT",
+    "en": "EXIT",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "MAPOBJ10_267",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "chemical report"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "stamped sheet"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "upper right forms"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "lower right letter"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "three file spines"
+   }
+  ]
+ },
+ {
+  "id": "MAPOBJ23_302",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "年中無休",
+    "meaning": "Open Every Day",
+    "en": "Open Every Day",
+    "note": "",
+    "where": "upper left 1"
+   },
+   {
+    "sprite": null,
+    "jp": "24時間営業",
+    "meaning": "Open 24 Hours",
+    "en": "Open 24 Hours",
+    "note": "",
+    "where": "upper left 2"
+   },
+   {
+    "sprite": null,
+    "jp": "募集",
+    "meaning": "Help Wanted",
+    "en": "*Help Wanted*",
+    "note": "",
+    "where": "blue 1"
+   },
+   {
+    "sprite": null,
+    "jp": "パートさん",
+    "meaning": "Part-Time Staff",
+    "en": "Part-Time Staff",
+    "note": "",
+    "where": "blue 2"
+   },
+   {
+    "sprite": null,
+    "jp": "朝○時より",
+    "meaning": "Starting hour in the morning",
+    "en": "From __ a.m.",
+    "note": "Leave hours blank.",
+    "where": "blue 3"
+   },
+   {
+    "sprite": null,
+    "jp": "○～○時まで",
+    "meaning": "End time range",
+    "en": "__ to __",
+    "note": "Leave hours blank.",
+    "where": "blue 4"
+   },
+   {
+    "sprite": null,
+    "jp": "時給８００より",
+    "meaning": "From ¥800/hr",
+    "en": "From ¥800/hr",
+    "note": "",
+    "where": "blue 5"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "orange poster stylized lettering"
+   }
+  ]
+ },
+ {
+  "id": "X_23_39",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "年中無休",
+    "meaning": "Open Every Day",
+    "en": "Open Every Day",
+    "note": "",
+    "where": "upper left 1"
+   },
+   {
+    "sprite": null,
+    "jp": "24時間営業",
+    "meaning": "Open 24 Hours",
+    "en": "Open 24 Hours",
+    "note": "",
+    "where": "upper left 2"
+   },
+   {
+    "sprite": null,
+    "jp": "募集",
+    "meaning": "Help Wanted",
+    "en": "*Help Wanted*",
+    "note": "",
+    "where": "blue 1"
+   },
+   {
+    "sprite": null,
+    "jp": "パートさん",
+    "meaning": "Part-Time Staff",
+    "en": "Part-Time Staff",
+    "note": "",
+    "where": "blue 2"
+   },
+   {
+    "sprite": null,
+    "jp": "朝○時より",
+    "meaning": "Starting hour in the morning",
+    "en": "From __ a.m.",
+    "note": "Leave hours blank.",
+    "where": "blue 3"
+   },
+   {
+    "sprite": null,
+    "jp": "○～○時まで",
+    "meaning": "End time range",
+    "en": "__ to __",
+    "note": "Leave hours blank.",
+    "where": "blue 4"
+   },
+   {
+    "sprite": null,
+    "jp": "時給８００より",
+    "meaning": "From ¥800/hr",
+    "en": "From ¥800/hr",
+    "note": "",
+    "where": "blue 5"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "orange poster stylized lettering"
+   }
+  ]
+ },
+ {
+  "id": "X_11_19",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "立入禁止",
+    "meaning": "NO ENTRY",
+    "en": "NO ENTRY",
+    "note": "",
+    "where": "red header"
+   },
+   {
+    "sprite": null,
+    "jp": "関係者以外の方は",
+    "meaning": "Authorized Personnel",
+    "en": "Authorized Personnel",
+    "note": "",
+    "where": "black 1"
+   },
+   {
+    "sprite": null,
+    "jp": "ご遠慮下さい。",
+    "meaning": "Only",
+    "en": "Only",
+    "note": "",
+    "where": "black 2"
+   }
+  ]
+ },
+ {
+  "id": "X_14_14",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "主分電盤",
+    "meaning": "Main Panel",
+    "en": "Main Panel",
+    "note": "",
+    "where": "upper label"
+   },
+   {
+    "sprite": null,
+    "jp": "主分Ａ",
+    "meaning": "Main A",
+    "en": "Main A",
+    "note": "",
+    "where": "upper code"
+   },
+   {
+    "sprite": null,
+    "jp": "副分電盤",
+    "meaning": "Subpanel",
+    "en": "Subpanel",
+    "note": "",
+    "where": "lower label"
+   },
+   {
+    "sprite": null,
+    "jp": "副分Ａ",
+    "meaning": "Sub A",
+    "en": "Sub A",
+    "note": "",
+    "where": "lower code"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "small print below panel labels"
+   }
+  ]
+ },
+ {
+  "id": "X_21_17",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "時間割表",
+    "meaning": "Timetable",
+    "en": "Timetable",
+    "note": "",
+    "where": "rotated chart heading"
+   },
+   {
+    "sprite": null,
+    "jp": "月",
+    "meaning": "Mon",
+    "en": "M",
+    "note": "",
+    "where": "column 1"
+   },
+   {
+    "sprite": null,
+    "jp": "火",
+    "meaning": "Tue",
+    "en": "T",
+    "note": "",
+    "where": "column 2"
+   },
+   {
+    "sprite": null,
+    "jp": "水",
+    "meaning": "Wed",
+    "en": "W",
+    "note": "",
+    "where": "column 3"
+   },
+   {
+    "sprite": null,
+    "jp": "木",
+    "meaning": "Thu",
+    "en": "Th",
+    "note": "",
+    "where": "column 4"
+   },
+   {
+    "sprite": null,
+    "jp": "金",
+    "meaning": "Fri",
+    "en": "F",
+    "note": "",
+    "where": "column 5"
+   },
+   {
+    "sprite": null,
+    "jp": "数",
+    "meaning": "Math",
+    "en": "Math",
+    "note": "",
+    "where": "period 1 Mon",
+    "short": "M"
+   },
+   {
+    "sprite": null,
+    "jp": "国",
+    "meaning": "Jpn",
+    "en": "Jpn",
+    "note": "",
+    "where": "period 1 Tue",
+    "short": "J"
+   },
+   {
+    "sprite": null,
+    "jp": "数",
+    "meaning": "Math",
+    "en": "Math",
+    "note": "",
+    "where": "period 1 Wed",
+    "short": "M"
+   },
+   {
+    "sprite": null,
+    "jp": "家",
+    "meaning": "Home Ec",
+    "en": "Home Ec",
+    "note": "",
+    "where": "period 1 Thu",
+    "short": "HE"
+   },
+   {
+    "sprite": null,
+    "jp": "国",
+    "meaning": "Jpn",
+    "en": "Jpn",
+    "note": "",
+    "where": "period 1 Fri",
+    "short": "J"
+   },
+   {
+    "sprite": null,
+    "jp": "国",
+    "meaning": "Jpn",
+    "en": "Jpn",
+    "note": "",
+    "where": "period 2 Mon",
+    "short": "J"
+   },
+   {
+    "sprite": null,
+    "jp": "体",
+    "meaning": "PE",
+    "en": "PE",
+    "note": "",
+    "where": "period 2 Tue",
+    "short": "PE"
+   },
+   {
+    "sprite": null,
+    "jp": "英",
+    "meaning": "Eng",
+    "en": "Eng",
+    "note": "",
+    "where": "period 2 Wed",
+    "short": "E"
+   },
+   {
+    "sprite": null,
+    "jp": "家",
+    "meaning": "Home Ec",
+    "en": "Home Ec",
+    "note": "",
+    "where": "period 2 Thu",
+    "short": "HE"
+   },
+   {
+    "sprite": null,
+    "jp": "理",
+    "meaning": "Sci",
+    "en": "Sci",
+    "note": "",
+    "where": "period 2 Fri",
+    "short": "Sc"
+   },
+   {
+    "sprite": null,
+    "jp": "英",
+    "meaning": "Eng",
+    "en": "Eng",
+    "note": "",
+    "where": "period 3 Mon",
+    "short": "E"
+   },
+   {
+    "sprite": null,
+    "jp": "数",
+    "meaning": "Math",
+    "en": "Math",
+    "note": "",
+    "where": "period 3 Tue",
+    "short": "M"
+   },
+   {
+    "sprite": null,
+    "jp": "社",
+    "meaning": "Soc",
+    "en": "Soc",
+    "note": "",
+    "where": "period 3 Wed",
+    "short": "SS"
+   },
+   {
+    "sprite": null,
+    "jp": "数",
+    "meaning": "Math",
+    "en": "Math",
+    "note": "",
+    "where": "period 3 Thu",
+    "short": "M"
+   },
+   {
+    "sprite": null,
+    "jp": "社",
+    "meaning": "Soc",
+    "en": "Soc",
+    "note": "",
+    "where": "period 3 Fri",
+    "short": "SS"
+   },
+   {
+    "sprite": null,
+    "jp": "英",
+    "meaning": "Eng",
+    "en": "Eng",
+    "note": "",
+    "where": "period 4 Mon",
+    "short": "E"
+   },
+   {
+    "sprite": null,
+    "jp": "社",
+    "meaning": "Soc",
+    "en": "Soc",
+    "note": "",
+    "where": "period 4 Tue",
+    "short": "SS"
+   },
+   {
+    "sprite": null,
+    "jp": "国",
+    "meaning": "Jpn",
+    "en": "Jpn",
+    "note": "",
+    "where": "period 4 Wed",
+    "short": "J"
+   },
+   {
+    "sprite": null,
+    "jp": "体",
+    "meaning": "PE",
+    "en": "PE",
+    "note": "",
+    "where": "period 4 Thu",
+    "short": "PE"
+   },
+   {
+    "sprite": null,
+    "jp": "音",
+    "meaning": "Mus",
+    "en": "Mus",
+    "note": "",
+    "where": "period 4 Fri",
+    "short": "Mu"
+   },
+   {
+    "sprite": null,
+    "jp": "理",
+    "meaning": "Sci",
+    "en": "Sci",
+    "note": "",
+    "where": "period 5 Mon",
+    "short": "Sc"
+   },
+   {
+    "sprite": null,
+    "jp": "美",
+    "meaning": "Art",
+    "en": "Art",
+    "note": "",
+    "where": "period 5 Tue",
+    "short": "A"
+   },
+   {
+    "sprite": null,
+    "jp": "理",
+    "meaning": "Sci",
+    "en": "Sci",
+    "note": "",
+    "where": "period 5 Wed",
+    "short": "Sc"
+   },
+   {
+    "sprite": null,
+    "jp": "国",
+    "meaning": "Jpn",
+    "en": "Jpn",
+    "note": "",
+    "where": "period 5 Thu",
+    "short": "J"
+   },
+   {
+    "sprite": null,
+    "jp": "体",
+    "meaning": "PE",
+    "en": "PE",
+    "note": "",
+    "where": "period 5 Fri",
+    "short": "PE"
+   },
+   {
+    "sprite": null,
+    "jp": "社",
+    "meaning": "Soc",
+    "en": "Soc",
+    "note": "",
+    "where": "period 6 Mon",
+    "short": "SS"
+   },
+   {
+    "sprite": null,
+    "jp": "美",
+    "meaning": "Art",
+    "en": "Art",
+    "note": "",
+    "where": "period 6 Tue",
+    "short": "A"
+   },
+   {
+    "sprite": null,
+    "jp": "ク",
+    "meaning": "Club",
+    "en": "Club",
+    "note": "",
+    "where": "period 6 Wed",
+    "short": "C"
+   },
+   {
+    "sprite": null,
+    "jp": "英",
+    "meaning": "Eng",
+    "en": "Eng",
+    "note": "",
+    "where": "period 6 Fri",
+    "short": "E"
+   }
+  ]
+ },
+ {
+  "id": "X_21_22",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "消火栓",
+    "meaning": "Fire Hydrant",
+    "en": "Fire Hydrant",
+    "note": "",
+    "where": "red cabinet"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "notice and cabinet instructions"
+   }
+  ]
+ },
+ {
+  "id": "X_21_24",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "お手洗",
+    "meaning": "Restrooms",
+    "en": "Restrooms",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "X_23_21",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "予約受付中!!",
+    "meaning": "Reserve Now!!",
+    "en": "Reserve Now!!",
+    "note": "",
+    "where": "orange banner"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "price board"
+   }
+  ]
+ },
+ {
+  "id": "X_19_32",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "yellow envelope"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "left slip"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "center envelope"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "right notice"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "lower left flyer"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "lower right flyer"
+   }
+  ]
+ },
+ {
+  "id": "X_40_28",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "安",
+    "meaning": "SAF",
+    "en": "SAF",
+    "note": "Read English rows left to right: SAFETY / FIRST. Center each row across its two tiles.",
+    "where": "upper left"
+   },
+   {
+    "sprite": null,
+    "jp": "全",
+    "meaning": "ETY",
+    "en": "ETY",
+    "note": "Read English rows left to right: SAFETY / FIRST. Center each row across its two tiles.",
+    "where": "upper right"
+   },
+   {
+    "sprite": null,
+    "jp": "一",
+    "meaning": "FIR",
+    "en": "FIR",
+    "note": "Read English rows left to right: SAFETY / FIRST. Center each row across its two tiles.",
+    "where": "lower left"
+   },
+   {
+    "sprite": null,
+    "jp": "第",
+    "meaning": "ST",
+    "en": "ST",
+    "note": "Read English rows left to right: SAFETY / FIRST. Center each row across its two tiles.",
+    "where": "lower right"
+   }
+  ]
+ },
+ {
+  "id": "MANSION_91",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "生",
+    "meaning": "Draft",
+    "en": "Draft",
+    "note": "",
+    "where": "upper right beer"
+   },
+   {
+    "sprite": null,
+    "jp": "プチパック",
+    "meaning": "Petit Pack",
+    "en": "Petit Pack",
+    "note": "",
+    "where": "bottom white cartons"
+   },
+   {
+    "sprite": null,
+    "jp": "特一級",
+    "meaning": "Premium Grade",
+    "en": "Premium Grade",
+    "note": "",
+    "where": "bottom left"
+   },
+   {
+    "sprite": null,
+    "jp": "千葉なし",
+    "meaning": "Chiba Pears",
+    "en": "Chiba Pears",
+    "note": "",
+    "where": "bottom right"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "carton fine print and upper papers"
+   }
+  ]
+ },
+ {
+  "id": "MANSION_93",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "千葉出荷組合",
+    "meaning": "Chiba Shipping Co-op",
+    "en": "Chiba Shipping Co-op",
+    "note": "",
+    "where": "top right 1"
+   },
+   {
+    "sprite": null,
+    "jp": "果実センター",
+    "meaning": "Fruit Center",
+    "en": "Fruit Center",
+    "note": "",
+    "where": "top right 2"
+   },
+   {
+    "sprite": null,
+    "jp": "小田原かまぼこ",
+    "meaning": "Odawara Fish Cakes",
+    "en": "Odawara Fish Cakes",
+    "note": "",
+    "where": "right row 2"
+   },
+   {
+    "sprite": null,
+    "jp": "山梨ぶどう",
+    "meaning": "Yamanashi Grapes",
+    "en": "Yamanashi Grapes",
+    "note": "",
+    "where": "right row 3"
+   },
+   {
+    "sprite": null,
+    "jp": "ミシマ食品",
+    "meaning": "Mishima Foods",
+    "en": "Mishima Foods",
+    "note": "",
+    "where": "right row 4"
+   },
+   {
+    "sprite": null,
+    "jp": "山梨ぶどう",
+    "meaning": "Yamanashi Grapes",
+    "en": "Yamanashi Grapes",
+    "note": "",
+    "where": "right row 5"
+   },
+   {
+    "sprite": null,
+    "jp": "ミカンワイン",
+    "meaning": "Mandarin Wine",
+    "en": "Mandarin Wine",
+    "note": "",
+    "where": "bottom center"
+   },
+   {
+    "sprite": null,
+    "jp": "千葉なし",
+    "meaning": "Chiba Pears",
+    "en": "Chiba Pears",
+    "note": "",
+    "where": "bottom green"
+   },
+   {
+    "sprite": null,
+    "jp": "コーヒー",
+    "meaning": "Coffee",
+    "en": "Coffee",
+    "note": "",
+    "where": "lower right"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "small box markings"
+   }
+  ]
+ },
+ {
+  "id": "MANSION_99",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "特一級",
+    "meaning": "Premium Grade",
+    "en": "Premium Grade",
+    "note": "",
+    "where": "upper right"
+   },
+   {
+    "sprite": null,
+    "jp": "愛媛",
+    "meaning": "Ehime",
+    "en": "Ehime",
+    "note": "",
+    "where": "orange 1"
+   },
+   {
+    "sprite": null,
+    "jp": "温州みかん",
+    "meaning": "Satsumas",
+    "en": "Satsumas",
+    "note": "",
+    "where": "orange 2"
+   },
+   {
+    "sprite": null,
+    "jp": "果実センター",
+    "meaning": "Fruit Center",
+    "en": "Fruit Center",
+    "note": "",
+    "where": "orange 3"
+   },
+   {
+    "sprite": null,
+    "jp": "長野りんご",
+    "meaning": "Nagano Apples",
+    "en": "Nagano Apples",
+    "note": "",
+    "where": "apple box"
+   },
+   {
+    "sprite": null,
+    "jp": "ティッシュー",
+    "meaning": "Tissues",
+    "en": "Tissues",
+    "note": "",
+    "where": "green box"
+   },
+   {
+    "sprite": null,
+    "jp": "和歌山",
+    "meaning": "Wakayama",
+    "en": "Wakayama",
+    "note": "",
+    "where": "dark lower 1"
+   },
+   {
+    "sprite": null,
+    "jp": "いよかん",
+    "meaning": "Iyokan",
+    "en": "Iyokan",
+    "note": "",
+    "where": "dark lower 2"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "partially shaded middle boxes"
+   }
+  ]
+ },
+ {
+  "id": "MANSION_107",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "長野りんご",
+    "meaning": "Nagano Apples",
+    "en": "Nagano Apples",
+    "note": "",
+    "where": "top"
+   },
+   {
+    "sprite": null,
+    "jp": "ヤマネコ運輸",
+    "meaning": "Wildcat Transport",
+    "en": "Wildcat Transport",
+    "note": "",
+    "where": "below apples"
+   }
+  ]
+ },
+ {
+  "id": "MANSION_106",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "数学",
+    "meaning": "Math",
+    "en": "Math",
+    "note": "",
+    "where": "center textbook"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "spines and small cover print"
+   }
+  ]
+ },
+ {
+  "id": "MAPOBJ01_296",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "数学",
+    "meaning": "Math",
+    "en": "Math",
+    "note": "",
+    "where": "center textbook"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "spines and small cover print"
+   }
+  ]
+ },
+ {
+  "id": "MANSION_96",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "地理",
+    "meaning": "Geography",
+    "en": "Geography",
+    "note": "",
+    "where": "sideways textbook"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "spines and small cover print"
+   }
+  ]
+ },
+ {
+  "id": "IM057601",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "綾波",
+    "meaning": "AYANAMI",
+    "en": "AYANAMI",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "IM059801",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第３新東京環状線７号",
+    "meaning": "Tokyo-3 Loop Line No. 7",
+    "en": "Tokyo-3 Loop Line No. 7",
+    "note": "",
+    "short": "Tokyo-3 Loop 7"
+   }
+  ]
+ },
+ {
+  "id": "IM059802",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第３新東京環状線７号",
+    "meaning": "Tokyo-3 Loop Line No. 7",
+    "en": "Tokyo-3 Loop Line No. 7",
+    "note": "",
+    "short": "Tokyo-3 Loop 7"
+   }
+  ]
+ },
+ {
+  "id": "IM059803",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第３新東京環状線７号",
+    "meaning": "Tokyo-3 Loop Line No. 7",
+    "en": "Tokyo-3 Loop Line No. 7",
+    "note": "",
+    "short": "Tokyo-3 Loop 7"
+   }
+  ]
+ },
+ {
+  "id": "IM060501",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "葛城",
+    "meaning": "KATSURAGI",
+    "en": "KATSURAGI",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "X_15_17",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "主分電盤",
+    "meaning": "Main Panel",
+    "en": "Main Panel",
+    "note": "",
+    "where": "upper label"
+   },
+   {
+    "sprite": null,
+    "jp": "主分Ａ",
+    "meaning": "Main A",
+    "en": "Main A",
+    "note": "",
+    "where": "upper code"
+   },
+   {
+    "sprite": null,
+    "jp": "副分電盤",
+    "meaning": "Subpanel",
+    "en": "Subpanel",
+    "note": "",
+    "where": "lower label"
+   },
+   {
+    "sprite": null,
+    "jp": "副分Ａ",
+    "meaning": "Sub A",
+    "en": "Sub A",
+    "note": "",
+    "where": "lower code"
+   },
+   {
+    "sprite": null,
+    "jp": "",
+    "meaning": "illegible",
+    "en": "",
+    "note": "illegible at native resolution",
+    "where": "small print below panel labels"
+   }
+  ]
+ },
+ {
+  "id": "STATUS_1",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "空腹",
+    "meaning": "Hunger",
+    "en": "Hunger",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "水分",
+    "meaning": "Need for water",
+    "en": "Thirst",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "眠気",
+    "meaning": "Drowsiness and need for sleep",
+    "en": "Sleep",
+    "note": ""
+   },
+   {
+    "sprite": 4,
+    "jp": "ＷＣ",
+    "meaning": "Need to use the restroom",
+    "en": "Toilet",
+    "note": "",
+    "short": "WC"
+   },
+   {
+    "sprite": 5,
+    "jp": "風呂",
+    "meaning": "Need for a bath",
+    "en": "Bath",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "情報",
+    "meaning": "Intelligence gathering",
+    "en": "Info",
+    "note": ""
+   },
+   {
+    "sprite": 7,
+    "jp": "事務",
+    "meaning": "Clerical work",
+    "en": "Admin",
+    "note": ""
+   },
+   {
+    "sprite": 8,
+    "jp": "白兵",
+    "meaning": "Close combat",
+    "en": "Melee",
+    "note": ""
+   },
+   {
+    "sprite": 10,
+    "jp": "所持金",
+    "meaning": "Money on hand",
+    "en": "Cash",
+    "note": ""
+   },
+   {
+    "sprite": 11,
+    "jp": "技能レベル",
+    "meaning": "Skill levels",
+    "en": "Skill Levels",
+    "note": "",
+    "short": "Skills"
+   },
+   {
+    "sprite": 12,
+    "jp": "体調",
+    "meaning": "Physical condition",
+    "en": "Health",
+    "note": ""
+   },
+   {
+    "sprite": 13,
+    "jp": "円",
+    "meaning": "Japanese yen",
+    "en": "¥",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STATUS_18",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "機密情報",
+    "meaning": "Confidential information",
+    "en": "Secret Info",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "情報一覧",
+    "meaning": "List of information entries",
+    "en": "Info List",
+    "note": "",
+    "short": "Index"
+   },
+   {
+    "sprite": 3,
+    "jp": "内容",
+    "meaning": "Contents of the selected entry",
+    "en": "Details",
+    "note": "",
+    "short": "Text"
+   },
+   {
+    "sprite": 5,
+    "jp": "広報公開情報",
+    "meaning": "Information released to the public",
+    "en": "Public Info",
+    "note": "",
+    "short": "Public"
+   },
+   {
+    "sprite": 6,
+    "jp": "一般情報",
+    "meaning": "General information",
+    "en": "General Info",
+    "note": "",
+    "short": "General"
+   },
+   {
+    "sprite": 7,
+    "jp": "非公開情報",
+    "meaning": "Classified information",
+    "en": "Classified Info",
+    "note": "",
+    "short": "Classified"
+   },
+   {
+    "sprite": 8,
+    "jp": "最深度情報",
+    "meaning": "Information at the highest clearance level",
+    "en": "Top Secret Info",
+    "note": "",
+    "short": "Top Secret"
+   }
+  ]
+ },
+ {
+  "id": "STATUS_19",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "アイテム",
+    "meaning": "Items",
+    "en": "Items",
+    "note": ""
+   },
+   {
+    "sprite": 2,
+    "jp": "所持しているアイテム",
+    "meaning": "Items currently in your possession",
+    "en": "Items on Hand",
+    "note": ""
+   },
+   {
+    "sprite": 3,
+    "jp": "アイテム説明",
+    "meaning": "Description of the selected item",
+    "en": "Item Description",
+    "note": "",
+    "short": "Description"
+   },
+   {
+    "sprite": 5,
+    "jp": "使う",
+    "meaning": "Use the selected item",
+    "en": "Use",
+    "note": ""
+   },
+   {
+    "sprite": 6,
+    "jp": "捨てる",
+    "meaning": "Throw away the selected item",
+    "en": "Discard",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STATUS_24",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "碇シンジ",
+    "meaning": "Shinji Ikari",
+    "en": "Shinji Ikari",
+    "note": "",
+    "short": "Shinji"
+   }
+  ]
+ },
+ {
+  "id": "STATUS_25",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "惣流・アスカ・ラングレー",
+    "meaning": "Asuka Langley Soryu",
+    "en": "Asuka Langley Soryu",
+    "note": "",
+    "short": "Asuka"
+   }
+  ]
+ },
+ {
+  "id": "STATUS_26",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "綾波レイ",
+    "meaning": "Rei Ayanami",
+    "en": "Rei Ayanami",
+    "note": "",
+    "short": "Rei"
+   }
+  ]
+ },
+ {
+  "id": "STATUS_27",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "葛城ミサト",
+    "meaning": "Misato Katsuragi",
+    "en": "Misato Katsuragi",
+    "note": "",
+    "short": "Misato"
+   }
+  ]
+ },
+ {
+  "id": "STATUS_28",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "碇ゲンドウ",
+    "meaning": "Gendo Ikari",
+    "en": "Gendo Ikari",
+    "note": "",
+    "short": "Gendo"
+   }
+  ]
+ },
+ {
+  "id": "STATUS_29",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "冬月コウゾウ",
+    "meaning": "Kozo Fuyutsuki",
+    "en": "Kozo Fuyutsuki",
+    "note": "",
+    "short": "Kozo"
+   }
+  ]
+ },
+ {
+  "id": "STATUS_30",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "赤木リツコ",
+    "meaning": "Ritsuko Akagi",
+    "en": "Ritsuko Akagi",
+    "note": "",
+    "short": "Ritsuko"
+   }
+  ]
+ },
+ {
+  "id": "STATUS_31",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "伊吹マヤ",
+    "meaning": "Maya Ibuki",
+    "en": "Maya Ibuki",
+    "note": "",
+    "short": "Maya"
+   }
+  ]
+ },
+ {
+  "id": "STATUS_32",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "日向マコト",
+    "meaning": "Makoto Hyuga",
+    "en": "Makoto Hyuga",
+    "note": "",
+    "short": "Makoto"
+   }
+  ]
+ },
+ {
+  "id": "STATUS_33",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "青葉シゲル",
+    "meaning": "Shigeru Aoba",
+    "en": "Shigeru Aoba",
+    "note": "",
+    "short": "Shigeru"
+   }
+  ]
+ },
+ {
+  "id": "STATUS_34",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "加持リョウジ",
+    "meaning": "Ryoji Kaji",
+    "en": "Ryoji Kaji",
+    "note": "",
+    "short": "Ryoji"
+   }
+  ]
+ },
+ {
+  "id": "STATUS_35",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "洞木ヒカリ",
+    "meaning": "Hikari Horaki",
+    "en": "Hikari Horaki",
+    "note": "",
+    "short": "Hikari"
+   }
+  ]
+ },
+ {
+  "id": "STATUS_36",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "鈴原トウジ",
+    "meaning": "Toji Suzuhara",
+    "en": "Toji Suzuhara",
+    "note": "",
+    "short": "Toji"
+   }
+  ]
+ },
+ {
+  "id": "STATUS_37",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "相田ケンスケ",
+    "meaning": "Kensuke Aida",
+    "en": "Kensuke Aida",
+    "note": "",
+    "short": "Kensuke"
+   }
+  ]
+ },
+ {
+  "id": "STATUS_38",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "渚カヲル",
+    "meaning": "Kaworu Nagisa",
+    "en": "Kaworu Nagisa",
+    "note": "",
+    "short": "Kaworu"
+   }
+  ]
+ },
+ {
+  "id": "STATUS_39",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "ペンペン",
+    "meaning": "Pen Pen",
+    "en": "Pen Pen",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STATUS_40",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "機密情報",
+    "meaning": "Confidential information",
+    "en": "Secret Info",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "STATUS_41",
+  "items": [
+   {
+    "sprite": 1,
+    "jp": "アイテム",
+    "meaning": "Items",
+    "en": "Items",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "IM059800",
+  "items": [
+   {
+    "sprite": null,
+    "jp": "第3新東京環状線7号",
+    "meaning": "Tokyo-3 Loop Line, service No. 7",
+    "en": "Tokyo-3 Loop Line No. 7",
+    "note": "",
+    "short": "Tokyo-3 Loop No. 7"
+   }
+  ]
+ }
+]

@@ -1,0 +1,569 @@
+[
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x90498",
+  "old": "68684f626a65637454797065476574282073656c662029203d3d2048484d4f5f4f424a545950450068684d6f64656c557365546578576169745365740000",
+  "new": "467269656e647368697025336481932025730a4c6f766520202020202025336481932025730a416666656374696f6e2025336481932025730a0000000000",
+  "note": "relationship popup format, moved over two debug-only assert names because English is longer than the 48-byte slot"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x5e8c",
+  "old": "1803a524",
+  "new": "9804a524",
+  "note": "FUN_01f05d48: addiu a1,a1,0x318 -> 0x498, points sprintf at the moved format"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa92e3",
+  "old": "20",
+  "new": "00",
+  "note": "choice menu: \"End Conversation\" -> two lines"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x82d5c",
+  "old": "6893fa01",
+  "new": "e492fa01",
+  "note": "choice menu: second line pointer"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa92a9",
+  "old": "20",
+  "new": "00",
+  "note": "choice menu: \"Call Them Stupid\" -> two lines"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x82d7c",
+  "old": "6893fa01",
+  "new": "aa92fa01",
+  "note": "choice menu: second line pointer"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa9095",
+  "old": "20",
+  "new": "00",
+  "note": "choice menu: \"About Classified Info\" -> two lines"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x82e74",
+  "old": "6893fa01",
+  "new": "9690fa01",
+  "note": "choice menu: second line pointer"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa9047",
+  "old": "20",
+  "new": "00",
+  "note": "choice menu: \"Say You Don't Know\" -> two lines"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x82e94",
+  "old": "6893fa01",
+  "new": "4890fa01",
+  "note": "choice menu: second line pointer"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa8fdd",
+  "old": "20",
+  "new": "00",
+  "note": "choice menu: \"Say Something Rude\" -> two lines"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x82ed4",
+  "old": "6893fa01",
+  "new": "de8ffa01",
+  "note": "choice menu: second line pointer"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa8711",
+  "old": "20",
+  "new": "00",
+  "note": "choice menu: \"Something wrong?\" -> two lines"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x8335c",
+  "old": "6893fa01",
+  "new": "1287fa01",
+  "note": "choice menu: second line pointer"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa85e2",
+  "old": "20",
+  "new": "00",
+  "note": "choice menu: \"That's the spirit\" -> two lines"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x833ec",
+  "old": "6893fa01",
+  "new": "e385fa01",
+  "note": "choice menu: second line pointer"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa8518",
+  "old": "20",
+  "new": "00",
+  "note": "choice menu: \"Watch TV Quietly\" -> two lines"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x8344c",
+  "old": "6893fa01",
+  "new": "1985fa01",
+  "note": "choice menu: second line pointer"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa835b",
+  "old": "20",
+  "new": "00",
+  "note": "choice menu: \"I'm falling behind...\" -> two lines"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x834ec",
+  "old": "6893fa01",
+  "new": "5c83fa01",
+  "note": "choice menu: second line pointer"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa7b42",
+  "old": "20",
+  "new": "00",
+  "note": "choice menu: \"Tear It Up at Once\" -> two lines"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x839a4",
+  "old": "6893fa01",
+  "new": "437bfa01",
+  "note": "choice menu: second line pointer"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa7b29",
+  "old": "20",
+  "new": "00",
+  "note": "choice menu: \"Say It as a Joke\" -> two lines"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x839ac",
+  "old": "6893fa01",
+  "new": "2a7bfa01",
+  "note": "choice menu: second line pointer"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa7277",
+  "old": "20",
+  "new": "00",
+  "note": "choice menu: \"Pretend to be out\" -> two lines"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x8400c",
+  "old": "6893fa01",
+  "new": "7872fa01",
+  "note": "choice menu: second line pointer"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa6de1",
+  "old": "20",
+  "new": "00",
+  "note": "choice menu: \"W-what do you mean?\" -> two lines"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x8427c",
+  "old": "6893fa01",
+  "new": "e26dfa01",
+  "note": "choice menu: second line pointer"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa6d87",
+  "old": "20",
+  "new": "00",
+  "note": "choice menu: \"No need to worry\" -> two lines"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x8429c",
+  "old": "6893fa01",
+  "new": "886dfa01",
+  "note": "choice menu: second line pointer"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa67c2",
+  "old": "20",
+  "new": "00",
+  "note": "choice menu: \"Thanks for the data\" -> two lines"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x84664",
+  "old": "6893fa01",
+  "new": "c367fa01",
+  "note": "choice menu: second line pointer"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa679a",
+  "old": "20",
+  "new": "00",
+  "note": "choice menu: \"Thanks for the info\" -> two lines"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x84674",
+  "old": "6893fa01",
+  "new": "9b67fa01",
+  "note": "choice menu: second line pointer"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa84b8",
+  "old": "42656c6f772074617267657420415400",
+  "new": "4661722062656c6f7720746865000000",
+  "note": "choice menu: Below target AT -> Far below the"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa84a0",
+  "old": "4974277320776179206c6f7765722e2e2e00000000000000",
+  "new": "74617267657420412e542e2e2e2e00000000000000000000",
+  "note": "choice menu: It's way lower... -> target A.T...."
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa65f0",
+  "old": "4c6f6f6b73206c696b6520492062757474656420696e0000",
+  "new": "492062757474656420696e00000000000000000000000000",
+  "note": "choice menu: Looks like I butted in -> I butted in"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa65d0",
+  "old": "416e67656c7320776f6e277400000000",
+  "new": "54686520416e67656c73000000000000",
+  "note": "choice menu: Angels won't -> The Angels"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa65b8",
+  "old": "776f6e2774207761697420666f7220757300000000000000",
+  "new": "776f6e277420776169742e2e2e0000000000000000000000",
+  "note": "choice menu: won't wait for us -> won't wait..."
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa6510",
+  "old": "43757420696e206f6e20746865000000",
+  "new": "496e7465727275707420610000000000",
+  "note": "choice menu: Cut in on the -> Interrupt a"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa64f8",
+  "old": "54616c6b206f662050617373697665730000000000000000",
+  "new": "536572696f75732054616c6b000000000000000000000000",
+  "note": "choice menu: Talk of Passives -> Serious Talk"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xa64b8",
+  "old": "536f6d656f6e652773207761746368696e67000000000000",
+  "new": "576527726520576174636865640000000000000000000000",
+  "note": "choice menu: Someone's watching -> We're Watched"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xb59d0",
+  "old": "64656c206f626a6563742077617320706173736564000000",
+  "new": "253139442059656e0a000000000000000000000000000000",
+  "note": "shop price format, moved over a debug-only assert text because \"Yen\" is longer than the slot"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x78c88",
+  "old": "f859a524",
+  "new": "d059a524",
+  "note": "point the shop price format at 0xb59d0"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x78d10",
+  "old": "f859a524",
+  "new": "d059a524",
+  "note": "point the shop price format at 0xb59d0"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xb5a18",
+  "old": "253744897e000000",
+  "new": "2536442059656e00",
+  "note": "shop cash/total/price: yen sign to Yen, same total width"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x6ba23",
+  "old": "20",
+  "new": "00",
+  "note": "battle choice: \"End Conversation\" -> two lines"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x5b2c4",
+  "old": "a8baf601",
+  "new": "24baf601",
+  "note": "battle choice: second line pointer"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x6b9e9",
+  "old": "20",
+  "new": "00",
+  "note": "battle choice: \"Call Them Stupid\" -> two lines"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x5b2e4",
+  "old": "a8baf601",
+  "new": "eab9f601",
+  "note": "battle choice: second line pointer"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x6b7d5",
+  "old": "20",
+  "new": "00",
+  "note": "battle choice: \"About Classified Info\" -> two lines"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x5b3dc",
+  "old": "a8baf601",
+  "new": "d6b7f601",
+  "note": "battle choice: second line pointer"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x6b787",
+  "old": "20",
+  "new": "00",
+  "note": "battle choice: \"Say You Don't Know\" -> two lines"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x5b3fc",
+  "old": "a8baf601",
+  "new": "88b7f601",
+  "note": "battle choice: second line pointer"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x6b71d",
+  "old": "20",
+  "new": "00",
+  "note": "battle choice: \"Say Something Rude\" -> two lines"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x5b43c",
+  "old": "a8baf601",
+  "new": "1eb7f601",
+  "note": "battle choice: second line pointer"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x6ae51",
+  "old": "20",
+  "new": "00",
+  "note": "battle choice: \"Something wrong?\" -> two lines"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x5b8c4",
+  "old": "a8baf601",
+  "new": "52aef601",
+  "note": "battle choice: second line pointer"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x6ad22",
+  "old": "20",
+  "new": "00",
+  "note": "battle choice: \"That's the spirit\" -> two lines"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x5b954",
+  "old": "a8baf601",
+  "new": "23adf601",
+  "note": "battle choice: second line pointer"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x6ac58",
+  "old": "20",
+  "new": "00",
+  "note": "battle choice: \"Watch TV Quietly\" -> two lines"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x5b9b4",
+  "old": "a8baf601",
+  "new": "59acf601",
+  "note": "battle choice: second line pointer"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x6aa9b",
+  "old": "20",
+  "new": "00",
+  "note": "battle choice: \"I'm falling behind...\" -> two lines"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x5ba54",
+  "old": "a8baf601",
+  "new": "9caaf601",
+  "note": "battle choice: second line pointer"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x6a282",
+  "old": "20",
+  "new": "00",
+  "note": "battle choice: \"Tear It Up at Once\" -> two lines"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x5bf0c",
+  "old": "a8baf601",
+  "new": "83a2f601",
+  "note": "battle choice: second line pointer"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x6a269",
+  "old": "20",
+  "new": "00",
+  "note": "battle choice: \"Say It as a Joke\" -> two lines"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x5bf14",
+  "old": "a8baf601",
+  "new": "6aa2f601",
+  "note": "battle choice: second line pointer"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x699b7",
+  "old": "20",
+  "new": "00",
+  "note": "battle choice: \"Pretend to be out\" -> two lines"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x5c574",
+  "old": "a8baf601",
+  "new": "b899f601",
+  "note": "battle choice: second line pointer"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x69521",
+  "old": "20",
+  "new": "00",
+  "note": "battle choice: \"W-what do you mean?\" -> two lines"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x5c7e4",
+  "old": "a8baf601",
+  "new": "2295f601",
+  "note": "battle choice: second line pointer"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x694c7",
+  "old": "20",
+  "new": "00",
+  "note": "battle choice: \"No need to worry\" -> two lines"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x5c804",
+  "old": "a8baf601",
+  "new": "c894f601",
+  "note": "battle choice: second line pointer"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x68f02",
+  "old": "20",
+  "new": "00",
+  "note": "battle choice: \"Thanks for the data\" -> two lines"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x5cbcc",
+  "old": "a8baf601",
+  "new": "038ff601",
+  "note": "battle choice: second line pointer"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x68eda",
+  "old": "20",
+  "new": "00",
+  "note": "battle choice: \"Thanks for the info\" -> two lines"
+ },
+ {
+  "file": "PROG/BATTLE.BIN",
+  "off": "0x5cbdc",
+  "old": "a8baf601",
+  "new": "db8ef601",
+  "note": "battle choice: second line pointer"
+ },
+ {
+  "file": "GAME/IMTEXT.BIN",
+  "off": "0x19755c",
+  "old": "5072657373696e672074686520537461727420627574746f6e206272696e6773207570207468650a7375626d656e75206f7074696f6e732e205468657920617265205374617475732c204f7074696f6e730a616e6420436c617373696669656420496e666f2c20616e64206c657420796f7520636865636b0a766172696f757320696e666f726d6174696f6e2e246e0a5374617475732073686f777320796f757220636861726163746572277320412e542e2c206d6f6e65792c0a636f6e646974696f6e20616e6420736b696c6c732e204f7074696f6e73206c65747320796f750a61646a75737420766172696f75732067616d652073657474696e67732e20436c61737369666965640a496e666f2073686f777320746865207365637265747320796f757220636861726163746572206861730a6c6561726e656420616e6420776861742074686579207361792e246e0a4e6f772070726573732074686520537461727420627574746f6e20616e642074616b652061206c6f6f6b0a617420746865207375626d656e752e",
+  "new": "5072657373696e672074686520537461727420627574746f6e206272696e6773207570207468650a7375626d656e75206f7074696f6e732e205468657920617265205374617475732c204f7074696f6e730a616e642053656372657420496e666f2c20616e64206c657420796f7520636865636b0a766172696f757320696e666f726d6174696f6e2e246e0a5374617475732073686f777320796f757220636861726163746572277320412e542e2c206d6f6e65792c0a636f6e646974696f6e20616e6420736b696c6c732e204f7074696f6e73206c65747320796f750a61646a75737420766172696f75732067616d652073657474696e67732e2053656372657420496e666f0a73686f777320746865207365637265747320796f757220636861726163746572206861730a6c6561726e656420616e6420776861742074686579207361792e246e0a4e6f772070726573732074686520537461727420627574746f6e20616e642074616b652061206c6f6f6b0a617420746865207375626d656e752e0000000000000000",
+  "note": "help text: use the name on the screen, Secret Info"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0xb00ac",
+  "old": "000000000000000000000000",
+  "new": "436166657465726961000000",
+  "note": "place name for \"Leave ...?\", moved to spare space"
+ },
+ {
+  "file": "PROG/FREE.BIN",
+  "off": "0x46050",
+  "old": "98e24224",
+  "new": "ac004224",
+  "note": "point it there (was \"Mess\")"
+ }
+]

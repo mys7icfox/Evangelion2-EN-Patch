@@ -1,0 +1,66 @@
+{
+  "SHOP_8#5": {
+    "en": "Admin",
+    "why": "Matches the status screen and Admin skill items."
+  },
+  "SHOP_8#8": {
+    "en": "Skill Levels",
+    "why": "Matches the same heading on the status screen."
+  },
+  "SHOP_8#9": {
+    "en": "Health",
+    "why": "Matches the status screen and glossary."
+  },
+  "NERVMAP_28#8": {
+    "en": "NERV Baths",
+    "why": "The glossary uses the plural for the communal baths."
+  },
+  "WORLDMAP_22#0": {
+    "en": "First Junior High",
+    "why": "Uses the school's glossary name."
+  },
+  "TITLE_19#0": {
+    "en": "Introjection",
+    "why": "The glossary uses the English episode title for this scenario."
+  },
+  "SAVE_2#4": {
+    "en": "Introjection",
+    "why": "Matches the scenario title in the glossary."
+  },
+  "SUBTITLE_4#0": {
+    "en": "*Introjection*",
+    "why": "Matches the scenario and save titles."
+  },
+  "BTL2D_32#0": {
+    "en": "Power Supply",
+    "why": "Matches the battle HUD glossary."
+  },
+  "BTL2D_32#1": {
+    "en": "Armory",
+    "why": "Matches the battle HUD glossary."
+  },
+  "BTL2D_32#2": {
+    "en": "Weapons Tower",
+    "why": "Uses the glossary name for the weapons building."
+  },
+  "BTL2D_34#0": {
+    "en": "Power Supply   Dur.",
+    "why": "Matches the Power Supply label."
+  },
+  "BTL2D_34#1": {
+    "en": "Armory   Dur.",
+    "why": "Matches the Armory label."
+  },
+  "BTL2D_34#2": {
+    "en": "Weapons Tower   Dur.",
+    "why": "Matches the Weapons Tower label."
+  },
+  "STUDY_10#3": {
+    "en": "A.T. Field weakens⏎(Defense falls)",
+    "why": "A field weakens. 'Falls' suggests it collapses entirely."
+  },
+  "STUDY_13#3": {
+    "en": "A.T. Field grows⏎(Defense rises)",
+    "why": "Pairs with the field weakening and avoids implying activation."
+  }
+}

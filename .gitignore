@@ -1,0 +1,8 @@
+__pycache__/
+*.iso
+*.patch
+/release/
+/image_text/jp/
+/image_text/en/
+/image_text/out/
+/image_text/art/*/report.json

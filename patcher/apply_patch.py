@@ -22,6 +22,9 @@ def main(iso, patch, out=None):
     if out is None:
         base, ext = os.path.splitext(iso)
         out = base + '_EN' + (ext or '.iso')
+        n = 2
+        while os.path.exists(out):  # never overwrite an earlier English ISO
+            out = base + '_EN%d' % n + (ext or '.iso'); n += 1
     p = open(patch, 'rb').read()
     if not p.startswith(MAGIC): sys.exit('That is not a patch file for this project.')
     o = len(MAGIC)

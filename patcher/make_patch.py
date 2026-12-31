@@ -70,14 +70,13 @@ def main(orig, new, outp):
         if merged and off <= merged[-1][0] + len(merged[-1][1]) + GAP:
             po, pd = merged[-1]
             end = po + len(pd)
-            if off < end: pd = pd[:off - po]
-            gap = b'' if off <= end else None
-            if gap is None:
+            if off > end:
                 # fill gap from new file later; simplest: store as separate record
-                merged.append((off, d)); continue
-            merged[-1] = (po, pd + d)
+                merged.append((off, bytearray(d))); continue
+            if off < end: del pd[off - po:]
+            pd += d  # in place: joining bytes objects is quadratic on the appended data
         else:
-            merged.append((off, d))
+            merged.append((off, bytearray(d)))
     payload = b''.join(struct.pack('<QI', o, len(d)) + d for o, d in merged)
     with open(outp, 'wb') as f:
         f.write(MAGIC)
